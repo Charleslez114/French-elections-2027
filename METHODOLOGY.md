@@ -4,7 +4,7 @@ Ce document décrit comment le projet transforme les sondages, les marchés pré
 
 ## Sommaire
 
-1. [Vue d'ensemble](#1-vue-densemble)
+1. [Vue d'ensemble](#1-vue-densemble) · [résumé statistique](#11-en-résumé-statistique) · [ce qui est appris](#12-ce-qui-est-appris-et-sur-quelles-données)
 2. [Données](#2-données)
 3. [Agrégation des sondages de premier tour](#3-agrégation-des-sondages-de-premier-tour)
 4. [Second tour : modèle de Bradley-Terry](#4-second-tour--modèle-de-bradley-terry)
@@ -50,6 +50,43 @@ flowchart LR
 4. commit des données dans le dépôt, puis déploiement du tableau de bord sur GitHub Pages.
 
 La veille et le jour de chaque tour, l'étape 2 ne publie rien (§12).
+
+### 1.1 En résumé statistique
+
+Le modèle assemble des **modèles linéaires pénalisés**, qui sont l'équivalent bayésien de régressions avec un a priori gaussien. Ils sont reliés par une **simulation de Monte-Carlo**, puis combinés aux marchés.
+
+| Brique | Modèle statistique | Estimation | Section |
+|---|---|---|---|
+| Moyenne des sondages (1er tour) | régression avec tendance lisse (P-spline), effets instituts et effets de scénario | moindres carrés pondérés pénalisés, forme fermée | §3 |
+| Second tour | modèle de comparaisons par paires de Bradley-Terry, en logit (même logique qu'un classement Elo) | moindres carrés pondérés pénalisés, a priori par bloc (Bayes empirique) | §4 |
+| Alt data | régression ridge bayésienne, a priori centré sur un effet nul | a posteriori gaussien exact, validation hors échantillon | §5 |
+| Candidatures | variables de Bernoulli, tirage catégoriel pour le RN | probabilités données par le marché | §6 |
+| Incertitude jusqu'au vote | marche aléatoire avec plancher, bruit de Student à 5 degrés de liberté | moindres carrés sur les erreurs de 2017 et 2022 | §7, §8 |
+| Marchés | retrait de la marge par la méthode des puissances | sans estimation | §9 |
+| Combinaison | moyenne des logits à poids égaux (moyenne géométrique des cotes) | poids fixé | §9 |
+| Évaluation | règles de score propres : Brier, log-score | | §10 |
+
+**Lecture bayésienne des pénalités.** Une estimation de la forme
+
+$$\hat\beta = (X^\top W X + P)^{-1} X^\top W y$$
+
+où $W$ contient l'inverse des variances des observations et $P$ les pénalités, est le **mode a posteriori** d'un modèle gaussien avec un a priori $\beta \sim \mathcal N(0, P^{-1})$ (« ridge »). La matrice $(X^\top W X + P)^{-1}$, multipliée par la variance résiduelle, donne la covariance des paramètres. C'est elle qui fournit l'incertitude de la moyenne actuelle des sondages et des forces de second tour, ensuite propagée dans la simulation.
+
+**Erreur de simulation.** Les probabilités publiées sont des fréquences sur 20 000 tirages. L'erreur Monte-Carlo vaut $\sqrt{p(1-p)/20\,000}$, soit au plus ±0,35 point pour une probabilité de 50 %. Elle est négligeable devant l'incertitude du modèle.
+
+**Pourquoi pas plus sophistiqué ?** Il n'y a ni MCMC ni réseau de neurones. Avec quelques centaines de sondages par an et deux élections pour calibrer l'incertitude, un modèle plus flexible surapprendrait, et des modèles linéaires régularisés restent lisibles et testables. L'étape suivante naturelle serait un modèle compositionnel joint (§11).
+
+### 1.2 Ce qui est appris, et sur quelles données
+
+| Élément | Données | Fréquence |
+|---|---|---|
+| Tendance, effets instituts, reports de voix (1er tour) | sondages 2027 des 240 derniers jours, tous scénarios (Wikipédia) | réestimé chaque jour |
+| Forces de second tour | sondages de duel des 420 derniers jours, demi-vie de 75 jours | réestimé chaque jour |
+| Effet de l'alt data | campagne 2027 uniquement : vues Wikipédia depuis novembre 2025, Google Trends, presse, réseaux | réestimé chaque jour |
+| Probabilités de candidature | prix Polymarket « qui sera sur le bulletin ? », ou a priori de `config/candidates.yaml` | lu chaque jour |
+| Dérive du 1er tour ($a$, $b$), erreur et biais du 2nd tour | sondages 2017 (Wikipédia) et 2022 (NSPPolls) comparés aux résultats | figé, recalculé par `fe27 backtest` |
+| Lissage (pénalités du P-spline) | grille testée sur 2017 et 2022 | figé |
+| Pente de l'incertitude des duels jamais vus, part du biais historique conservée (60 %), poids modèle/marchés (50/50), effet de plan, a priori de l'alt data | choix argumentés, voir les sections correspondantes | fixé à la main |
 
 ## 2. Données
 
@@ -305,6 +342,7 @@ Une probabilité absente compte pour 0. Par exemple, un candidat que les marché
 - **Candidatures tirées indépendamment** en dehors des groupes exclusifs (§6).
 - **Wikipédia comme point unique de collecte.** Une modification de la mise en page des tableaux casserait le parseur. Les tests (`tests/test_polls.py`) et l'arrêt du pipeline sans sondage le rendent visible immédiatement.
 - **Alt data jeune.** Son ajustement reste proche de zéro tant que son pouvoir prédictif n'est pas démontré.
+- **Estimation candidat par candidat.** Tendance, effets instituts et reports sont estimés séparément pour chaque candidat, puis renormalisés à 100 %. Un modèle compositionnel joint, par exemple un modèle d'état multinomial bayésien comme ceux de Linzer (2013) ou de *The Economist*, respecterait directement la contrainte de somme et partagerait l'information entre candidats.
 - **Peu d'élections pour juger.** La précision n'est mesurée que sur 2017, 2022 et bientôt 2027 (§10.4). Le rejeu historique suppose de plus la liste des candidats connue à l'avance.
 
 ## 12. Cadre légal
