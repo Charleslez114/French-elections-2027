@@ -49,6 +49,7 @@ class SimParams:
     bias_shrink: float = 0.6        # share of the historical runoff bias kept
     coupling: float = 0.05          # logit per sd of first-round surprise
     min_run_prob: float = 0.02
+    use_calibration: bool = True       # False in leave-one-election-out backtests
     max_stale_days: int = 150          # candidates priced by a market
     max_stale_days_unpriced: int = 45  # others must have been polled recently
 
@@ -98,7 +99,9 @@ def candidacy_probs(cands: list[str], market_ballot: dict[str, float]) -> dict[s
 def run(fr_fit: frm.FRFit, ro_fit: rom.ROFit, market_ballot: dict[str, float] | None = None,
         adjustments: dict[str, tuple[float, float]] | None = None, params: SimParams | None = None,
         election: dt.date | None = None) -> SimResult:
-    p = load_calibration(params or SimParams())
+    p = params or SimParams()
+    if p.use_calibration:
+        p = load_calibration(p)
     reg = config.registry()
     rng = np.random.default_rng(p.seed)
     asof = fr_fit.asof

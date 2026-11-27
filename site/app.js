@@ -599,6 +599,64 @@
     }
   }
 
+  function renderAccuracy() {
+    const acc = DATA.accuracy || {};
+    const sc = acc.scores || {}, bs = acc.backtest_summary || {}, bt = acc.backtest || [];
+    const k = $("acc-kpis"); k.replaceChildren();
+    const kpi = (l, v, n) => { const d = h("div", { class: "kpi" }, k);
+      h("p", { class: "k-label" }, d, l); h("p", { class: "k-value" }, d, v); h("p", { class: "k-note" }, d, n); };
+    kpi("Prévisions archivées", (sc.n_days || 0) + (sc.n_days > 1 ? " jours" : " jour"),
+      sc.first_date ? "depuis le " + d2s(sc.first_date) + " · jamais réécrites" : "à partir du prochain passage");
+    if (sc.winner && sc.winner.combined) {
+      const w = sc.winner;
+      kpi("Score de Brier du vainqueur", pts(w.combined.brier_mean, 3).replace(".", ","),
+        `combinée · modèle ${pts(w.model ? w.model.brier_mean : null, 3)} · marchés ${pts(w.market ? w.market.brier_mean : null, 3)} · hasard ${pts(w.uniform_brier_mean, 3)} (plus bas = mieux)`);
+    } else {
+      kpi("Notation", sc.status === "first_round" ? "1er tour noté" : "En attente",
+        sc.status === "first_round" ? "vainqueur noté le 2 mai 2027" : "qualification le 18 avril, vainqueur le 2 mai 2027");
+    }
+    for (const y of ["2022", "2017"]) {
+      const b = bs[y];
+      if (!b) continue;
+      kpi(`Rejoué sur ${y}`, `${shortName(b.winner)} : ${pct(b.p_winner_mean)}`,
+        `chance moyenne donnée au futur vainqueur · Brier ${pts(b.brier_mean, 2)} contre ${pts(b.uniform_brier_mean, 2)} au hasard`);
+    }
+    const panels = [];
+    const c = $("chart-acc");
+    if (sc.winner && sc.winner.daily && sc.winner.daily.length) {
+      const daily = sc.winner.daily;
+      const ser = SERIES.map((s2, i) => ({ label: s2.label, var: s2.var,
+        points: daily.filter((r) => r["brier_" + ["combined", "model", "market"][i]] != null)
+          .map((r) => ({ t: parseD(r.date).getTime(), v: r["brier_" + ["combined", "model", "market"][i]] })) }));
+      const ds = daily.map((r) => r.date).sort();
+      panels.push({ title: "Score de Brier quotidien (vainqueur, plus bas = mieux)", series: ser, yMax: 1, yMin: 0,
+        yTicks: [0, 0.25, 0.5, 0.75, 1], x: [parseD(ds[0]), parseD(ds[ds.length - 1])], fmt: (v) => pts(v, 3) });
+    }
+    c.replaceChildren();
+    if (panels.length) {
+      legend($("legend-acc"), SERIES, "line");
+      const p = panels[0];
+      const box = h("div", {}, c);
+      smallLines(box, [p], { xDomain: p.x, xTicks: monthTicks(p.x[0], p.x[1]), vFmt: p.fmt, yFmt: (t) => pts(t, 2), height: 160, minW: 5000 });
+    } else {
+      $("legend-acc").replaceChildren();
+    }
+    const yrs = Array.from(new Set(bt.map((r) => r.year))).sort();
+    const btPanels = yrs.map((y) => {
+      const rows = bt.filter((r) => r.year === y).sort((a, b) => (a.asof < b.asof ? -1 : 1));
+      const win = (bs[String(y)] || {}).winner || "";
+      return { title: `${y} · chance de victoire donnée à ${win.includes(" ") ? win : "Emmanuel " + win}`, note: "vainqueur réel ; rejoué semaine par semaine",
+        series: [{ label: "modèle rejoué", var: "--series-1", points: rows.map((r) => ({ t: parseD(r.asof).getTime(), v: 100 * r.p_winner })) }],
+        yMax: 100, yTicks: [0, 25, 50, 75, 100], x: [parseD(rows[0].asof), parseD(rows[rows.length - 1].asof)] };
+    });
+    for (const p of btPanels) {
+      const box = h("div", {}, c);
+      smallLines(box, [p], { xDomain: p.x, xTicks: monthTicks(p.x[0], p.x[1]), vFmt: (v) => pts(v, 0) + " %", yFmt: (t) => t + " %", height: 140, minW: 5000 });
+    }
+    table($("table-acc"), ["Élection", "Date", "Jours avant le vote", "Chance donnée au vainqueur", "Brier", "Brier au hasard"],
+      bt.slice().sort((a, b) => (a.asof < b.asof ? 1 : -1)).map((r) => [String(r.year), d2s(r.asof), String(r.T), pct(r.p_winner), pts(r.brier, 3), pts(r.brier_uniform, 3)]));
+  }
+
   function renderMeta() {
     $("d-first").textContent = d2s(DATA.meta.first_round);
     $("d-second").textContent = d2s(DATA.meta.second_round);
@@ -617,6 +675,7 @@
     if (!DATA) return;
     renderMeta(); renderHero(); renderWin(); renderQual(); renderPairs(); renderShare();
     renderHistory(); renderPolls(); renderH2H(); renderHouse(); renderAlt(); renderEcon(); renderEvents();
+    renderAccuracy();
   }
 
   // ---------------------------------------------------------------- theme

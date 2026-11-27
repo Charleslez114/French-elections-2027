@@ -9,7 +9,7 @@ import sys
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="fe27", description="French presidential election 2027 forecast")
-    ap.add_argument("command", choices=["collect", "model", "backtest", "all"])
+    ap.add_argument("command", choices=["collect", "model", "backtest", "score", "verify-ledger", "all"])
     ap.add_argument("--sims", type=int, default=20000)
     ap.add_argument("--no-backfill", action="store_true")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -25,6 +25,15 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(pipeline.collect(), indent=1))
     if args.command == "backtest":
         print(json.dumps(backtest.run(), indent=1, default=str))
+        print(json.dumps(backtest.winprob(), indent=1, default=str))
+    if args.command == "score":
+        from . import scoring
+        out = scoring.write()
+        print(json.dumps({k: v for k, v in out.items() if k not in ("winner", "qualify")}, indent=1, default=str))
+    if args.command == "verify-ledger":
+        from . import ledger
+        n = ledger.verify(str(pipeline.today()))
+        print(f"ledger OK: {n} past rows unchanged")
     if args.command in ("model", "all") and not pipeline.in_blackout():
         st = pipeline.model(n_sims=args.sims, backfill=not args.no_backfill)
         res = st["sim"]

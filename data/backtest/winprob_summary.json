@@ -1,0 +1,36 @@
+{
+  "2017": {
+    "winner": "Macron",
+    "brier_mean": 0.7943413821428571,
+    "uniform_brier_mean": 0.8964213564213565,
+    "log_mean": 1.3193529189899762,
+    "p_winner_mean": 0.3464214285714286,
+    "p_winner_at": {
+      "140": 0.11375,
+      "90": 0.3825,
+      "60": 0.5255,
+      "30": 0.786,
+      "7": 0.60775
+    },
+    "share_of_weeks_winner_favourite": 0.3142857142857143,
+    "p_finalists_mean": 0.6216892857142857,
+    "n_weeks": 35
+  },
+  "2022": {
+    "winner": "Emmanuel Macron",
+    "brier_mean": 0.03374171428571428,
+    "uniform_brier_mean": 0.9166666666666665,
+    "log_mean": 0.1420185213653862,
+    "p_winner_mean": 0.8702500000000001,
+    "p_winner_at": {
+      "140": 0.927,
+      "90": 0.82925,
+      "60": 0.871,
+      "30": 0.97575,
+      "7": 0.96675
+    },
+    "share_of_weeks_winner_favourite": 1.0,
+    "p_finalists_mean": 0.7839107142857143,
+    "n_weeks": 35
+  }
+}

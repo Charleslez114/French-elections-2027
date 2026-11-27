@@ -37,6 +37,7 @@ ELECTIONS = {
                     "Philippe Poutou": 1.09, "François Asselineau": 0.92, "Nathalie Arthaud": 0.64,
                     "Cheminade": 0.18},
         "runoff": ("Macron", "Marine Le Pen", 66.10),
+        "winner": "Macron",
     },
     2022: {
         "first_round": dt.date(2022, 4, 10),
@@ -45,6 +46,7 @@ ELECTIONS = {
                     "Jean Lassalle": 3.13, "Fabien Roussel": 2.28, "Nicolas Dupont-Aignan": 2.06,
                     "Anne Hidalgo": 1.75, "Philippe Poutou": 0.77, "Nathalie Arthaud": 0.56},
         "runoff": ("Emmanuel Macron", "Marine Le Pen", 58.55),
+        "winner": "Emmanuel Macron",
     },
 }
 
@@ -161,6 +163,69 @@ def summarise(err: pd.DataFrame, ro: pd.DataFrame) -> dict:
         out["runoff_rmse_logit"] = {str(y): float(np.sqrt((g.err_logit ** 2).mean())) for y, g in ro.groupby("year")}
     (config.PROCESSED / "calibration.json").write_text(json.dumps(out, indent=2, default=str))
     return out
+
+
+def winprob(step_days: int = 7, horizon_days: int = 245, n: int = 4000) -> dict:
+    """Full simulation replayed through 2017 and 2022, leave-one-election-out.
+
+    For each campaign week, the two rounds are simulated with the polls
+    known that day and with the drift / runoff parameters calibrated on the
+    *other* election only, then scored against the real outcome. The final
+    list of candidates is taken as known (no candidacy uncertainty), which
+    flatters early dates a little."""
+    from .model import simulate as sim
+    from .scoring import brier_multiclass, log_score
+
+    err = pd.read_csv(BT / "errors_first_round.csv")
+    ro = pd.read_csv(BT / "errors_runoff.csv")
+    loaders = {2017: load_2017, 2022: load_2022}
+    rows = []
+    for year, spec in ELECTIONS.items():
+        a, b = fit_drift(err[err.year != year])
+        other = ro[ro.year != year]
+        params = sim.SimParams(n=n, use_calibration=False, drift_a=a, drift_b=b,
+                               runoff_a=float(np.sqrt((other.err_logit ** 2).mean())),
+                               rn_runoff_bias=0.6 * float(other.err_logit.mean()))
+        fr, sr = loaders[year]()
+        e_day, winner = spec["first_round"], spec["winner"]
+        finalists = sorted(spec["results"], key=lambda c: -spec["results"][c])[:2]
+        field = [c for c in spec["results"] if c in set(fr.candidate)]
+        for T in range(horizon_days, 1, -step_days):
+            asof = e_day - dt.timedelta(days=T)
+            try:
+                f1 = frm.fit(fr, asof)
+            except ValueError:
+                continue
+            avail = [c for c in field if c in f1.level]
+            if winner not in avail or len(avail) < len(field) - 2:
+                continue
+            ballot = {c: (1.0 if c in avail else 0.0) for c in f1.candidates}
+            res = sim.run(f1, rom.fit(sr, asof), ballot, None, params, election=e_day)
+            rows.append({
+                "year": year, "T": T, "asof": asof,
+                "p_winner": res.p_win.get(winner, 0.0),
+                "brier": brier_multiclass(res.p_win, winner),
+                "log": log_score(res.p_win.get(winner)),
+                "brier_uniform": brier_multiclass({c: 1 / len(avail) for c in avail}, winner),
+                "p_finalists": float(np.mean([res.p_qualify.get(f, 0.0) for f in finalists])),
+                "favourite": max(res.p_win, key=res.p_win.get),
+            })
+    df = pd.DataFrame(rows)
+    df.to_csv(BT / "winprob.csv", index=False)
+    summary = {}
+    for year, g in df.groupby("year"):
+        summary[str(year)] = {
+            "winner": ELECTIONS[year]["winner"],
+            "brier_mean": float(g.brier.mean()), "uniform_brier_mean": float(g.brier_uniform.mean()),
+            "log_mean": float(g.log.mean()),
+            "p_winner_mean": float(g.p_winner.mean()),
+            "p_winner_at": {str(t): float(g.loc[(g["T"] - t).abs().idxmin(), "p_winner"]) for t in (140, 90, 60, 30, 7)},
+            "share_of_weeks_winner_favourite": float((g.favourite == ELECTIONS[year]["winner"]).mean()),
+            "p_finalists_mean": float(g.p_finalists.mean()),
+            "n_weeks": int(len(g)),
+        }
+    (BT / "winprob_summary.json").write_text(json.dumps(summary, indent=2))
+    return summary
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@ import logging
 import numpy as np
 import pandas as pd
 
-from . import config
+from . import config, ledger
 from .collect import altdata as altcol
 from .collect import markets as mk
 from .collect import polls as pollmod
@@ -149,6 +149,8 @@ def model(n_sims: int = 20000, backfill: bool = True) -> dict:
     mkt_win = mk.consensus(snap, "winner")
     mkt_q = mk.consensus(snap, "qualify")
     rows = forecast_rows(res, mkt_win, mkt_q, "live")
+    if asof == t:  # only a genuine run of the day goes into the journal
+        ledger.append(ledger.rows_from_history(rows))
 
     hist = pd.read_csv(HISTORY, parse_dates=["date"]) if HISTORY.exists() else pd.DataFrame()
     if not hist.empty:
@@ -176,6 +178,7 @@ def model(n_sims: int = 20000, backfill: bool = True) -> dict:
     state = {"asof": asof, "fr": f1, "ro": f2, "sim": res, "alt": alt_res, "markets": {
         "winner": mkt_win, "qualify": mkt_q, "ballot": ballot}, "history": hist, "nowcast": nowcast,
         "polls": p, "snapshot": snap, "altraw": alt}
-    from . import export
+    from . import export, scoring
+    scoring.write()
     export.write(state)
     return state

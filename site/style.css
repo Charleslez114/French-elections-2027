@@ -129,6 +129,9 @@ svg .cell:hover, svg .cell:focus { stroke: var(--text-primary); stroke-width: 1.
 
 .sm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px 18px; }
 .sm-grid.sm-3 { grid-template-columns: 1fr; }
+#chart-acc { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+#chart-acc > div { min-width: 0; }
+.card-head a { color: var(--series-1); }
 .sm-panel h3 { font-size: 13px; font-weight: 600; margin: 0 0 2px; display: flex; gap: 6px; align-items: center; }
 .sm-panel .sm-note { font-size: 12px; color: var(--text-secondary); margin: 0 0 4px; }
 

@@ -99,6 +99,15 @@ def write(state: dict) -> dict:
         econ = econ[econ.date >= "2021-01-01"]
     events = state["polls"]["campaign_events"]
     events = events[pd.to_datetime(events.date) >= pd.Timestamp(dt.date(2026, 1, 1))] if not events.empty else events
+    scores_path = config.FORECASTS / "scores.json"
+    bt_dir = config.DATA / "backtest"
+    accuracy = {
+        "scores": json.loads(scores_path.read_text()) if scores_path.exists() else {},
+        "backtest_summary": json.loads((bt_dir / "winprob_summary.json").read_text())
+        if (bt_dir / "winprob_summary.json").exists() else {},
+        "backtest": _records(pd.read_csv(bt_dir / "winprob.csv")[["year", "asof", "T", "p_winner", "brier", "brier_uniform"]])
+        if (bt_dir / "winprob.csv").exists() else [],
+    }
     status_path = config.PROCESSED / "collect_status.json"
     alt_status_path = config.RAW / "altdata_status.csv"
     cal_path = config.PROCESSED / "calibration.json"
@@ -134,6 +143,7 @@ def write(state: dict) -> dict:
         "alt_series": alt_series, "surge": surge,
         "economy": _records(econ),
         "events": _records(events[["date", "text"]]) if not events.empty else [],
+        "accuracy": accuracy,
     }
     out = _clean(out)
     config.SITE_OUT.mkdir(exist_ok=True)

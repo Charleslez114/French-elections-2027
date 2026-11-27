@@ -13,7 +13,7 @@ Ce document décrit comment le projet transforme les sondages, les marchés pré
 7. [Simulation de Monte-Carlo](#7-simulation-de-monte-carlo)
 8. [Calibration historique (2017 et 2022)](#8-calibration-historique-2017-et-2022)
 9. [Marchés prédictifs et prévision combinée](#9-marchés-prédictifs-et-prévision-combinée)
-10. [Historique des prévisions](#10-historique-des-prévisions)
+10. [Archivage et notation des prévisions](#10-archivage-et-notation-des-prévisions)
 11. [Limites connues](#11-limites-connues)
 12. [Cadre légal](#12-cadre-légal)
 13. [Références](#13-références)
@@ -204,14 +204,56 @@ puis renormalisation. Les poids égaux sont un choix par défaut délibéré : s
 
 Le tableau de bord affiche toujours les trois chiffres : modèle, marchés et prévision combinée.
 
-## 10. Historique des prévisions
+## 10. Archivage et notation des prévisions
 
-`data/forecasts/history.csv` contient une ligne par jour et par candidat.
+`src/fe27/ledger.py`, `src/fe27/scoring.py`
 
-- Lignes `live` : les prévisions réellement publiées chaque jour.
-- Lignes `backfill` (avant le premier jour de collecte) : le modèle recalculé pour chaque date depuis le 8 juillet 2026 (candidature de Marine Le Pen après l'arrêt d'appel), avec les seuls sondages connus à cette date. Elles utilisent en revanche les probabilités de candidature d'aujourd'hui et aucun ajustement alt data, ce qui avantage légèrement ces dates passées. Les prix de marché proviennent de l'historique Polymarket.
+### 10.1 Un journal qu'on ne peut pas réécrire
 
-À l'issue de l'élection, l'historique `live` permettra de mesurer la performance réelle (score de Brier, log-score) du modèle, des marchés et de la combinaison.
+Chaque jour, les probabilités publiées sont ajoutées à `data/forecasts/ledger.csv`, une ligne par candidat. Chaque ligne contient :
+
+- la probabilité de victoire et de qualification selon le modèle, les marchés et la prévision combinée ;
+- la probabilité d'arriver en tête au premier tour ;
+- l'intervalle du score de premier tour (10e, 50e et 90e centiles) ;
+- l'heure de publication et la version du code (`model_version`, le commit Git), pour que les changements de modèle restent visibles au moment de la notation.
+
+Le fichier n'accepte que des ajouts :
+
+- un passage ne peut écrire que le bloc du jour, ou le remplacer s'il tourne plusieurs fois le même jour ;
+- `ledger.append` refuse toute écriture sur un jour passé ;
+- le workflow exécute `fe27 verify-ledger` avant chaque commit, ce qui compare le fichier à sa dernière version publiée. Si une prévision passée a changé, le workflow s'arrête.
+
+Comme le fichier est commité chaque jour, l'historique Git date aussi chaque prévision. On ne pourra donc pas « améliorer » le passé après coup.
+
+`data/forecasts/history.csv` est différent : il est recalculé à chaque passage et contient aussi les jours rétro-calculés (lignes `backfill`, recalculées pour chaque date depuis le 8 juillet 2026 avec les seuls sondages connus à cette date, mais avec les probabilités de candidature d'aujourd'hui et sans ajustement alt data). Il sert aux graphiques, pas à la notation.
+
+### 10.2 Notation après le vote
+
+Le soir de chaque tour, il suffit de remplir `config/results.yaml` (scores du premier tour, finalistes, vainqueur) puis de lancer `fe27 score`. Le workflow le fait aussi chaque jour. Le résultat va dans `data/forecasts/scores.json` et sur le tableau de bord. Pour chaque source (modèle, marchés, combinée) et pour chaque jour archivé, on calcule :
+
+| Mesure | Définition | Lecture |
+|---|---|---|
+| Score de Brier du vainqueur | $\sum_c (p_c - \mathbb 1[c \text{ gagne}])^2$, avec une case « autre » pour la probabilité non attribuée | 0 = parfait, 2 = pire possible ; un tirage au hasard entre $K$ candidats fait $1 - 1/K$ |
+| Log-score | $-\ln p(\text{vainqueur})$ | punit fortement les erreurs très confiantes |
+| Brier de qualification | moyenne sur les candidats de $(p_q - \mathbb 1[\text{qualifié}])^2$ | même lecture, sur le premier tour |
+| Score de premier tour | erreur absolue de la médiane, part des résultats dans l'intervalle 10–90 % | la couverture devrait être proche de 80 % |
+
+Les mesures sont aussi données par horizon (plus de 120 jours, 61–120, 31–60, 8–30, dernière semaine). La question à trancher : le modèle, les marchés ou leur combinaison étaient-ils les plus justes, et à partir de quand ?
+
+Une seule élection ne suffit pas à prouver qu'un modèle est bon ou mauvais : un favori à 70 % qui perd reste un événement fréquent. La notation dit surtout lequel des trois a été le plus juste, et si les probabilités annoncées étaient réalistes (calibration).
+
+### 10.3 Ce qu'on peut déjà mesurer : 2017 et 2022 rejoués
+
+En attendant 2027, `fe27 backtest` rejoue la simulation complète, semaine par semaine, sur les huit derniers mois des campagnes 2017 et 2022. Il n'utilise que les sondages connus à chaque date, et les paramètres d'incertitude sont calibrés **sur l'autre élection uniquement** (validation croisée). La liste finale des candidats est supposée connue, ce qui avantage un peu les dates les plus anciennes.
+
+| | 2017 (Macron) | 2022 (Macron) |
+|---|---|---|
+| Chance moyenne donnée au vainqueur | 35 % | 87 % |
+| À 140 jours, 60 jours, 7 jours du vote | 11 %, 53 %, 61 % | 93 %, 87 %, 97 % |
+| Semaines où le vainqueur était favori | 31 % | 100 % |
+| Score de Brier moyen (hasard) | 0,79 (0,90) | 0,03 (0,92) |
+
+En 2022, le vainqueur a été bien identifié de bout en bout. En 2017, la campagne a basculé avec l'affaire Fillon (fin janvier) : le modèle ne donnait que 11 % à Macron en décembre, mais il bat le hasard et devient favori dès février. C'est l'ordre de grandeur à garder en tête pour 2027 : à cinq mois du vote, un événement de campagne peut retourner la course.
 
 ## 11. Limites connues
 

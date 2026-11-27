@@ -68,7 +68,8 @@ pip install -e ".[dev,trends]"
 
 fe27 collect      # sondages, marchés, alt data, économie
 fe27 model        # agrégation, simulations, export vers _site/
-fe27 backtest     # recalibration sur 2017 et 2022
+fe27 backtest     # recalibration et rejeu des campagnes 2017 et 2022
+fe27 score        # notation du journal des prévisions (après le vote)
 pytest            # tests
 
 python -m http.server -d _site 8000   # puis http://localhost:8000
@@ -85,17 +86,28 @@ src/fe27/model/
   altdata.py                pics d'attention, tonalité, ridge bayésienne
   simulate.py               Monte-Carlo des deux tours
   ensemble.py               combinaison modèle × marchés
-src/fe27/backtest.py        calibration sur 2017 et 2022
+src/fe27/backtest.py        calibration et rejeu de 2017 et 2022
+src/fe27/ledger.py          journal des prévisions publiées (ajout seul)
+src/fe27/scoring.py         notation après le vote (Brier, log-score, calibration)
+config/results.yaml         résultats officiels, à remplir les soirs d'élection
 src/fe27/pipeline.py        orchestration quotidienne
 site/                       tableau de bord (HTML/SVG, sans dépendance)
 data/raw/                   données collectées (versionnées : l'historique fait partie du projet)
-data/forecasts/             prévisions quotidiennes (history.csv, latest.json)
+data/forecasts/             ledger.csv (journal), history.csv (graphiques), latest.json, scores.json
 .github/workflows/          exécution quotidienne et déploiement GitHub Pages
 ```
 
 ## Validation historique
 
 Rejoué semaine par semaine sur 2017 et 2022 avec les seuls sondages disponibles à chaque date, l'agrégateur se trompe en moyenne de **1,3 à 2,2 points par candidat dans le dernier mois** et de **2,6 à 4 points deux à quatre mois avant** (détails : [METHODOLOGY.md §8](METHODOLOGY.md#8-calibration-historique-2017-et-2022)). Ces erreurs fixent l'incertitude des simulations.
+
+## Suivi de la précision
+
+Chaque prévision publiée est archivée dans [`data/forecasts/ledger.csv`](data/forecasts/ledger.csv), une ligne par jour et par candidat (modèle, marchés, combinée), avec l'heure de publication et la version du code. Le pipeline refuse de modifier un jour passé et vérifie le fichier avant chaque commit. On ne peut donc pas réécrire l'historique après coup.
+
+Le soir de chaque tour, remplir [`config/results.yaml`](config/results.yaml) suffit. La notation (score de Brier, log-score, calibration des intervalles) compare alors le modèle, les marchés et la combinaison jour par jour. Elle s'affiche sur le tableau de bord et dans [`data/forecasts/scores.json`](data/forecasts/scores.json).
+
+En attendant, le modèle rejoué sur les campagnes passées donnait en moyenne **87 % de chances à Emmanuel Macron en 2022** (score de Brier 0,03, contre 0,92 au hasard), mais seulement **35 % en 2017**, l'année de l'affaire Fillon (Brier 0,79, contre 0,90 au hasard). Détails : [METHODOLOGY.md §10](METHODOLOGY.md#10-archivage-et-notation-des-prévisions).
 
 ## Limites et cadre légal
 

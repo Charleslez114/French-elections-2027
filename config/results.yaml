@@ -1,0 +1,16 @@
+# Official results, to fill in on election nights (Ministère de l'Intérieur,
+# then the Conseil constitutionnel's proclamation). `fe27 score` grades the
+# forecast journal (data/forecasts/ledger.csv) against them.
+#
+# Candidate names must match those of the dashboard / ledger.
+
+first_round:
+  date: 2027-04-18
+  # share of expressed votes, e.g. {"Marine Le Pen": 31.2, "Jean-Luc Mélenchon": 18.4, ...}
+  shares: {}
+
+second_round:
+  date: 2027-05-02
+  # the two finalists, e.g. ["Marine Le Pen", "David Lisnard"]
+  finalists: []
+  winner: null
