@@ -1,26 +1,26 @@
 date,source,market,candidate,prob,volume
-2026-11-27,polymarket,winner,Marine Le Pen,0.4415,6486724.561669999
-2026-11-27,polymarket,winner,Jordan Bardella,0.0135,4183132.2834220007
-2026-11-27,polymarket,winner,Éric Zemmour,0.0035,4160016.6849009995
-2026-11-27,polymarket,winner,Édouard Philippe,0.041999999999999996,4071985.949445001
-2026-11-27,polymarket,winner,David Lisnard,0.2395,9247598.893825
-2026-11-27,polymarket,winner,Xavier Bertrand,0.001,7326318.2338390015
+2026-11-27,polymarket,winner,Marine Le Pen,0.4415,6486724.56167
+2026-11-27,polymarket,winner,Jordan Bardella,0.0135,4183132.2834220002
+2026-11-27,polymarket,winner,Éric Zemmour,0.0035,4160016.684900999
+2026-11-27,polymarket,winner,Édouard Philippe,0.041999999999999996,4071985.949445
+2026-11-27,polymarket,winner,David Lisnard,0.2395,9248551.542159
+2026-11-27,polymarket,winner,Xavier Bertrand,0.001,7326318.233839001
 2026-11-27,polymarket,winner,Laurent Wauquiez,0.001,3709336.4822650007
 2026-11-27,polymarket,winner,François Ruffin,0.001,4930209.688626999
-2026-11-27,polymarket,winner,Gabriel Attal,0.0035,4514294.242093
+2026-11-27,polymarket,winner,Gabriel Attal,0.0035,4514294.242093001
 2026-11-27,polymarket,winner,Bruno Retailleau,0.0035,4783522.931421999
-2026-11-27,polymarket,winner,François Hollande,0.0465,3933657.7596400003
-2026-11-27,polymarket,winner,Raphaël Glucksmann,0.0115,4258447.421743999
-2026-11-27,polymarket,winner,Jean-Luc Mélenchon,0.14500000000000002,4411511.421766001
+2026-11-27,polymarket,winner,François Hollande,0.0465,3933657.75964
+2026-11-27,polymarket,winner,Raphaël Glucksmann,0.0115,4258447.421744
+2026-11-27,polymarket,winner,Jean-Luc Mélenchon,0.14500000000000002,4411654.271766
 2026-11-27,polymarket,winner,Marine Tondelier,0.001,4737552.499947
 2026-11-27,polymarket,winner,Fabien Roussel,0.001,4892635.453008001
 2026-11-27,polymarket,winner,Olivier Faure,0.001,6435165.744355001
 2026-11-27,polymarket,winner,Dominique de Villepin,0.010499999999999999,4695222.310655001
 2026-11-27,polymarket,winner,Ségolène Royal,0.001,6996086.052871
-2026-11-27,polymarket,winner,François Asselineau,0.001,6383506.129117001
+2026-11-27,polymarket,winner,François Asselineau,0.001,6383506.129117
 2026-11-27,polymarket,winner,Clémentine Autain,0.001,4996099.031528
 2026-11-27,polymarket,winner,Nicolas Dupont-Aignan,0.001,5002207.895843
-2026-11-27,polymarket,winner,Michel Barnier,0.001,5330742.287683999
+2026-11-27,polymarket,winner,Michel Barnier,0.001,5330742.287684
 2026-11-27,polymarket,winner,Valérie Pécresse,0.001,4074943.5542620006
 2026-11-27,polymarket,winner,François Bayrou,0.001,5955334.321652
 2026-11-27,polymarket,winner,Élisabeth Borne,0.001,5558939.111541
@@ -29,9 +29,9 @@ date,source,market,candidate,prob,volume
 2026-11-27,polymarket,winner,Gérald Darmanin,0.001,2199619.53079
 2026-11-27,polymarket,winner,Carole Delga,0.001,4748688.773387
 2026-11-27,polymarket,winner,Bernard Cazeneuve,0.001,2755674.0482779993
-2026-11-27,polymarket,winner,Manuel Bompard,0.001,5271841.483262999
+2026-11-27,polymarket,winner,Manuel Bompard,0.001,5271841.483263
 2026-11-27,polymarket,winner,Mathilde Panot,0.001,6447226.687722002
-2026-11-27,polymarket,winner,Sarah Knafo,0.0015,3917760.6781090004
+2026-11-27,polymarket,winner,Sarah Knafo,0.0015,3917760.6781089995
 2026-11-27,polymarket,winner,Juan Branco,0.001,2394454.423277
 2026-11-27,polymarket,winner,Clémence Guetté,0.001,4303732.675065001
 2026-11-27,polymarket,winner,Sébastien Lecornu,0.0015,3055677.7046560002
@@ -40,23 +40,23 @@ date,source,market,candidate,prob,volume
 2026-11-27,polymarket,winner,Yannick Jadot,0.001,751493.243586
 2026-11-27,polymarket,winner,François Baroin,0.001,2137817.0677830004
 2026-11-27,polymarket,winner,Marion Maréchal,0.001,1189720.7430000002
-2026-11-27,polymarket,winner,Christine Lagarde,0.035500000000000004,3669776.785208999
+2026-11-27,polymarket,winner,Christine Lagarde,0.035500000000000004,3669778.835209
 2026-11-27,polymarket,winner,Natacha Polony,0.001,213045.511
 2026-11-27,polymarket,winner,Anasse Kazib,0.001,4100.0
 2026-11-27,polymarket,winner,Sylvain Durif,0.001,101386.0
 2026-11-27,polymarket,winner,Teddy Riner,0.0035,1565064.192317
-2026-11-27,polymarket,qualify,Marine Le Pen,0.85,44076.658124
+2026-11-27,polymarket,qualify,Marine Le Pen,0.85,44076.65812400001
 2026-11-27,polymarket,qualify,Jordan Bardella,0.065,25215.126529999998
 2026-11-27,polymarket,qualify,Éric Zemmour,0.0185,1308.321515
-2026-11-27,polymarket,qualify,Édouard Philippe,0.05500000000000001,20956.855007
-2026-11-27,polymarket,qualify,David Lisnard,0.2875,309361.77291500004
+2026-11-27,polymarket,qualify,Édouard Philippe,0.05500000000000001,20956.855007000002
+2026-11-27,polymarket,qualify,David Lisnard,0.2875,309361.7729150001
 2026-11-27,polymarket,qualify,Xavier Bertrand,0.023,4370.916766
 2026-11-27,polymarket,qualify,Laurent Wauquiez,0.024,2171.352187
 2026-11-27,polymarket,qualify,François Ruffin,0.017499999999999998,11595.430067000001
 2026-11-27,polymarket,qualify,Gabriel Attal,0.0335,10306.60088
 2026-11-27,polymarket,qualify,Bruno Retailleau,0.0435,4728.336773
-2026-11-27,polymarket,qualify,François Hollande,0.057499999999999996,22535.804516999997
-2026-11-27,polymarket,qualify,Raphaël Glucksmann,0.065,19899.681119000004
+2026-11-27,polymarket,qualify,François Hollande,0.057499999999999996,22535.804517
+2026-11-27,polymarket,qualify,Raphaël Glucksmann,0.0645,19899.681119000004
 2026-11-27,polymarket,qualify,Jean-Luc Mélenchon,0.5,44987.923309000005
 2026-11-27,polymarket,qualify,Marine Tondelier,0.0225,5515.288576000002
 2026-11-27,polymarket,qualify,Fabien Roussel,0.032,8404.547845
@@ -69,7 +69,7 @@ date,source,market,candidate,prob,volume
 2026-11-27,polymarket,qualify,Michel Barnier,0.022,3539.0256820000004
 2026-11-27,polymarket,qualify,Valérie Pécresse,0.0245,3278.706
 2026-11-27,polymarket,qualify,François Bayrou,0.0315,4713.713823000001
-2026-11-27,polymarket,qualify,Élisabeth Borne,0.0305,7492.134942
+2026-11-27,polymarket,qualify,Élisabeth Borne,0.0315,7492.134942
 2026-11-27,polymarket,qualify,Yaël Braun-Pivet,0.026000000000000002,4821.710079000001
 2026-11-27,polymarket,qualify,Jean Castex,0.021500000000000002,3440.738141
 2026-11-27,polymarket,qualify,Gérald Darmanin,0.028499999999999998,3039.6847089999997
@@ -77,25 +77,25 @@ date,source,market,candidate,prob,volume
 2026-11-27,polymarket,qualify,Bernard Cazeneuve,0.035500000000000004,6054.981705
 2026-11-27,polymarket,qualify,Manuel Bompard,0.03,7548.4011279999995
 2026-11-27,polymarket,qualify,Mathilde Panot,0.0195,1922.2970210000003
-2026-11-27,polymarket,qualify,Sarah Knafo,0.0495,9292.223517
-2026-11-27,polymarket,qualify,Juan Branco,0.028999999999999998,5930.505893
+2026-11-27,polymarket,qualify,Sarah Knafo,0.049,9292.223517
+2026-11-27,polymarket,qualify,Juan Branco,0.0295,5930.505893
 2026-11-27,polymarket,qualify,Clémence Guetté,0.019,4523.159138
 2026-11-27,polymarket,qualify,Sébastien Lecornu,0.031,3871.194894
-2026-11-27,polymarket,qualify,Christine Lagarde,0.065,13283.133753000002
+2026-11-27,polymarket,qualify,Christine Lagarde,0.065,13283.133753
 2026-11-27,polymarket,ballot,Marine Le Pen,0.9,50231.11312999999
 2026-11-27,polymarket,ballot,Jordan Bardella,0.07,35139.380823
 2026-11-27,polymarket,ballot,Éric Zemmour,0.615,29463.580185000003
-2026-11-27,polymarket,ballot,Édouard Philippe,0.565,33032.504635
-2026-11-27,polymarket,ballot,David Lisnard,0.85,43596.074132999995
-2026-11-27,polymarket,ballot,Xavier Bertrand,0.10600000000000001,17662.298244999998
+2026-11-27,polymarket,ballot,Édouard Philippe,0.565,33032.504635000005
+2026-11-27,polymarket,ballot,David Lisnard,0.85,43596.074133
+2026-11-27,polymarket,ballot,Xavier Bertrand,0.10750000000000001,17662.298245
 2026-11-27,polymarket,ballot,Laurent Wauquiez,0.033,21657.968348000002
 2026-11-27,polymarket,ballot,François Ruffin,0.0235,6179.181613999998
 2026-11-27,polymarket,ballot,Gabriel Attal,0.14,29280.855773999996
-2026-11-27,polymarket,ballot,Bruno Retailleau,0.21500000000000002,26832.199504
-2026-11-27,polymarket,ballot,François Hollande,0.395,59472.46188599999
+2026-11-27,polymarket,ballot,Bruno Retailleau,0.21500000000000002,26832.199503999993
+2026-11-27,polymarket,ballot,François Hollande,0.395,59472.461886
 2026-11-27,polymarket,ballot,Raphaël Glucksmann,0.855,39251.463858
 2026-11-27,polymarket,ballot,Jean-Luc Mélenchon,0.9695,34472.697112
-2026-11-27,polymarket,ballot,Marine Tondelier,0.135,25492.011676999995
+2026-11-27,polymarket,ballot,Marine Tondelier,0.135,25492.011677
 2026-11-27,polymarket,ballot,Fabien Roussel,0.7949999999999999,9768.333415000001
 2026-11-27,polymarket,ballot,Olivier Faure,0.031,9304.062021
 2026-11-27,polymarket,ballot,Dominique de Villepin,0.425,31736.047129000002
@@ -114,19 +114,19 @@ date,source,market,candidate,prob,volume
 2026-11-27,polymarket,ballot,Bernard Cazeneuve,0.0465,14179.688173
 2026-11-27,polymarket,ballot,Manuel Bompard,0.04,4602.8076759999985
 2026-11-27,polymarket,ballot,Mathilde Panot,0.0275,3461.791988
-2026-11-27,polymarket,ballot,Sarah Knafo,0.13,46847.387319999994
+2026-11-27,polymarket,ballot,Sarah Knafo,0.13,46847.38732
 2026-11-27,polymarket,ballot,Sébastien Lecornu,0.034,9278.521256
 2026-11-27,polymarket,ballot,Jean-Michel Fauvergue,0.0495,4582.303879
 2026-11-27,polymarket,ballot,Nathalie Arthaud,0.935,10965.787572999998
 2026-11-27,polymarket,ballot,Delphine Batho,0.024,5296.4358059999995
-2026-11-27,polymarket,ballot,Jérôme Guedj,0.027999999999999997,8706.743723999998
-2026-11-27,polymarket,ballot,Karim Bouamrane,0.0265,11456.083028
+2026-11-27,polymarket,ballot,Jérôme Guedj,0.0275,8706.743723999998
+2026-11-27,polymarket,ballot,Karim Bouamrane,0.028999999999999998,11456.083028
 2026-11-27,polymarket,ballot,Michel-Edouard Leclerc,0.0395,11878.946665000001
 2026-11-27,polymarket,ballot,Manuel Valls,0.03949999999999999,1282.6946710000002
-2026-11-27,polymarket,ballot,Teddy Riner,0.323,103009.737053
-2026-11-27,polymarket,ballot,Matthieu Pigasse,0.048,22295.3555
-2026-11-27,polymarket,ballot,Juan Branco,0.046,14989.746532000001
-2026-11-27,polymarket,ballot,Philippe de Villiers,0.0305,4733.7168169999995
+2026-11-27,polymarket,ballot,Teddy Riner,0.323,103009.73705299999
+2026-11-27,polymarket,ballot,Matthieu Pigasse,0.049,22295.3555
+2026-11-27,polymarket,ballot,Juan Branco,0.0445,14989.746532000001
+2026-11-27,polymarket,ballot,Philippe de Villiers,0.0295,4733.7168169999995
 2026-11-27,polymarket,ballot,Bally Bagayoko,0.046,11693.182295000004
 2026-11-27,polymarket,ballot,Natacha Polony,0.22999999999999998,1461.085073
 2026-11-27,polymarket,ballot,Christine Lagarde,0.11,12973.961525

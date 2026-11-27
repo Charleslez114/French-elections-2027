@@ -5338,6 +5338,8 @@ date,candidate,source,metric,value
 2026-09-04,Marine Tondelier,wikipedia,views,2017.0
 2026-09-04,Olivier Faure,google_trends,interest,0.0
 2026-09-04,Olivier Faure,wikipedia,views,625.0
+2026-09-04,Raphaël Glucksmann,gdelt,articles,15.0
+2026-09-04,Raphaël Glucksmann,gdelt,articles_share,0.958582831142439
 2026-09-04,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-09-04,Raphaël Glucksmann,wikipedia,views,4799.0
 2026-09-04,Ségolène Royal,wikipedia,views,1301.0
@@ -5368,6 +5370,8 @@ date,candidate,source,metric,value
 2026-09-05,Marine Tondelier,wikipedia,views,4340.0
 2026-09-05,Olivier Faure,google_trends,interest,10.0
 2026-09-05,Olivier Faure,wikipedia,views,709.0
+2026-09-05,Raphaël Glucksmann,gdelt,articles,12.0
+2026-09-05,Raphaël Glucksmann,gdelt,articles_share,1.1676104851421567
 2026-09-05,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-05,Raphaël Glucksmann,wikipedia,views,4990.0
 2026-09-05,Ségolène Royal,wikipedia,views,1027.0
@@ -5398,6 +5402,8 @@ date,candidate,source,metric,value
 2026-09-06,Marine Tondelier,wikipedia,views,2433.0
 2026-09-06,Olivier Faure,google_trends,interest,10.0
 2026-09-06,Olivier Faure,wikipedia,views,744.0
+2026-09-06,Raphaël Glucksmann,gdelt,articles,17.0
+2026-09-06,Raphaël Glucksmann,gdelt,articles_share,1.7233514116275535
 2026-09-06,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-06,Raphaël Glucksmann,wikipedia,views,4082.0
 2026-09-06,Ségolène Royal,wikipedia,views,3132.0
@@ -5428,6 +5434,8 @@ date,candidate,source,metric,value
 2026-09-07,Marine Tondelier,wikipedia,views,9684.0
 2026-09-07,Olivier Faure,google_trends,interest,40.0
 2026-09-07,Olivier Faure,wikipedia,views,1385.0
+2026-09-07,Raphaël Glucksmann,gdelt,articles,8.0
+2026-09-07,Raphaël Glucksmann,gdelt,articles_share,0.6775125128092209
 2026-09-07,Raphaël Glucksmann,google_trends,interest,1.5873015873015872
 2026-09-07,Raphaël Glucksmann,wikipedia,views,3455.0
 2026-09-07,Ségolène Royal,wikipedia,views,4646.0
@@ -5458,6 +5466,8 @@ date,candidate,source,metric,value
 2026-09-08,Marine Tondelier,wikipedia,views,18771.0
 2026-09-08,Olivier Faure,google_trends,interest,0.0
 2026-09-08,Olivier Faure,wikipedia,views,791.0
+2026-09-08,Raphaël Glucksmann,gdelt,articles,10.0
+2026-09-08,Raphaël Glucksmann,gdelt,articles_share,1.2933598903230812
 2026-09-08,Raphaël Glucksmann,google_trends,interest,12.698412698412698
 2026-09-08,Raphaël Glucksmann,wikipedia,views,6630.0
 2026-09-08,Ségolène Royal,wikipedia,views,2307.0
@@ -5488,6 +5498,8 @@ date,candidate,source,metric,value
 2026-09-09,Marine Tondelier,wikipedia,views,18347.0
 2026-09-09,Olivier Faure,google_trends,interest,0.0
 2026-09-09,Olivier Faure,wikipedia,views,985.0
+2026-09-09,Raphaël Glucksmann,gdelt,articles,9.0
+2026-09-09,Raphaël Glucksmann,gdelt,articles_share,0.5662585410663278
 2026-09-09,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-09-09,Raphaël Glucksmann,wikipedia,views,5271.0
 2026-09-09,Ségolène Royal,wikipedia,views,1652.0
@@ -5518,6 +5530,8 @@ date,candidate,source,metric,value
 2026-09-10,Marine Tondelier,wikipedia,views,7076.0
 2026-09-10,Olivier Faure,google_trends,interest,0.0
 2026-09-10,Olivier Faure,wikipedia,views,615.0
+2026-09-10,Raphaël Glucksmann,gdelt,articles,20.0
+2026-09-10,Raphaël Glucksmann,gdelt,articles_share,1.2898066579819685
 2026-09-10,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-10,Raphaël Glucksmann,wikipedia,views,4164.0
 2026-09-10,Ségolène Royal,wikipedia,views,2205.0
@@ -5548,6 +5562,8 @@ date,candidate,source,metric,value
 2026-09-11,Marine Tondelier,wikipedia,views,4229.0
 2026-09-11,Olivier Faure,google_trends,interest,0.0
 2026-09-11,Olivier Faure,wikipedia,views,500.0
+2026-09-11,Raphaël Glucksmann,gdelt,articles,14.0
+2026-09-11,Raphaël Glucksmann,gdelt,articles_share,0.9075998521908812
 2026-09-11,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-11,Raphaël Glucksmann,wikipedia,views,3718.0
 2026-09-11,Ségolène Royal,wikipedia,views,2256.0
@@ -5578,6 +5594,8 @@ date,candidate,source,metric,value
 2026-09-12,Marine Tondelier,wikipedia,views,4536.0
 2026-09-12,Olivier Faure,google_trends,interest,0.0
 2026-09-12,Olivier Faure,wikipedia,views,462.0
+2026-09-12,Raphaël Glucksmann,gdelt,articles,3.0
+2026-09-12,Raphaël Glucksmann,gdelt,articles_share,0.24821492102628598
 2026-09-12,Raphaël Glucksmann,google_trends,interest,1.5873015873015872
 2026-09-12,Raphaël Glucksmann,wikipedia,views,3037.0
 2026-09-12,Ségolène Royal,wikipedia,views,1240.0
@@ -5608,6 +5626,8 @@ date,candidate,source,metric,value
 2026-09-13,Marine Tondelier,wikipedia,views,3181.0
 2026-09-13,Olivier Faure,google_trends,interest,30.0
 2026-09-13,Olivier Faure,wikipedia,views,2475.0
+2026-09-13,Raphaël Glucksmann,gdelt,articles,0.0
+2026-09-13,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-09-13,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-13,Raphaël Glucksmann,wikipedia,views,3279.0
 2026-09-13,Ségolène Royal,wikipedia,views,1065.0
@@ -5818,6 +5838,8 @@ date,candidate,source,metric,value
 2026-09-20,Marine Tondelier,wikipedia,views,2311.0
 2026-09-20,Olivier Faure,google_trends,interest,0.0
 2026-09-20,Olivier Faure,wikipedia,views,647.0
+2026-09-20,Raphaël Glucksmann,gdelt,articles,13.0
+2026-09-20,Raphaël Glucksmann,gdelt,articles_share,1.2324027112859648
 2026-09-20,Raphaël Glucksmann,google_trends,interest,0.0
 2026-09-20,Raphaël Glucksmann,wikipedia,views,6683.0
 2026-09-20,Ségolène Royal,wikipedia,views,5342.0
@@ -5848,6 +5870,8 @@ date,candidate,source,metric,value
 2026-09-21,Marine Tondelier,wikipedia,views,2237.0
 2026-09-21,Olivier Faure,google_trends,interest,0.0
 2026-09-21,Olivier Faure,wikipedia,views,717.0
+2026-09-21,Raphaël Glucksmann,gdelt,articles,18.0
+2026-09-21,Raphaël Glucksmann,gdelt,articles_share,1.6588332872546308
 2026-09-21,Raphaël Glucksmann,google_trends,interest,11.11111111111111
 2026-09-21,Raphaël Glucksmann,wikipedia,views,11583.0
 2026-09-21,Ségolène Royal,wikipedia,views,8448.0
@@ -5878,6 +5902,8 @@ date,candidate,source,metric,value
 2026-09-22,Marine Tondelier,wikipedia,views,1440.0
 2026-09-22,Olivier Faure,google_trends,interest,0.0
 2026-09-22,Olivier Faure,wikipedia,views,1240.0
+2026-09-22,Raphaël Glucksmann,gdelt,articles,11.0
+2026-09-22,Raphaël Glucksmann,gdelt,articles_share,1.0399039506896453
 2026-09-22,Raphaël Glucksmann,google_trends,interest,12.698412698412698
 2026-09-22,Raphaël Glucksmann,wikipedia,views,6689.0
 2026-09-22,Ségolène Royal,wikipedia,views,5365.0
@@ -5908,6 +5934,8 @@ date,candidate,source,metric,value
 2026-09-23,Marine Tondelier,wikipedia,views,24866.0
 2026-09-23,Olivier Faure,google_trends,interest,10.0
 2026-09-23,Olivier Faure,wikipedia,views,7074.0
+2026-09-23,Raphaël Glucksmann,gdelt,articles,31.0
+2026-09-23,Raphaël Glucksmann,gdelt,articles_share,2.0691910797840034
 2026-09-23,Raphaël Glucksmann,google_trends,interest,12.698412698412698
 2026-09-23,Raphaël Glucksmann,wikipedia,views,11784.0
 2026-09-23,Ségolène Royal,wikipedia,views,13702.0
@@ -5938,6 +5966,8 @@ date,candidate,source,metric,value
 2026-09-24,Marine Tondelier,wikipedia,views,5788.0
 2026-09-24,Olivier Faure,google_trends,interest,10.0
 2026-09-24,Olivier Faure,wikipedia,views,2758.0
+2026-09-24,Raphaël Glucksmann,gdelt,articles,42.0
+2026-09-24,Raphaël Glucksmann,gdelt,articles_share,2.693309050800939
 2026-09-24,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-09-24,Raphaël Glucksmann,wikipedia,views,9216.0
 2026-09-24,Ségolène Royal,wikipedia,views,12108.0
@@ -5968,6 +5998,8 @@ date,candidate,source,metric,value
 2026-09-25,Marine Tondelier,wikipedia,views,3514.0
 2026-09-25,Olivier Faure,google_trends,interest,0.0
 2026-09-25,Olivier Faure,wikipedia,views,1020.0
+2026-09-25,Raphaël Glucksmann,gdelt,articles,3.0
+2026-09-25,Raphaël Glucksmann,gdelt,articles_share,0.5101086531431195
 2026-09-25,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-09-25,Raphaël Glucksmann,wikipedia,views,6713.0
 2026-09-25,Ségolène Royal,wikipedia,views,5096.0
@@ -6028,6 +6060,8 @@ date,candidate,source,metric,value
 2026-09-27,Marine Tondelier,wikipedia,views,5923.0
 2026-09-27,Olivier Faure,google_trends,interest,0.0
 2026-09-27,Olivier Faure,wikipedia,views,774.0
+2026-09-27,Raphaël Glucksmann,gdelt,articles,9.0
+2026-09-27,Raphaël Glucksmann,gdelt,articles_share,1.1629108951829645
 2026-09-27,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-09-27,Raphaël Glucksmann,wikipedia,views,3839.0
 2026-09-27,Ségolène Royal,wikipedia,views,3075.0
@@ -6058,6 +6092,8 @@ date,candidate,source,metric,value
 2026-09-28,Marine Tondelier,wikipedia,views,2723.0
 2026-09-28,Olivier Faure,google_trends,interest,0.0
 2026-09-28,Olivier Faure,wikipedia,views,987.0
+2026-09-28,Raphaël Glucksmann,gdelt,articles,10.0
+2026-09-28,Raphaël Glucksmann,gdelt,articles_share,0.8257297386565378
 2026-09-28,Raphaël Glucksmann,google_trends,interest,1.5873015873015872
 2026-09-28,Raphaël Glucksmann,wikipedia,views,3504.0
 2026-09-28,Ségolène Royal,wikipedia,views,2309.0
@@ -6088,6 +6124,8 @@ date,candidate,source,metric,value
 2026-09-29,Marine Tondelier,wikipedia,views,2060.0
 2026-09-29,Olivier Faure,google_trends,interest,0.0
 2026-09-29,Olivier Faure,wikipedia,views,1011.0
+2026-09-29,Raphaël Glucksmann,gdelt,articles,13.0
+2026-09-29,Raphaël Glucksmann,gdelt,articles_share,0.9635410876155323
 2026-09-29,Raphaël Glucksmann,google_trends,interest,1.5873015873015872
 2026-09-29,Raphaël Glucksmann,wikipedia,views,3817.0
 2026-09-29,Ségolène Royal,wikipedia,views,1687.0
@@ -6118,6 +6156,8 @@ date,candidate,source,metric,value
 2026-09-30,Marine Tondelier,wikipedia,views,1513.0
 2026-09-30,Olivier Faure,google_trends,interest,0.0
 2026-09-30,Olivier Faure,wikipedia,views,652.0
+2026-09-30,Raphaël Glucksmann,gdelt,articles,17.0
+2026-09-30,Raphaël Glucksmann,gdelt,articles_share,1.5266352958080391
 2026-09-30,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-09-30,Raphaël Glucksmann,wikipedia,views,4420.0
 2026-09-30,Ségolène Royal,wikipedia,views,1606.0
@@ -6148,6 +6188,8 @@ date,candidate,source,metric,value
 2026-10-01,Marine Tondelier,wikipedia,views,2794.0
 2026-10-01,Olivier Faure,google_trends,interest,10.0
 2026-10-01,Olivier Faure,wikipedia,views,7588.0
+2026-10-01,Raphaël Glucksmann,gdelt,articles,31.0
+2026-10-01,Raphaël Glucksmann,gdelt,articles_share,1.7741557021936578
 2026-10-01,Raphaël Glucksmann,google_trends,interest,11.11111111111111
 2026-10-01,Raphaël Glucksmann,wikipedia,views,17260.0
 2026-10-01,Ségolène Royal,wikipedia,views,12917.0
@@ -6178,6 +6220,8 @@ date,candidate,source,metric,value
 2026-10-02,Marine Tondelier,wikipedia,views,1506.0
 2026-10-02,Olivier Faure,google_trends,interest,20.0
 2026-10-02,Olivier Faure,wikipedia,views,2538.0
+2026-10-02,Raphaël Glucksmann,gdelt,articles,17.0
+2026-10-02,Raphaël Glucksmann,gdelt,articles_share,2.754731656728027
 2026-10-02,Raphaël Glucksmann,google_trends,interest,17.46031746031746
 2026-10-02,Raphaël Glucksmann,wikipedia,views,6816.0
 2026-10-02,Ségolène Royal,wikipedia,views,4030.0
@@ -6298,6 +6342,8 @@ date,candidate,source,metric,value
 2026-10-06,Marine Tondelier,wikipedia,views,2204.0
 2026-10-06,Olivier Faure,google_trends,interest,10.0
 2026-10-06,Olivier Faure,wikipedia,views,1836.0
+2026-10-06,Raphaël Glucksmann,gdelt,articles,1.0
+2026-10-06,Raphaël Glucksmann,gdelt,articles_share,2.5265285497726127
 2026-10-06,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-06,Raphaël Glucksmann,wikipedia,views,4924.0
 2026-10-06,Ségolène Royal,wikipedia,views,3884.0
@@ -6358,6 +6404,8 @@ date,candidate,source,metric,value
 2026-10-08,Marine Tondelier,wikipedia,views,1689.0
 2026-10-08,Olivier Faure,google_trends,interest,0.0
 2026-10-08,Olivier Faure,wikipedia,views,943.0
+2026-10-08,Raphaël Glucksmann,gdelt,articles,0.0
+2026-10-08,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-10-08,Raphaël Glucksmann,google_trends,interest,1.5873015873015872
 2026-10-08,Raphaël Glucksmann,wikipedia,views,4271.0
 2026-10-08,Ségolène Royal,wikipedia,views,3616.0
@@ -6418,6 +6466,8 @@ date,candidate,source,metric,value
 2026-10-10,Marine Tondelier,wikipedia,views,1246.0
 2026-10-10,Olivier Faure,google_trends,interest,0.0
 2026-10-10,Olivier Faure,wikipedia,views,1098.0
+2026-10-10,Raphaël Glucksmann,gdelt,articles,0.0
+2026-10-10,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-10-10,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-10,Raphaël Glucksmann,wikipedia,views,5803.0
 2026-10-10,Ségolène Royal,wikipedia,views,3012.0
@@ -6568,6 +6618,8 @@ date,candidate,source,metric,value
 2026-10-15,Marine Tondelier,wikipedia,views,3230.0
 2026-10-15,Olivier Faure,google_trends,interest,0.0
 2026-10-15,Olivier Faure,wikipedia,views,512.0
+2026-10-15,Raphaël Glucksmann,gdelt,articles,21.0
+2026-10-15,Raphaël Glucksmann,gdelt,articles_share,2.204192163572051
 2026-10-15,Raphaël Glucksmann,google_trends,interest,80.95238095238095
 2026-10-15,Raphaël Glucksmann,wikipedia,views,27067.0
 2026-10-15,Ségolène Royal,wikipedia,views,1922.0
@@ -6598,6 +6650,8 @@ date,candidate,source,metric,value
 2026-10-16,Marine Tondelier,wikipedia,views,1361.0
 2026-10-16,Olivier Faure,google_trends,interest,10.0
 2026-10-16,Olivier Faure,wikipedia,views,559.0
+2026-10-16,Raphaël Glucksmann,gdelt,articles,22.0
+2026-10-16,Raphaël Glucksmann,gdelt,articles_share,1.4638560630256574
 2026-10-16,Raphaël Glucksmann,google_trends,interest,85.71428571428571
 2026-10-16,Raphaël Glucksmann,wikipedia,views,17836.0
 2026-10-16,Ségolène Royal,wikipedia,views,1202.0
@@ -6628,6 +6682,8 @@ date,candidate,source,metric,value
 2026-10-17,Marine Tondelier,wikipedia,views,4018.0
 2026-10-17,Olivier Faure,google_trends,interest,0.0
 2026-10-17,Olivier Faure,wikipedia,views,509.0
+2026-10-17,Raphaël Glucksmann,gdelt,articles,6.0
+2026-10-17,Raphaël Glucksmann,gdelt,articles_share,0.6379856665886907
 2026-10-17,Raphaël Glucksmann,google_trends,interest,17.46031746031746
 2026-10-17,Raphaël Glucksmann,wikipedia,views,13082.0
 2026-10-17,Ségolène Royal,wikipedia,views,1812.0
@@ -6658,6 +6714,8 @@ date,candidate,source,metric,value
 2026-10-18,Marine Tondelier,wikipedia,views,9160.0
 2026-10-18,Olivier Faure,google_trends,interest,0.0
 2026-10-18,Olivier Faure,wikipedia,views,456.0
+2026-10-18,Raphaël Glucksmann,gdelt,articles,10.0
+2026-10-18,Raphaël Glucksmann,gdelt,articles_share,1.3129734910652155
 2026-10-18,Raphaël Glucksmann,google_trends,interest,11.11111111111111
 2026-10-18,Raphaël Glucksmann,wikipedia,views,13209.0
 2026-10-18,Ségolène Royal,wikipedia,views,1326.0
@@ -6688,6 +6746,8 @@ date,candidate,source,metric,value
 2026-10-19,Marine Tondelier,wikipedia,views,2296.0
 2026-10-19,Olivier Faure,google_trends,interest,0.0
 2026-10-19,Olivier Faure,wikipedia,views,461.0
+2026-10-19,Raphaël Glucksmann,gdelt,articles,28.0
+2026-10-19,Raphaël Glucksmann,gdelt,articles_share,1.9170597780318643
 2026-10-19,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-10-19,Raphaël Glucksmann,wikipedia,views,12025.0
 2026-10-19,Ségolène Royal,wikipedia,views,958.0
@@ -6718,6 +6778,8 @@ date,candidate,source,metric,value
 2026-10-20,Marine Tondelier,wikipedia,views,3223.0
 2026-10-20,Olivier Faure,google_trends,interest,0.0
 2026-10-20,Olivier Faure,wikipedia,views,1517.0
+2026-10-20,Raphaël Glucksmann,gdelt,articles,26.0
+2026-10-20,Raphaël Glucksmann,gdelt,articles_share,1.6621384049864152
 2026-10-20,Raphaël Glucksmann,google_trends,interest,23.809523809523807
 2026-10-20,Raphaël Glucksmann,wikipedia,views,9759.0
 2026-10-20,Ségolène Royal,wikipedia,views,862.0
@@ -6748,6 +6810,8 @@ date,candidate,source,metric,value
 2026-10-21,Marine Tondelier,wikipedia,views,1644.0
 2026-10-21,Olivier Faure,google_trends,interest,0.0
 2026-10-21,Olivier Faure,wikipedia,views,424.0
+2026-10-21,Raphaël Glucksmann,gdelt,articles,13.0
+2026-10-21,Raphaël Glucksmann,gdelt,articles_share,0.7785829789782596
 2026-10-21,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-10-21,Raphaël Glucksmann,wikipedia,views,8179.0
 2026-10-21,Ségolène Royal,wikipedia,views,856.0
@@ -6778,6 +6842,8 @@ date,candidate,source,metric,value
 2026-10-22,Marine Tondelier,wikipedia,views,2102.0
 2026-10-22,Olivier Faure,google_trends,interest,10.0
 2026-10-22,Olivier Faure,wikipedia,views,1370.0
+2026-10-22,Raphaël Glucksmann,gdelt,articles,19.0
+2026-10-22,Raphaël Glucksmann,gdelt,articles_share,1.5346714591494688
 2026-10-22,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-22,Raphaël Glucksmann,wikipedia,views,7897.0
 2026-10-22,Ségolène Royal,wikipedia,views,816.0
@@ -6808,6 +6874,8 @@ date,candidate,source,metric,value
 2026-10-23,Marine Tondelier,wikipedia,views,3464.0
 2026-10-23,Olivier Faure,google_trends,interest,0.0
 2026-10-23,Olivier Faure,wikipedia,views,811.0
+2026-10-23,Raphaël Glucksmann,gdelt,articles,8.0
+2026-10-23,Raphaël Glucksmann,gdelt,articles_share,1.154367839311997
 2026-10-23,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-10-23,Raphaël Glucksmann,wikipedia,views,6766.0
 2026-10-23,Ségolène Royal,wikipedia,views,938.0
@@ -6838,6 +6906,8 @@ date,candidate,source,metric,value
 2026-10-24,Marine Tondelier,wikipedia,views,3604.0
 2026-10-24,Olivier Faure,google_trends,interest,10.0
 2026-10-24,Olivier Faure,wikipedia,views,2012.0
+2026-10-24,Raphaël Glucksmann,gdelt,articles,2.0
+2026-10-24,Raphaël Glucksmann,gdelt,articles_share,0.2576555917704804
 2026-10-24,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-10-24,Raphaël Glucksmann,wikipedia,views,7576.0
 2026-10-24,Ségolène Royal,wikipedia,views,841.0
@@ -6868,6 +6938,8 @@ date,candidate,source,metric,value
 2026-10-25,Marine Tondelier,wikipedia,views,1984.0
 2026-10-25,Olivier Faure,google_trends,interest,0.0
 2026-10-25,Olivier Faure,wikipedia,views,1697.0
+2026-10-25,Raphaël Glucksmann,gdelt,articles,2.0
+2026-10-25,Raphaël Glucksmann,gdelt,articles_share,0.62672348959639
 2026-10-25,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-25,Raphaël Glucksmann,wikipedia,views,8309.0
 2026-10-25,Ségolène Royal,wikipedia,views,1728.0
@@ -6898,6 +6970,8 @@ date,candidate,source,metric,value
 2026-10-26,Marine Tondelier,wikipedia,views,3610.0
 2026-10-26,Olivier Faure,google_trends,interest,0.0
 2026-10-26,Olivier Faure,wikipedia,views,624.0
+2026-10-26,Raphaël Glucksmann,gdelt,articles,0.0
+2026-10-26,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-10-26,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-26,Raphaël Glucksmann,wikipedia,views,7288.0
 2026-10-26,Ségolène Royal,wikipedia,views,833.0
@@ -6928,6 +7002,8 @@ date,candidate,source,metric,value
 2026-10-27,Marine Tondelier,wikipedia,views,2154.0
 2026-10-27,Olivier Faure,google_trends,interest,0.0
 2026-10-27,Olivier Faure,wikipedia,views,375.0
+2026-10-27,Raphaël Glucksmann,gdelt,articles,0.0
+2026-10-27,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-10-27,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-27,Raphaël Glucksmann,wikipedia,views,6625.0
 2026-10-27,Ségolène Royal,wikipedia,views,1612.0
@@ -7138,6 +7214,8 @@ date,candidate,source,metric,value
 2026-11-03,Marine Tondelier,wikipedia,views,1942.0
 2026-11-03,Olivier Faure,google_trends,interest,0.0
 2026-11-03,Olivier Faure,wikipedia,views,393.0
+2026-11-03,Raphaël Glucksmann,gdelt,articles,1.0
+2026-11-03,Raphaël Glucksmann,gdelt,articles_share,1.7630465444287728
 2026-11-03,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-03,Raphaël Glucksmann,wikipedia,views,4097.0
 2026-11-03,Ségolène Royal,wikipedia,views,1070.0
@@ -7168,6 +7246,8 @@ date,candidate,source,metric,value
 2026-11-04,Marine Tondelier,wikipedia,views,1794.0
 2026-11-04,Olivier Faure,google_trends,interest,0.0
 2026-11-04,Olivier Faure,wikipedia,views,668.0
+2026-11-04,Raphaël Glucksmann,gdelt,articles,0.0
+2026-11-04,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-11-04,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-04,Raphaël Glucksmann,wikipedia,views,4069.0
 2026-11-04,Ségolène Royal,wikipedia,views,769.0
@@ -7198,6 +7278,8 @@ date,candidate,source,metric,value
 2026-11-05,Marine Tondelier,wikipedia,views,3235.0
 2026-11-05,Olivier Faure,google_trends,interest,0.0
 2026-11-05,Olivier Faure,wikipedia,views,452.0
+2026-11-05,Raphaël Glucksmann,gdelt,articles,2.0
+2026-11-05,Raphaël Glucksmann,gdelt,articles_share,2.6741542987030353
 2026-11-05,Raphaël Glucksmann,google_trends,interest,9.523809523809524
 2026-11-05,Raphaël Glucksmann,wikipedia,views,11665.0
 2026-11-05,Ségolène Royal,wikipedia,views,819.0
@@ -7228,6 +7310,8 @@ date,candidate,source,metric,value
 2026-11-06,Marine Tondelier,wikipedia,views,1444.0
 2026-11-06,Olivier Faure,google_trends,interest,0.0
 2026-11-06,Olivier Faure,wikipedia,views,382.0
+2026-11-06,Raphaël Glucksmann,gdelt,articles,2.0
+2026-11-06,Raphaël Glucksmann,gdelt,articles_share,0.35875082961129345
 2026-11-06,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-06,Raphaël Glucksmann,wikipedia,views,7262.0
 2026-11-06,Ségolène Royal,wikipedia,views,618.0
@@ -7258,6 +7342,8 @@ date,candidate,source,metric,value
 2026-11-07,Marine Tondelier,wikipedia,views,1286.0
 2026-11-07,Olivier Faure,google_trends,interest,0.0
 2026-11-07,Olivier Faure,wikipedia,views,322.0
+2026-11-07,Raphaël Glucksmann,gdelt,articles,4.0
+2026-11-07,Raphaël Glucksmann,gdelt,articles_share,1.3394950103810863
 2026-11-07,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-07,Raphaël Glucksmann,wikipedia,views,7739.0
 2026-11-07,Ségolène Royal,wikipedia,views,653.0
@@ -7288,6 +7374,8 @@ date,candidate,source,metric,value
 2026-11-08,Marine Tondelier,wikipedia,views,1468.0
 2026-11-08,Olivier Faure,google_trends,interest,0.0
 2026-11-08,Olivier Faure,wikipedia,views,313.0
+2026-11-08,Raphaël Glucksmann,gdelt,articles,11.0
+2026-11-08,Raphaël Glucksmann,gdelt,articles_share,3.8979447200566972
 2026-11-08,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-11-08,Raphaël Glucksmann,wikipedia,views,11703.0
 2026-11-08,Ségolène Royal,wikipedia,views,906.0
@@ -7318,6 +7406,8 @@ date,candidate,source,metric,value
 2026-11-09,Marine Tondelier,wikipedia,views,6505.0
 2026-11-09,Olivier Faure,google_trends,interest,0.0
 2026-11-09,Olivier Faure,wikipedia,views,335.0
+2026-11-09,Raphaël Glucksmann,gdelt,articles,5.0
+2026-11-09,Raphaël Glucksmann,gdelt,articles_share,3.73301478273854
 2026-11-09,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-11-09,Raphaël Glucksmann,wikipedia,views,8640.0
 2026-11-09,Ségolène Royal,wikipedia,views,792.0
@@ -7348,6 +7438,8 @@ date,candidate,source,metric,value
 2026-11-10,Marine Tondelier,wikipedia,views,2728.0
 2026-11-10,Olivier Faure,google_trends,interest,0.0
 2026-11-10,Olivier Faure,wikipedia,views,276.0
+2026-11-10,Raphaël Glucksmann,gdelt,articles,1.0
+2026-11-10,Raphaël Glucksmann,gdelt,articles_share,0.36835125976130834
 2026-11-10,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-10,Raphaël Glucksmann,wikipedia,views,5948.0
 2026-11-10,Ségolène Royal,wikipedia,views,653.0
@@ -7378,6 +7470,8 @@ date,candidate,source,metric,value
 2026-11-11,Marine Tondelier,wikipedia,views,1682.0
 2026-11-11,Olivier Faure,google_trends,interest,0.0
 2026-11-11,Olivier Faure,wikipedia,views,250.0
+2026-11-11,Raphaël Glucksmann,gdelt,articles,0.0
+2026-11-11,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-11-11,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-11,Raphaël Glucksmann,wikipedia,views,5441.0
 2026-11-11,Ségolène Royal,wikipedia,views,709.0
@@ -7408,6 +7502,8 @@ date,candidate,source,metric,value
 2026-11-12,Marine Tondelier,wikipedia,views,10750.0
 2026-11-12,Olivier Faure,google_trends,interest,0.0
 2026-11-12,Olivier Faure,wikipedia,views,331.0
+2026-11-12,Raphaël Glucksmann,gdelt,articles,1.0
+2026-11-12,Raphaël Glucksmann,gdelt,articles_share,0.46068088635002535
 2026-11-12,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-12,Raphaël Glucksmann,wikipedia,views,5095.0
 2026-11-12,Ségolène Royal,wikipedia,views,1632.0
@@ -7432,12 +7528,14 @@ date,candidate,source,metric,value
 2026-11-13,Jean-Luc Mélenchon,wikipedia,views,10207.0
 2026-11-13,Jordan Bardella,wikipedia,views,4656.0
 2026-11-13,Jérôme Guedj,wikipedia,views,388.0
-2026-11-13,Marine Le Pen,google_trends,interest,22.22222222222222
+2026-11-13,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-11-13,Marine Le Pen,wikipedia,views,3415.0
 2026-11-13,Marine Tondelier,google_trends,interest,40.0
 2026-11-13,Marine Tondelier,wikipedia,views,7003.0
 2026-11-13,Olivier Faure,google_trends,interest,0.0
 2026-11-13,Olivier Faure,wikipedia,views,225.0
+2026-11-13,Raphaël Glucksmann,gdelt,articles,1.0
+2026-11-13,Raphaël Glucksmann,gdelt,articles_share,1.918281220026856
 2026-11-13,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-13,Raphaël Glucksmann,wikipedia,views,4274.0
 2026-11-13,Ségolène Royal,wikipedia,views,1346.0
@@ -7468,6 +7566,8 @@ date,candidate,source,metric,value
 2026-11-14,Marine Tondelier,wikipedia,views,2295.0
 2026-11-14,Olivier Faure,google_trends,interest,0.0
 2026-11-14,Olivier Faure,wikipedia,views,230.0
+2026-11-14,Raphaël Glucksmann,gdelt,articles,3.0
+2026-11-14,Raphaël Glucksmann,gdelt,articles_share,8.46262341325811
 2026-11-14,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-14,Raphaël Glucksmann,wikipedia,views,5349.0
 2026-11-14,Ségolène Royal,wikipedia,views,1744.0
@@ -7498,6 +7598,8 @@ date,candidate,source,metric,value
 2026-11-15,Marine Tondelier,wikipedia,views,3390.0
 2026-11-15,Olivier Faure,google_trends,interest,0.0
 2026-11-15,Olivier Faure,wikipedia,views,271.0
+2026-11-15,Raphaël Glucksmann,gdelt,articles,0.0
+2026-11-15,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-11-15,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-15,Raphaël Glucksmann,wikipedia,views,5370.0
 2026-11-15,Ségolène Royal,wikipedia,views,1210.0
@@ -7528,6 +7630,8 @@ date,candidate,source,metric,value
 2026-11-16,Marine Tondelier,wikipedia,views,3331.0
 2026-11-16,Olivier Faure,google_trends,interest,20.0
 2026-11-16,Olivier Faure,wikipedia,views,680.0
+2026-11-16,Raphaël Glucksmann,gdelt,articles,0.0
+2026-11-16,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-11-16,Raphaël Glucksmann,google_trends,interest,17.46031746031746
 2026-11-16,Raphaël Glucksmann,wikipedia,views,19859.0
 2026-11-16,Ségolène Royal,wikipedia,views,842.0
@@ -7588,6 +7692,8 @@ date,candidate,source,metric,value
 2026-11-18,Marine Tondelier,wikipedia,views,9238.0
 2026-11-18,Olivier Faure,google_trends,interest,0.0
 2026-11-18,Olivier Faure,wikipedia,views,299.0
+2026-11-18,Raphaël Glucksmann,gdelt,articles,0.0
+2026-11-18,Raphaël Glucksmann,gdelt,articles_share,0.0
 2026-11-18,Raphaël Glucksmann,google_trends,interest,9.523809523809524
 2026-11-18,Raphaël Glucksmann,wikipedia,views,10237.0
 2026-11-18,Ségolène Royal,wikipedia,views,678.0
@@ -7618,6 +7724,8 @@ date,candidate,source,metric,value
 2026-11-19,Marine Tondelier,wikipedia,views,11599.0
 2026-11-19,Olivier Faure,google_trends,interest,0.0
 2026-11-19,Olivier Faure,wikipedia,views,493.0
+2026-11-19,Raphaël Glucksmann,gdelt,articles,5.0
+2026-11-19,Raphaël Glucksmann,gdelt,articles_share,6.282196255811032
 2026-11-19,Raphaël Glucksmann,google_trends,interest,17.46031746031746
 2026-11-19,Raphaël Glucksmann,wikipedia,views,9958.0
 2026-11-19,Ségolène Royal,wikipedia,views,816.0
@@ -7648,6 +7756,8 @@ date,candidate,source,metric,value
 2026-11-20,Marine Tondelier,wikipedia,views,6802.0
 2026-11-20,Olivier Faure,google_trends,interest,0.0
 2026-11-20,Olivier Faure,wikipedia,views,288.0
+2026-11-20,Raphaël Glucksmann,gdelt,articles,6.0
+2026-11-20,Raphaël Glucksmann,gdelt,articles_share,2.0044097013429547
 2026-11-20,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-20,Raphaël Glucksmann,wikipedia,views,7597.0
 2026-11-20,Ségolène Royal,wikipedia,views,968.0
@@ -7678,6 +7788,8 @@ date,candidate,source,metric,value
 2026-11-21,Marine Tondelier,wikipedia,views,2931.0
 2026-11-21,Olivier Faure,google_trends,interest,0.0
 2026-11-21,Olivier Faure,wikipedia,views,287.0
+2026-11-21,Raphaël Glucksmann,gdelt,articles,4.0
+2026-11-21,Raphaël Glucksmann,gdelt,articles_share,2.62501640635254
 2026-11-21,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-21,Raphaël Glucksmann,wikipedia,views,6300.0
 2026-11-21,Ségolène Royal,wikipedia,views,1771.0
@@ -7708,6 +7820,8 @@ date,candidate,source,metric,value
 2026-11-22,Marine Tondelier,wikipedia,views,1967.0
 2026-11-22,Olivier Faure,google_trends,interest,0.0
 2026-11-22,Olivier Faure,wikipedia,views,325.0
+2026-11-22,Raphaël Glucksmann,gdelt,articles,1.0
+2026-11-22,Raphaël Glucksmann,gdelt,articles_share,0.5606952621250351
 2026-11-22,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-22,Raphaël Glucksmann,wikipedia,views,7908.0
 2026-11-22,Ségolène Royal,wikipedia,views,1983.0
@@ -7738,6 +7852,8 @@ date,candidate,source,metric,value
 2026-11-23,Marine Tondelier,wikipedia,views,2151.0
 2026-11-23,Olivier Faure,google_trends,interest,0.0
 2026-11-23,Olivier Faure,wikipedia,views,304.0
+2026-11-23,Raphaël Glucksmann,gdelt,articles,2.0
+2026-11-23,Raphaël Glucksmann,gdelt,articles_share,2.498750624687656
 2026-11-23,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-23,Raphaël Glucksmann,wikipedia,views,6009.0
 2026-11-23,Ségolène Royal,wikipedia,views,5017.0
@@ -7768,6 +7884,8 @@ date,candidate,source,metric,value
 2026-11-24,Marine Tondelier,wikipedia,views,1461.0
 2026-11-24,Olivier Faure,google_trends,interest,0.0
 2026-11-24,Olivier Faure,wikipedia,views,211.0
+2026-11-24,Raphaël Glucksmann,gdelt,articles,5.0
+2026-11-24,Raphaël Glucksmann,gdelt,articles_share,0.9393022862617648
 2026-11-24,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-24,Raphaël Glucksmann,wikipedia,views,4436.0
 2026-11-24,Ségolène Royal,wikipedia,views,2416.0
@@ -7798,6 +7916,8 @@ date,candidate,source,metric,value
 2026-11-25,Marine Tondelier,wikipedia,views,1296.0
 2026-11-25,Olivier Faure,google_trends,interest,0.0
 2026-11-25,Olivier Faure,wikipedia,views,203.0
+2026-11-25,Raphaël Glucksmann,gdelt,articles,1.0
+2026-11-25,Raphaël Glucksmann,gdelt,articles_share,0.2486325211337643
 2026-11-25,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-25,Raphaël Glucksmann,wikipedia,views,4478.0
 2026-11-25,Ségolène Royal,wikipedia,views,1629.0
@@ -7828,6 +7948,8 @@ date,candidate,source,metric,value
 2026-11-26,Marine Tondelier,wikipedia,views,1112.0
 2026-11-26,Olivier Faure,google_trends,interest,0.0
 2026-11-26,Olivier Faure,wikipedia,views,161.0
+2026-11-26,Raphaël Glucksmann,gdelt,articles,6.0
+2026-11-26,Raphaël Glucksmann,gdelt,articles_share,1.3813426650704486
 2026-11-26,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-26,Raphaël Glucksmann,wikipedia,views,4998.0
 2026-11-26,Ségolène Royal,wikipedia,views,1323.0
@@ -7837,50 +7959,52 @@ date,candidate,source,metric,value
 2026-11-26,Édouard Philippe,wikipedia,views,2489.0
 2026-11-26,Éric Zemmour,google_trends,interest,0.0
 2026-11-26,Éric Zemmour,wikipedia,views,6064.0
-2026-11-27,Bruno Retailleau,google_news,articles,42.0
-2026-11-27,Bruno Retailleau,google_news,outlets,32.0
+2026-11-27,Bruno Retailleau,google_news,articles,43.0
+2026-11-27,Bruno Retailleau,google_news,outlets,31.0
 2026-11-27,Bruno Retailleau,google_trends,interest,2.7027027027027026
 2026-11-27,Christine Lagarde,google_news,articles,82.0
 2026-11-27,Christine Lagarde,google_news,outlets,70.0
 2026-11-27,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-11-27,David Lisnard,google_news,articles,100.0
 2026-11-27,David Lisnard,google_news,outlets,49.0
-2026-11-27,David Lisnard,google_trends,interest,72.97297297297297
-2026-11-27,François Hollande,google_news,articles,17.0
-2026-11-27,François Hollande,google_news,outlets,13.0
+2026-11-27,David Lisnard,google_trends,interest,70.27027027027027
+2026-11-27,François Hollande,google_news,articles,13.0
+2026-11-27,François Hollande,google_news,outlets,10.0
 2026-11-27,François Hollande,google_trends,interest,2.7027027027027026
-2026-11-27,François Ruffin,google_news,articles,8.0
-2026-11-27,François Ruffin,google_news,outlets,8.0
-2026-11-27,Gabriel Attal,google_news,articles,36.0
-2026-11-27,Gabriel Attal,google_news,outlets,31.0
+2026-11-27,François Ruffin,google_news,articles,7.0
+2026-11-27,François Ruffin,google_news,outlets,7.0
+2026-11-27,Gabriel Attal,google_news,articles,24.0
+2026-11-27,Gabriel Attal,google_news,outlets,19.0
 2026-11-27,Gabriel Attal,google_trends,interest,2.7027027027027026
 2026-11-27,Jean-Luc Mélenchon,google_news,articles,100.0
-2026-11-27,Jean-Luc Mélenchon,google_news,outlets,60.0
+2026-11-27,Jean-Luc Mélenchon,google_news,outlets,62.0
 2026-11-27,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-11-27,Jordan Bardella,google_news,articles,100.0
-2026-11-27,Jordan Bardella,google_news,outlets,57.0
-2026-11-27,Jérôme Guedj,google_news,articles,4.0
-2026-11-27,Jérôme Guedj,google_news,outlets,4.0
+2026-11-27,Jordan Bardella,google_news,outlets,56.0
+2026-11-27,Jérôme Guedj,google_news,articles,5.0
+2026-11-27,Jérôme Guedj,google_news,outlets,5.0
 2026-11-27,Marine Le Pen,google_news,articles,100.0
-2026-11-27,Marine Le Pen,google_news,outlets,53.0
+2026-11-27,Marine Le Pen,google_news,outlets,52.0
 2026-11-27,Marine Le Pen,google_trends,interest,22.22222222222222
-2026-11-27,Marine Tondelier,google_news,articles,16.0
-2026-11-27,Marine Tondelier,google_news,outlets,13.0
+2026-11-27,Marine Tondelier,google_news,articles,15.0
+2026-11-27,Marine Tondelier,google_news,outlets,12.0
 2026-11-27,Marine Tondelier,google_trends,interest,0.0
-2026-11-27,Olivier Faure,google_news,articles,7.0
-2026-11-27,Olivier Faure,google_news,outlets,5.0
+2026-11-27,Olivier Faure,google_news,articles,4.0
+2026-11-27,Olivier Faure,google_news,outlets,4.0
 2026-11-27,Olivier Faure,google_trends,interest,0.0
-2026-11-27,Raphaël Glucksmann,google_news,articles,37.0
-2026-11-27,Raphaël Glucksmann,google_news,outlets,25.0
+2026-11-27,Raphaël Glucksmann,gdelt,articles,0.0
+2026-11-27,Raphaël Glucksmann,gdelt,articles_share,0.0
+2026-11-27,Raphaël Glucksmann,google_news,articles,41.0
+2026-11-27,Raphaël Glucksmann,google_news,outlets,29.0
 2026-11-27,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
-2026-11-27,Ségolène Royal,google_news,articles,8.0
-2026-11-27,Ségolène Royal,google_news,outlets,7.0
-2026-11-27,Teddy Riner,google_news,articles,90.0
-2026-11-27,Teddy Riner,google_news,outlets,50.0
+2026-11-27,Ségolène Royal,google_news,articles,9.0
+2026-11-27,Ségolène Royal,google_news,outlets,8.0
+2026-11-27,Teddy Riner,google_news,articles,100.0
+2026-11-27,Teddy Riner,google_news,outlets,56.0
 2026-11-27,Teddy Riner,google_trends,interest,30.0
-2026-11-27,Édouard Philippe,google_news,articles,72.0
-2026-11-27,Édouard Philippe,google_news,outlets,48.0
+2026-11-27,Édouard Philippe,google_news,articles,82.0
+2026-11-27,Édouard Philippe,google_news,outlets,53.0
 2026-11-27,Édouard Philippe,google_trends,interest,9.523809523809524
-2026-11-27,Éric Zemmour,google_news,articles,41.0
-2026-11-27,Éric Zemmour,google_news,outlets,22.0
+2026-11-27,Éric Zemmour,google_news,articles,44.0
+2026-11-27,Éric Zemmour,google_news,outlets,23.0
 2026-11-27,Éric Zemmour,google_trends,interest,0.0
