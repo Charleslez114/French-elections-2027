@@ -1,11 +1,14 @@
 # Présidentielle 2027 : prévisions probabilistes
 
+
 [![Daily forecast](https://github.com/Charleslez114/French-elections-2027/actions/workflows/daily.yml/badge.svg)](https://github.com/Charleslez114/French-elections-2027/actions/workflows/daily.yml)
 [![Tests](https://github.com/Charleslez114/French-elections-2027/actions/workflows/tests.yml/badge.svg)](https://github.com/Charleslez114/French-elections-2027/actions/workflows/tests.yml)
 
-### 👉 [Tableau de bord mis à jour chaque jour](https://charleslez114.github.io/French-elections-2027/)
+### [Tableau de bord mis à jour chaque jour](https://charleslez114.github.io/French-elections-2027/)
 
-Ce projet estime, chaque matin, la probabilité de chaque candidat de **se qualifier pour le second tour** et de **remporter l'élection présidentielle française** des 18 avril et 2 mai 2027. Il combine trois familles de données :
+Ce projet estime, chaque matin, la probabilité de chaque candidat de **se qualifier pour le second tour** et de **remporter l'élection présidentielle française** des 18 avril et 2 mai 2027. 
+
+Il combine trois familles de données :
 
 - **tous les sondages publiés**, scénario par scénario, avec correction des effets d'instituts et une matrice de reports de voix estimée à partir des scénarios testés ;
 - **les marchés prédictifs** (Polymarket, Kalshi, Manifold), utilisés pour les probabilités de candidature et comme second avis ;
@@ -13,7 +16,7 @@ Ce projet estime, chaque matin, la probabilité de chaque candidat de **se quali
 
 20 000 simulations des deux tours tirent la liste des candidats, l'évolution de l'opinion jusqu'au vote (calibrée sur les erreurs des sondages en 2017 et 2022) et l'issue de chaque duel.
 
-📄 **[Méthodologie détaillée → METHODOLOGY.md](METHODOLOGY.md)**
+📄**[Méthodologie détaillée → METHODOLOGY.md](METHODOLOGY.md)**
 
 ## Ce que montre le tableau de bord
 
