@@ -217,6 +217,7 @@ def winprob(step_days: int = 7, horizon_days: int = 245, n: int = 4000) -> dict:
         summary[str(year)] = {
             "winner": ELECTIONS[year]["winner"],
             "brier_mean": float(g.brier.mean()), "uniform_brier_mean": float(g.brier_uniform.mean()),
+            "skill_vs_uniform": float(1 - g.brier.mean() / g.brier_uniform.mean()),
             "log_mean": float(g.log.mean()),
             "p_winner_mean": float(g.p_winner.mean()),
             "p_winner_at": {str(t): float(g.loc[(g["T"] - t).abs().idxmin(), "p_winner"]) for t in (140, 90, 60, 30, 7)},

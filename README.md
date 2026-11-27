@@ -107,7 +107,7 @@ Chaque prévision publiée est archivée dans [`data/forecasts/ledger.csv`](data
 
 Le soir de chaque tour, remplir [`config/results.yaml`](config/results.yaml) suffit. La notation (score de Brier, log-score, calibration des intervalles) compare alors le modèle, les marchés et la combinaison jour par jour. Elle s'affiche sur le tableau de bord et dans [`data/forecasts/scores.json`](data/forecasts/scores.json).
 
-En attendant, le modèle rejoué sur les campagnes passées donnait en moyenne **87 % de chances à Emmanuel Macron en 2022** (score de Brier 0,03, contre 0,92 au hasard), mais seulement **35 % en 2017**, l'année de l'affaire Fillon (Brier 0,79, contre 0,90 au hasard). Détails : [METHODOLOGY.md §10](METHODOLOGY.md#10-archivage-et-notation-des-prévisions).
+En attendant, le modèle rejoué sur les campagnes passées donnait en moyenne **87 % de chances à Emmanuel Macron en 2022** (score de Brier 0,03, contre 0,92 au hasard), mais seulement **35 % en 2017**, l'année de l'affaire Fillon (Brier 0,79, contre 0,90 au hasard). Détails : [METHODOLOGY.md §10](METHODOLOGY.md#10-mesurer-la-précision-du-modèle).
 
 ## Limites et cadre légal
 

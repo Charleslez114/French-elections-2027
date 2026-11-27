@@ -151,6 +151,10 @@ def _summarise(daily: pd.DataFrame, outcome: str) -> dict:
         }
     if "brier_uniform" in daily:
         res["uniform_brier_mean"] = float(daily.brier_uniform.mean())
+        for s in SOURCES:
+            if s in res and res["uniform_brier_mean"] > 0:
+                # Brier skill score: 1 = perfect, 0 = no better than chance, < 0 = worse
+                res[s]["skill_vs_uniform"] = 1 - res[s]["brier_mean"] / res["uniform_brier_mean"]
     return res
 
 

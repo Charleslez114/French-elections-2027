@@ -44,3 +44,4 @@ def test_score_pending_and_final():
     assert w["brier_mean"] == pytest.approx(((0.3 ** 2 * 2) + (0.1 ** 2 * 2)) / 2)
     assert w["brier_last"] == pytest.approx(0.02)
     assert final["winner"]["uniform_brier_mean"] == pytest.approx(0.5)
+    assert final["winner"]["model"]["skill_vs_uniform"] == pytest.approx(1 - 0.1 / 0.5)

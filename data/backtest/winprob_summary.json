@@ -3,6 +3,7 @@
     "winner": "Macron",
     "brier_mean": 0.7943413821428571,
     "uniform_brier_mean": 0.8964213564213565,
+    "skill_vs_uniform": 0.1138749914281576,
     "log_mean": 1.3193529189899762,
     "p_winner_mean": 0.3464214285714286,
     "p_winner_at": {
@@ -20,6 +21,7 @@
     "winner": "Emmanuel Macron",
     "brier_mean": 0.03374171428571428,
     "uniform_brier_mean": 0.9166666666666665,
+    "skill_vs_uniform": 0.9631908571428571,
     "log_mean": 0.1420185213653862,
     "p_winner_mean": 0.8702500000000001,
     "p_winner_at": {
