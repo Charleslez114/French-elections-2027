@@ -1,6 +1,7 @@
 # Méthodologie
 
 Ce document décrit comment le projet transforme les sondages, les marchés prédictifs et des données alternatives en probabilités pour les deux tours de l'élection présidentielle des **18 avril et 2 mai 2027**. Chaque étape correspond à un module de `src/fe27/`, et les paramètres cités sont ceux du code.
+Les choix de modélisation ont été choisis pour etre les plus pertients possibles et en adéquation avec les données recues. 
 
 ## Sommaire
 
