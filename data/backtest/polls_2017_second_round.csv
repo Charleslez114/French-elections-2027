@@ -1,0 +1,521 @@
+poll_id,pollster,start_date,end_date,sample_size,section,candidate_a,candidate_b,share_a,share_b
+33b9449f95,Ipsos BVA,2017-05-05,2017-05-05,5331,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+1aaff4a97d,Harris Interactive,2017-05-04,2017-05-05,2270,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+801c2886bd,Ifop,2017-05-02,2017-05-05,1861,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+692b8fb9e9,Elabe,2017-05-04,2017-05-04,1009,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+dbf329e5e7,Ipsos BVA,2017-05-04,2017-05-04,1605,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+596d979333,Odoxa,2017-05-04,2017-05-04,809,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+836090aa13,OpinionWay,2017-05-02,2017-05-04,2264,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+97e33010c4,Ifop,2017-05-01,2017-05-04,1400,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+d3f1fedfbd,Harris Interactive,2017-05-02,2017-05-03,2349,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+2af00c1c24,OpinionWay,2017-05-01,2017-05-03,2264,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+6769f70987,Ifop,2017-04-30,2017-05-03,1405,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+b43b3d9bfa,Ipsos BVA,2017-05-01,2017-05-02,1012,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+8c687a09d3,OpinionWay,2017-04-30,2017-05-02,1936,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+e341616b75,Elabe,2017-04-28,2017-05-02,3817,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+a073632f44,Ifop,2017-04-28,2017-05-02,1388,Macron–Le Pen,Macron,Marine Le Pen,59.5,40.5
+c5fbcc0a8e,Ipsos BVA,2017-04-30,2017-05-01,8936,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+cfa8dcf663,OpinionWay,2017-04-29,2017-05-01,1764,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+332f0f69e2,Ifop,2017-04-27,2017-05-01,1385,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+fcd0471ebb,Verian,2017-04-28,2017-04-30,1031,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+7ca8dfe0ee,OpinionWay,2017-04-28,2017-04-30,1488,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+64447e61f9,Ipsos BVA,2017-04-28,2017-04-29,918,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+a02cec885a,Ipsos BVA,2017-04-26,2017-04-28,944,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+39bbc4e457,Ifop,2017-04-25,2017-04-28,1399,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+32aea36ba5,Odoxa,2017-04-26,2017-04-27,803,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+19b0272d22,Harris Interactive,2017-04-25,2017-04-27,940,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+9548766776,OpinionWay,2017-04-25,2017-04-27,1790,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+162baaa853,Ifop,2017-04-24,2017-04-27,1407,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+1aff1ca281,OpinionWay,2017-04-24,2017-04-26,1800,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+564a0046ea,Ifop,2017-04-23,2017-04-26,1893,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+3054cb08d8,Odoxa,2017-04-24,2017-04-25,1000,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+ac48953b5e,Ifop,2017-04-23,2017-04-25,1416,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+365766f46f,OpinionWay,2017-04-23,2017-04-25,2828,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+27e1a0e2a2,Elabe,2017-04-24,2017-04-24,967,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+d802859382,Ifop,2017-04-23,2017-04-24,846,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+440e896505,OpinionWay,2017-04-23,2017-04-24,2222,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+9a83713a7c,Harris Interactive,2017-04-23,2017-04-23,2684,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+d7b94bc3b3,Ipsos BVA,2017-04-23,2017-04-23,1379,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+80e688aeba,Odoxa,2017-04-21,2017-04-21,774,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+33dbe7d288,Ifop,2017-04-18,2017-04-21,2823,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+195dc473b9,Odoxa,2017-04-20,2017-04-20,1433,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+d154e58038,Elabe,2017-04-19,2017-04-20,1445,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+2867241f7e,Harris Interactive,2017-04-18,2017-04-20,962,Macron–Le Pen,Macron,Marine Le Pen,67.0,33.0
+7b346eae3e,OpinionWay,2017-04-18,2017-04-20,2269,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+144b63b7ad,Ifop,2017-04-17,2017-04-20,2810,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+f6a230f63d,Ipsos BVA,2017-04-18,2017-04-19,947,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+b244fa22c6,Harris Interactive,2017-04-18,2017-04-19,2812,Macron–Le Pen,Macron,Marine Le Pen,66.0,34.0
+365f17b72c,OpinionWay,2017-04-17,2017-04-19,2394,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+9dff05f823,Ifop,2017-04-16,2017-04-19,2792,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+f1688ebbcf,OpinionWay,2017-04-16,2017-04-18,2417,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+604c0ddb94,Ifop,2017-04-14,2017-04-18,2804,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+3890dadf98,Elabe,2017-04-16,2017-04-17,1438,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+667d428f49,Ipsos BVA,2017-04-16,2017-04-17,8274,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+1a533ac29a,OpinionWay,2017-04-15,2017-04-17,2423,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+854c8d631d,Verian,2017-04-14,2017-04-17,982,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+1d85b6378b,Ifop,2017-04-13,2017-04-17,2796,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+9e1e9af451,OpinionWay,2017-04-14,2017-04-16,2168,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+e1f8eae566,Le Terrain ***,2017-04-13,2017-04-15,642,Macron–Le Pen,Macron,Marine Le Pen,71.0,29.0
+4e3b465a37,Ipsos BVA,2017-04-12,2017-04-14,918,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+254d0a4e3f,Ifop,2017-04-11,2017-04-14,2776,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+5a5b31c4d5,Ipsos BVA,2017-04-12,2017-04-13,927,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+1c8dbe5a2a,Odoxa,2017-04-12,2017-04-13,732,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+cf227b8e08,Harris Interactive,2017-04-11,2017-04-13,904,Macron–Le Pen,Macron,Marine Le Pen,67.0,33.0
+d9b0d46895,OpinionWay,2017-04-11,2017-04-13,1443,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+a3d641c831,Ifop,2017-04-10,2017-04-13,2797,Macron–Le Pen,Macron,Marine Le Pen,58.5,41.5
+52321eb423,Elabe,2017-04-11,2017-04-12,1010,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+be59e782fe,OpinionWay,2017-04-10,2017-04-12,1423,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+e6e3e1d9a1,Ifop,2017-04-09,2017-04-12,2800,Macron–Le Pen,Macron,Marine Le Pen,58.5,41.5
+dcfa9c16ee,OpinionWay,2017-04-09,2017-04-11,1395,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+6301f06860,Ifop,2017-04-07,2017-04-11,2806,Macron–Le Pen,Macron,Marine Le Pen,58.5,41.5
+272835f14b,Elabe,2017-04-09,2017-04-10,1002,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+1519da2abd,OpinionWay,2017-04-08,2017-04-10,1498,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+b029b6f547,Ifop,2017-04-06,2017-04-10,2616,Macron–Le Pen,Macron,Marine Le Pen,58.0,42.0
+cbe7aea61c,Ipsos BVA,2017-04-07,2017-04-09,1002,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+eda829ca86,OpinionWay,2017-04-07,2017-04-09,1565,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+a86e26b293,Ipsos BVA,2017-04-05,2017-04-07,861,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+5f88154f86,Verian,2017-04-05,2017-04-07,934,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+72e07aa240,Ifop,2017-04-04,2017-04-07,2246,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+81a5a610fa,Harris Interactive,2017-04-05,2017-04-06,928,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+7cfc4788cf,OpinionWay,2017-04-04,2017-04-06,1589,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+339ca844e1,Ifop,2017-04-03,2017-04-06,2243,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+85c36b011a,Elabe,2017-04-05,2017-04-05,995,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+47c00a3e0f,Harris Interactive,2017-04-05,2017-04-05,2097,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+91fb3e6a8a,Odoxa,2017-04-05,2017-04-05,766,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+bd1630e47e,Harris Interactive,2017-04-03,2017-04-04,3639,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+6bf8d2a879,OpinionWay,2017-04-03,2017-04-05,1553,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+c817188729,Ifop,2017-04-02,2017-04-05,2245,Macron–Le Pen,Macron,Marine Le Pen,59.5,40.5
+403dcbf879,OpinionWay,2017-04-02,2017-04-04,1541,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+ac451dd2e8,Ifop,2017-03-31,2017-04-04,2254,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+075d87f598,OpinionWay,2017-04-01,2017-04-03,1583,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+2140268bff,Ifop,2017-03-30,2017-04-03,2232,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+e61c8813cf,Ipsos BVA,2017-03-31,2017-04-02,9460,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+8aa9deba2a,OpinionWay,2017-03-31,2017-04-02,1624,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+fcfb210f94,Ifop,2017-03-28,2017-03-31,2204,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+83c4c432c4,Ipsos BVA,2017-03-29,2017-03-30,872,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+1dce32d67a,Odoxa,2017-03-29,2017-03-30,753,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+79fb94f36d,OpinionWay,2017-03-28,2017-03-30,1609,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+923500ce8e,Ifop,2017-03-27,2017-03-30,2215,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+af6ef78122,Elabe,2017-03-28,2017-03-29,998,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+4fdaa1c377,OpinionWay,2017-03-27,2017-03-29,1636,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+7268062ea0,Ifop,2017-03-26,2017-03-29,2241,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+362ece77b7,OpinionWay,2017-03-26,2017-03-28,1618,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+930a7ad8dc,Ifop,2017-03-24,2017-03-28,2231,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+a68a14f627,Ipsos BVA,2017-03-25,2017-03-27,1005,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+b3c8f274f9,OpinionWay,2017-03-25,2017-03-27,1599,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+e59afe17ce,Ifop,2017-03-23,2017-03-27,2235,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+50d1985bbf,Le Terrain ***,2017-03-23,2017-03-27,647,Macron–Le Pen,Macron,Marine Le Pen,70.0,30.0
+c4576fbd13,OpinionWay,2017-03-24,2017-03-26,1676,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+83fb050009,Ipsos BVA,2017-03-22,2017-03-24,880,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+78d6fd29d9,Ifop,2017-03-21,2017-03-24,2225,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+3892c802ab,OpinionWay,2017-03-21,2017-03-23,1675,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+875a511fb4,Ifop,2017-03-20,2017-03-23,2245,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+cf14692755,Harris Interactive,2017-03-21,2017-03-22,6383,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+52614f3a2a,OpinionWay,2017-03-20,2017-03-22,1672,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+c12ab2ba2f,Ifop,2017-03-19,2017-03-22,1974,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+d7caafd951,Elabe,2017-03-21,2017-03-21,997,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+bbb5c98cde,OpinionWay,2017-03-19,2017-03-21,1676,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+7d8d7230cf,Ifop,2017-03-18,2017-03-21,1695,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+a3a7cabae7,Ifop,2017-03-18,2017-03-20,935,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+250fde0f14,OpinionWay,2017-03-18,2017-03-20,1667,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+628e7dc684,Elabe,2017-03-17,2017-03-19,2847,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+d151f437bc,OpinionWay,2017-03-17,2017-03-19,1593,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+33ddcbeb59,Ipsos BVA,2017-03-15,2017-03-17,858,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+7495e3b231,Ifop,2017-03-14,2017-03-17,1376,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+f728006797,Odoxa,2017-03-15,2017-03-16,603,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+28448779e2,OpinionWay,2017-03-14,2017-03-16,1571,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+f4daff4634,Ifop,2017-03-13,2017-03-16,1386,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+8ab3a7c698,Ipsos BVA,2017-03-14,2017-03-15,8205,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+5c0c11b845,OpinionWay,2017-03-13,2017-03-15,1554,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+c6394429ee,Ifop,2017-03-12,2017-03-15,1399,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+cb26a42592,OpinionWay,2017-03-12,2017-03-14,1529,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+a1f0ce7494,Ifop,2017-03-10,2017-03-14,1413,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+c7875b657a,OpinionWay,2017-03-11,2017-03-13,1528,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+71ecdfd898,Future Thinking,2017-03-10,2017-03-13,717,Macron–Le Pen,Macron,Marine Le Pen,59.5,40.5
+0fc255f3b6,Ifop,2017-03-09,2017-03-13,1397,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+747e3eef5b,OpinionWay,2017-03-10,2017-03-12,1610,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+1951357023,Ipsos BVA,2017-03-08,2017-03-10,839,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+78b8ff2e21,Ifop,2017-03-07,2017-03-10,1379,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+c7e49b43fa,OpinionWay,2017-03-07,2017-03-09,1571,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+d19b781f58,Ifop,2017-03-06,2017-03-09,1395,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+7e7696513c,Harris Interactive,2017-03-06,2017-03-08,4533,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+bfc165518e,OpinionWay,2017-03-06,2017-03-08,1509,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+33275d7c2e,Ifop,2017-03-05,2017-03-08,1394,Macron–Le Pen,Macron,Marine Le Pen,60.5,39.5
+86dc6b8380,OpinionWay,2017-03-05,2017-03-07,1574,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+4f6266c3a0,Ifop,2017-03-03,2017-03-07,1390,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+83cbc949c4,Elabe,2017-03-05,2017-03-06,1000,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+a6f3c7c2f6,OpinionWay,2017-03-04,2017-03-06,1559,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+005b39f717,Ifop,2017-03-02,2017-03-06,1381,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+3fcf5b9357,OpinionWay,2017-03-03,2017-03-05,1671,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+bd015bc39a,Ipsos BVA,2017-03-01,2017-03-05,10854,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+42d98f4f5a,Ifop,2017-03-02,2017-03-04,1822,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+9ebe233c38,Ifop,2017-02-28,2017-03-03,1383,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+79274aa4b8,Ipsos BVA,2017-02-28,2017-03-02,855,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+71e22abcd1,Elabe,2017-02-28,2017-03-02,1507,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+bd2776c4aa,OpinionWay,2017-02-28,2017-03-02,1654,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+61eb067305,Ifop,2017-02-27,2017-03-02,1394,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+bea21b2129,OpinionWay,2017-02-27,2017-03-01,1639,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+39ef006537,Ifop,2017-02-26,2017-03-01,1392,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+499357adcc,OpinionWay,2017-02-26,2017-02-28,1629,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+ab63695ece,Ifop,2017-02-24,2017-02-28,1398,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+58eb96085e,OpinionWay,2017-02-25,2017-02-27,1624,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+cfacba72a3,Ifop,2017-02-23,2017-02-27,1404,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+94d46a1b5f,OpinionWay,2017-02-24,2017-02-26,1631,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+1be592debf,Verian,2017-02-23,2017-02-24,600,Macron–Le Pen,Macron,Marine Le Pen,58.0,42.0
+f5cd1de5a3,Ifop,2017-02-21,2017-02-24,1417,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+b1b226b746,Odoxa,2017-02-22,2017-02-23,879,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+ba4be2d7f2,OpinionWay,2017-02-21,2017-02-23,1431,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+f6760234ef,Ifop,2017-02-20,2017-02-23,1395,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+cc48fddbfd,Harris Interactive,2017-02-20,2017-02-22,5249,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+1a193bcbe1,OpinionWay,2017-02-20,2017-02-22,1615,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+6c469910bb,Ifop,2017-02-19,2017-02-22,1399,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+8b019909d9,OpinionWay,2017-02-19,2017-02-21,1545,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+e6c2b282aa,Ifop,2017-02-17,2017-02-21,1386,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+406d1c658b,Ipsos BVA,2017-02-19,2017-02-20,554,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+61ef02251d,Elabe,2017-02-18,2017-02-20,995,Macron–Le Pen,Macron,Marine Le Pen,59.0,41.0
+3e54ed73bf,OpinionWay,2017-02-18,2017-02-20,1535,Macron–Le Pen,Macron,Marine Le Pen,58.0,42.0
+a8c1c1eb58,Ifop,2017-02-16,2017-02-20,1397,Macron–Le Pen,Macron,Marine Le Pen,61.5,38.5
+b0eefd5dd2,OpinionWay,2017-02-17,2017-02-19,1534,Macron–Le Pen,Macron,Marine Le Pen,58.0,42.0
+dd122dea97,Ifop,2017-02-14,2017-02-17,1399,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+f37ec25813,OpinionWay,2017-02-14,2017-02-16,1605,Macron–Le Pen,Macron,Marine Le Pen,60.0,40.0
+40237b6057,Ifop,2017-02-13,2017-02-16,1396,Macron–Le Pen,Macron,Marine Le Pen,62.5,37.5
+3153d98ae1,OpinionWay,2017-02-13,2017-02-15,1602,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+71175e2c2b,Ifop,2017-02-12,2017-02-15,1394,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+43ac7e8a70,OpinionWay,2017-02-12,2017-02-14,1456,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+66b005ff98,Ifop,2017-02-10,2017-02-14,1402,Macron–Le Pen,Macron,Marine Le Pen,62.5,37.5
+323db0d794,OpinionWay,2017-02-11,2017-02-13,1422,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+8172c914f4,Ifop,2017-02-09,2017-02-13,1392,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+b48f301723,OpinionWay,2017-02-10,2017-02-12,1590,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+35b3d61c5e,Ifop,2017-02-07,2017-02-10,1396,Macron–Le Pen,Macron,Marine Le Pen,62.5,37.5
+8821801cfc,OpinionWay,2017-02-07,2017-02-09,1496,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+5246e22ef8,Ifop,2017-02-06,2017-02-09,1407,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+3eb11165cf,Elabe,2017-02-07,2017-02-08,961,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+148ce87654,OpinionWay,2017-02-06,2017-02-08,1454,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+f37733d37a,Ifop,2017-02-05,2017-02-08,1409,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+edf12f77eb,OpinionWay,2017-02-05,2017-02-07,1487,Macron–Le Pen,Macron,Marine Le Pen,66.0,34.0
+7760c48df2,Ifop,2017-02-03,2017-02-07,1424,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+23789ae312,Elabe,2017-02-04,2017-02-06,993,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+a5ddd9cf82,OpinionWay,2017-02-04,2017-02-06,1568,Macron–Le Pen,Macron,Marine Le Pen,66.0,34.0
+da9e218275,Ifop,2017-02-02,2017-02-06,1433,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+90be3b28a7,OpinionWay,2017-02-03,2017-02-05,1700,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+a4d38f266f,Ifop,2017-01-31,2017-02-03,1430,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+be7b968f7b,Ipsos BVA,2017-02-01,2017-02-02,580,Macron–Le Pen,Macron,Marine Le Pen,66.0,34.0
+2a242cb371,Ifop,2017-01-30,2017-02-02,1414,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+e418dbba8a,Ifop,2017-01-29,2017-02-01,1409,Macron–Le Pen,Macron,Marine Le Pen,63.0,37.0
+02401b916c,Elabe,2017-01-30,2017-01-31,993,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+05b8bf0ddb,Verian,2017-01-26,2017-01-27,600,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+34259f6e88,Ipsos BVA,2017-01-20,2017-01-20,992,Macron–Le Pen,Macron,Marine Le Pen,64.0,36.0
+d44855dade,Ifop,2017-01-03,2017-01-06,1860,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+f978ff3360,Ifop,2016-11-28,2016-11-30,1882,Macron–Le Pen,Macron,Marine Le Pen,62.0,38.0
+f05267ef1c,Odoxa,2016-04-14,2016-04-15,949,Macron–Le Pen,Macron,Marine Le Pen,61.0,39.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Macron–Le Pen,Macron,Marine Le Pen,65.0,35.0
+80e688aeba,Odoxa,2017-04-21,2017-04-21,774,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+195dc473b9,Odoxa,2017-04-20,2017-04-20,1433,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+d154e58038,Elabe,2017-04-19,2017-04-20,1445,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+2867241f7e,Harris Interactive,2017-04-18,2017-04-20,962,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+7b346eae3e,OpinionWay,2017-04-18,2017-04-20,2269,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+bd0c6f4f95,Ipsos BVA,2017-04-18,2017-04-19,739,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+b244fa22c6,Harris Interactive,2017-04-18,2017-04-19,2812,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+365f17b72c,OpinionWay,2017-04-17,2017-04-19,2394,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+f1688ebbcf,OpinionWay,2017-04-16,2017-04-18,2417,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+3890dadf98,Elabe,2017-04-16,2017-04-17,1438,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+667d428f49,Ipsos BVA,2017-04-16,2017-04-17,8274,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+1a533ac29a,OpinionWay,2017-04-15,2017-04-17,2423,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+f7aa6f3060,Verian,2017-04-14,2017-04-17,830,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+9e1e9af451,OpinionWay,2017-04-14,2017-04-16,2168,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+e1f8eae566,Le Terrain ***,2017-04-13,2017-04-15,642,Fillon–Le Pen,Fillon,Marine Le Pen,64.0,36.0
+6abdba2c19,Ipsos BVA,2017-04-12,2017-04-14,735,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+254d0a4e3f,Ifop,2017-04-11,2017-04-14,2776,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+5a5b31c4d5,Ipsos BVA,2017-04-12,2017-04-13,927,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+1c8dbe5a2a,Odoxa,2017-04-12,2017-04-13,732,Fillon–Le Pen,Fillon,Marine Le Pen,52.5,47.5
+cf227b8e08,Harris Interactive,2017-04-11,2017-04-13,904,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+d9b0d46895,OpinionWay,2017-04-11,2017-04-13,1443,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+a3d641c831,Ifop,2017-04-10,2017-04-13,2797,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+52321eb423,Elabe,2017-04-11,2017-04-12,1010,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+be59e782fe,OpinionWay,2017-04-10,2017-04-12,1423,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+e6e3e1d9a1,Ifop,2017-04-09,2017-04-12,2800,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+dcfa9c16ee,OpinionWay,2017-04-09,2017-04-11,1395,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+6301f06860,Ifop,2017-04-07,2017-04-11,2806,Fillon–Le Pen,Fillon,Marine Le Pen,54.5,45.5
+272835f14b,Elabe,2017-04-09,2017-04-10,1002,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+1519da2abd,OpinionWay,2017-04-08,2017-04-10,1498,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+b029b6f547,Ifop,2017-04-06,2017-04-10,2616,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+eda829ca86,OpinionWay,2017-04-07,2017-04-09,1565,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+f85330eab3,Verian,2017-04-05,2017-04-07,741,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+72e07aa240,Ifop,2017-04-04,2017-04-07,2246,Fillon–Le Pen,Fillon,Marine Le Pen,53.0,47.0
+7cfc4788cf,OpinionWay,2017-04-04,2017-04-06,1589,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+339ca844e1,Ifop,2017-04-03,2017-04-06,2243,Fillon–Le Pen,Fillon,Marine Le Pen,53.5,46.5
+85c36b011a,Elabe,2017-04-05,2017-04-05,995,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+6bf8d2a879,OpinionWay,2017-04-03,2017-04-05,1553,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+c817188729,Ifop,2017-04-02,2017-04-05,2245,Fillon–Le Pen,Fillon,Marine Le Pen,53.5,46.5
+403dcbf879,OpinionWay,2017-04-02,2017-04-04,1541,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+ac451dd2e8,Ifop,2017-03-31,2017-04-04,2254,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+075d87f598,OpinionWay,2017-04-01,2017-04-03,1583,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+2140268bff,Ifop,2017-03-30,2017-04-03,2232,Fillon–Le Pen,Fillon,Marine Le Pen,53.0,47.0
+e61c8813cf,Ipsos BVA,2017-03-31,2017-04-02,9460,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+8aa9deba2a,OpinionWay,2017-03-31,2017-04-02,1624,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+fcfb210f94,Ifop,2017-03-28,2017-03-31,2204,Fillon–Le Pen,Fillon,Marine Le Pen,53.0,47.0
+79fb94f36d,OpinionWay,2017-03-28,2017-03-30,1609,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+923500ce8e,Ifop,2017-03-27,2017-03-30,2215,Fillon–Le Pen,Fillon,Marine Le Pen,53.5,46.5
+af6ef78122,Elabe,2017-03-28,2017-03-29,998,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+4fdaa1c377,OpinionWay,2017-03-27,2017-03-29,1636,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+7268062ea0,Ifop,2017-03-26,2017-03-29,2241,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+362ece77b7,OpinionWay,2017-03-26,2017-03-28,1618,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+930a7ad8dc,Ifop,2017-03-24,2017-03-28,2231,Fillon–Le Pen,Fillon,Marine Le Pen,54.5,45.5
+b3c8f274f9,OpinionWay,2017-03-25,2017-03-27,1599,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+e59afe17ce,Ifop,2017-03-23,2017-03-27,2235,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+3b75b1e730,Le Terrain ***,2017-03-23,2017-03-27,553,Fillon–Le Pen,Fillon,Marine Le Pen,62.0,38.0
+c4576fbd13,OpinionWay,2017-03-24,2017-03-26,1676,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+78d6fd29d9,Ifop,2017-03-21,2017-03-24,2225,Fillon–Le Pen,Fillon,Marine Le Pen,56.5,43.5
+3892c802ab,OpinionWay,2017-03-21,2017-03-23,1675,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+875a511fb4,Ifop,2017-03-20,2017-03-23,2245,Fillon–Le Pen,Fillon,Marine Le Pen,55.5,44.5
+cf14692755,Harris Interactive,2017-03-21,2017-03-22,6383,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+52614f3a2a,OpinionWay,2017-03-20,2017-03-22,1672,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+c12ab2ba2f,Ifop,2017-03-19,2017-03-22,1974,Fillon–Le Pen,Fillon,Marine Le Pen,55.5,44.5
+d7caafd951,Elabe,2017-03-21,2017-03-21,997,Fillon–Le Pen,Fillon,Marine Le Pen,54.0,46.0
+bbb5c98cde,OpinionWay,2017-03-19,2017-03-21,1676,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+7d8d7230cf,Ifop,2017-03-18,2017-03-21,1695,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+a3a7cabae7,Ifop,2017-03-18,2017-03-20,935,Fillon–Le Pen,Fillon,Marine Le Pen,55.5,44.5
+250fde0f14,OpinionWay,2017-03-18,2017-03-20,1667,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+628e7dc684,Elabe,2017-03-17,2017-03-19,2847,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+d151f437bc,OpinionWay,2017-03-17,2017-03-19,1593,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+7495e3b231,Ifop,2017-03-14,2017-03-17,1376,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+f25c239e3e,Odoxa,2017-03-15,2017-03-16,493,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+28448779e2,OpinionWay,2017-03-14,2017-03-16,1571,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+f4daff4634,Ifop,2017-03-13,2017-03-16,1386,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+5c0c11b845,OpinionWay,2017-03-13,2017-03-15,1554,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+c6394429ee,Ifop,2017-03-12,2017-03-15,1399,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+cb26a42592,OpinionWay,2017-03-12,2017-03-14,1529,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+a1f0ce7494,Ifop,2017-03-10,2017-03-14,1413,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+c7875b657a,OpinionWay,2017-03-11,2017-03-13,1528,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+2375e6ba1c,Future Thinking,2017-03-10,2017-03-13,580,Fillon–Le Pen,Fillon,Marine Le Pen,55.5,44.5
+0fc255f3b6,Ifop,2017-03-09,2017-03-13,1397,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+747e3eef5b,OpinionWay,2017-03-10,2017-03-12,1610,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+78b8ff2e21,Ifop,2017-03-07,2017-03-10,1379,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+c7e49b43fa,OpinionWay,2017-03-07,2017-03-09,1571,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+d19b781f58,Ifop,2017-03-06,2017-03-09,1395,Fillon–Le Pen,Fillon,Marine Le Pen,56.5,43.5
+7e7696513c,Harris Interactive,2017-03-06,2017-03-08,4533,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+bfc165518e,OpinionWay,2017-03-06,2017-03-08,1509,Fillon–Le Pen,Fillon,Marine Le Pen,62.0,38.0
+33275d7c2e,Ifop,2017-03-05,2017-03-08,1394,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+86dc6b8380,OpinionWay,2017-03-05,2017-03-07,1574,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+4f6266c3a0,Ifop,2017-03-03,2017-03-07,1390,Fillon–Le Pen,Fillon,Marine Le Pen,56.5,43.5
+83cbc949c4,Elabe,2017-03-05,2017-03-06,1000,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+a6f3c7c2f6,OpinionWay,2017-03-04,2017-03-06,1559,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+005b39f717,Ifop,2017-03-02,2017-03-06,1381,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+3fcf5b9357,OpinionWay,2017-03-03,2017-03-05,1671,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+bd015bc39a,Ipsos BVA,2017-03-01,2017-03-05,10854,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+9ebe233c38,Ifop,2017-02-28,2017-03-03,1383,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+71e22abcd1,Elabe,2017-02-28,2017-03-02,1507,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+bd2776c4aa,OpinionWay,2017-02-28,2017-03-02,1654,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+61eb067305,Ifop,2017-02-27,2017-03-02,1394,Fillon–Le Pen,Fillon,Marine Le Pen,57.5,42.5
+bea21b2129,OpinionWay,2017-02-27,2017-03-01,1639,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+39ef006537,Ifop,2017-02-26,2017-03-01,1392,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+499357adcc,OpinionWay,2017-02-26,2017-02-28,1629,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+ab63695ece,Ifop,2017-02-24,2017-02-28,1398,Fillon–Le Pen,Fillon,Marine Le Pen,58.5,41.5
+58eb96085e,OpinionWay,2017-02-25,2017-02-27,1624,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+cfacba72a3,Ifop,2017-02-23,2017-02-27,1404,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+94d46a1b5f,OpinionWay,2017-02-24,2017-02-26,1631,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+1be592debf,Verian,2017-02-23,2017-02-24,600,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+f5cd1de5a3,Ifop,2017-02-21,2017-02-24,1417,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+b1b226b746,Odoxa,2017-02-22,2017-02-23,879,Fillon–Le Pen,Fillon,Marine Le Pen,57.5,42.5
+ba4be2d7f2,OpinionWay,2017-02-21,2017-02-23,1431,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+f6760234ef,Ifop,2017-02-20,2017-02-23,1395,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+cc48fddbfd,Harris Interactive,2017-02-20,2017-02-22,5249,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+1a193bcbe1,OpinionWay,2017-02-20,2017-02-22,1615,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+6c469910bb,Ifop,2017-02-19,2017-02-22,1399,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+8b019909d9,OpinionWay,2017-02-19,2017-02-21,1545,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+e6c2b282aa,Ifop,2017-02-17,2017-02-21,1386,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+2b57268a2c,Ipsos BVA,2017-02-19,2017-02-20,450,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+61ef02251d,Elabe,2017-02-18,2017-02-20,995,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+3e54ed73bf,OpinionWay,2017-02-18,2017-02-20,1535,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+a8c1c1eb58,Ifop,2017-02-16,2017-02-20,1397,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+b0eefd5dd2,OpinionWay,2017-02-17,2017-02-19,1534,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+dd122dea97,Ifop,2017-02-14,2017-02-17,1399,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+f37ec25813,OpinionWay,2017-02-14,2017-02-16,1605,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+40237b6057,Ifop,2017-02-13,2017-02-16,1396,Fillon–Le Pen,Fillon,Marine Le Pen,56.5,43.5
+3153d98ae1,OpinionWay,2017-02-13,2017-02-15,1602,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+71175e2c2b,Ifop,2017-02-12,2017-02-15,1394,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+43ac7e8a70,OpinionWay,2017-02-12,2017-02-14,1456,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+66b005ff98,Ifop,2017-02-10,2017-02-14,1402,Fillon–Le Pen,Fillon,Marine Le Pen,56.5,43.5
+323db0d794,OpinionWay,2017-02-11,2017-02-13,1422,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+8172c914f4,Ifop,2017-02-09,2017-02-13,1392,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+b48f301723,OpinionWay,2017-02-10,2017-02-12,1590,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+35b3d61c5e,Ifop,2017-02-07,2017-02-10,1396,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+8821801cfc,OpinionWay,2017-02-07,2017-02-09,1496,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+5246e22ef8,Ifop,2017-02-06,2017-02-09,1407,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+3eb11165cf,Elabe,2017-02-07,2017-02-08,961,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+148ce87654,OpinionWay,2017-02-06,2017-02-08,1454,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+f37733d37a,Ifop,2017-02-05,2017-02-08,1409,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+edf12f77eb,OpinionWay,2017-02-05,2017-02-07,1487,Fillon–Le Pen,Fillon,Marine Le Pen,62.0,38.0
+7760c48df2,Ifop,2017-02-03,2017-02-07,1424,Fillon–Le Pen,Fillon,Marine Le Pen,56.0,44.0
+23789ae312,Elabe,2017-02-04,2017-02-06,993,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+a5ddd9cf82,OpinionWay,2017-02-04,2017-02-06,1568,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+da9e218275,Ifop,2017-02-02,2017-02-06,1433,Fillon–Le Pen,Fillon,Marine Le Pen,55.0,45.0
+90be3b28a7,OpinionWay,2017-02-03,2017-02-05,1700,Fillon–Le Pen,Fillon,Marine Le Pen,61.0,39.0
+a4d38f266f,Ifop,2017-01-31,2017-02-03,1430,Fillon–Le Pen,Fillon,Marine Le Pen,58.0,42.0
+aff0284ab7,Ipsos BVA,2017-02-01,2017-02-02,475,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+2a242cb371,Ifop,2017-01-30,2017-02-02,1414,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+e418dbba8a,Ifop,2017-01-29,2017-02-01,1409,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+02401b916c,Elabe,2017-01-30,2017-01-31,993,Fillon–Le Pen,Fillon,Marine Le Pen,59.0,41.0
+05b8bf0ddb,Verian,2017-01-26,2017-01-27,600,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+34259f6e88,Ipsos BVA,2017-01-20,2017-01-20,992,Fillon–Le Pen,Fillon,Marine Le Pen,62.0,38.0
+a0f53850f5,Ipsos BVA,2017-01-06,2017-01-08,714,Fillon–Le Pen,Fillon,Marine Le Pen,63.0,37.0
+d44855dade,Ifop,2017-01-03,2017-01-06,1860,Fillon–Le Pen,Fillon,Marine Le Pen,64.0,36.0
+663f410754,Ipsos BVA,2016-12-02,2016-12-04,934,Fillon–Le Pen,Fillon,Marine Le Pen,67.0,33.0
+f978ff3360,Ifop,2016-11-28,2016-11-30,1882,Fillon–Le Pen,Fillon,Marine Le Pen,65.0,35.0
+4f6db7b75a,Elabe,2016-11-28,2016-11-29,941,Fillon–Le Pen,Fillon,Marine Le Pen,66.0,34.0
+6d33890ad9,Verian,2016-11-28,2016-11-28,1011,Fillon–Le Pen,Fillon,Marine Le Pen,66.0,34.0
+afe9759bf5,Harris Interactive,2016-11-27,2016-11-27,6093,Fillon–Le Pen,Fillon,Marine Le Pen,67.0,33.0
+1571bf856c,Odoxa,2016-11-25,2016-11-25,862,Fillon–Le Pen,Fillon,Marine Le Pen,71.0,29.0
+273a4bed64,Ipsos BVA,2016-09-09,2016-09-11,912,Fillon–Le Pen,Fillon,Marine Le Pen,61.0,39.0
+ad62c852e0,Ifop,2016-06-14,2016-06-17,1858,Fillon–Le Pen,Fillon,Marine Le Pen,60.0,40.0
+b2f83672bb,Ipsos BVA,2016-06-10,2016-06-12,910,Fillon–Le Pen,Fillon,Marine Le Pen,65.0,35.0
+a13d053bc4,Ipsos BVA,2016-05-13,2016-05-16,927,Fillon–Le Pen,Fillon,Marine Le Pen,65.0,35.0
+85ef29c6f6,Ipsos BVA,2016-04-15,2016-04-17,949,Fillon–Le Pen,Fillon,Marine Le Pen,64.0,36.0
+84c9008c4a,Ifop,2016-04-12,2016-04-14,1876,Fillon–Le Pen,Fillon,Marine Le Pen,63.0,37.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Fillon–Le Pen,Fillon,Marine Le Pen,57.0,43.0
+80e688aeba,Odoxa,2017-04-21,2017-04-21,774,Macron–Fillon,Macron,Fillon,65.0,35.0
+d154e58038,Elabe,2017-04-19,2017-04-20,1445,Macron–Fillon,Macron,Fillon,65.0,35.0
+2867241f7e,Harris Interactive,2017-04-18,2017-04-20,962,Macron–Fillon,Macron,Fillon,66.0,34.0
+dcf4230609,Ipsos BVA,2017-04-18,2017-04-19,826,Macron–Fillon,Macron,Fillon,67.0,33.0
+b244fa22c6,Harris Interactive,2017-04-18,2017-04-19,2812,Macron–Fillon,Macron,Fillon,68.0,32.0
+3890dadf98,Elabe,2017-04-16,2017-04-17,1438,Macron–Fillon,Macron,Fillon,65.0,35.0
+667d428f49,Ipsos BVA,2017-04-16,2017-04-17,8274,Macron–Fillon,Macron,Fillon,64.0,36.0
+29465f2839,Verian,2017-04-14,2017-04-17,925,Macron–Fillon,Macron,Fillon,65.0,35.0
+e1f8eae566,Le Terrain ***,2017-04-13,2017-04-15,642,Macron–Fillon,Macron,Fillon,67.0,33.0
+5808b23be0,Ipsos BVA,2017-04-12,2017-04-14,818,Macron–Fillon,Macron,Fillon,64.0,36.0
+5a5b31c4d5,Ipsos BVA,2017-04-12,2017-04-13,927,Macron–Fillon,Macron,Fillon,64.0,36.0
+1c8dbe5a2a,Odoxa,2017-04-12,2017-04-13,732,Macron–Fillon,Macron,Fillon,67.0,33.0
+cf227b8e08,Harris Interactive,2017-04-11,2017-04-13,904,Macron–Fillon,Macron,Fillon,70.0,30.0
+52321eb423,Elabe,2017-04-11,2017-04-12,1010,Macron–Fillon,Macron,Fillon,65.0,35.0
+272835f14b,Elabe,2017-04-09,2017-04-10,1002,Macron–Fillon,Macron,Fillon,65.0,35.0
+6f67cd3a11,Verian,2017-04-05,2017-04-07,855,Macron–Fillon,Macron,Fillon,66.0,34.0
+510d5bb115,Le Terrain ***,2017-03-23,2017-03-27,621,Macron–Fillon,Macron,Fillon,72.0,28.0
+bd015bc39a,Ipsos BVA,2017-03-01,2017-03-05,10854,Macron–Fillon,Macron,Fillon,66.0,34.0
+05b8bf0ddb,Verian,2017-01-26,2017-01-27,600,Macron–Fillon,Macron,Fillon,58.0,42.0
+34259f6e88,Ipsos BVA,2017-01-20,2017-01-20,992,Macron–Fillon,Macron,Fillon,54.0,46.0
+d44855dade,Ifop,2017-01-03,2017-01-06,1860,Macron–Fillon,Macron,Fillon,52.0,48.0
+80e688aeba,Odoxa,2017-04-21,2017-04-21,774,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,40.0,60.0
+d154e58038,Elabe,2017-04-19,2017-04-20,1445,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,41.0,59.0
+2867241f7e,Harris Interactive,2017-04-18,2017-04-20,962,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,41.0,59.0
+690a726ec1,Ipsos BVA,2017-04-18,2017-04-19,844,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,40.0,60.0
+b244fa22c6,Harris Interactive,2017-04-18,2017-04-19,2812,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,40.0,60.0
+3890dadf98,Elabe,2017-04-16,2017-04-17,1438,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,41.0,59.0
+667d428f49,Ipsos BVA,2017-04-16,2017-04-17,8274,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,43.0,57.0
+a0303ea6d5,Verian,2017-04-14,2017-04-17,936,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,42.0,58.0
+e1f8eae566,Le Terrain ***,2017-04-13,2017-04-15,642,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,42.0,58.0
+0c2a2b98e4,Ipsos BVA,2017-04-12,2017-04-14,838,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,42.0,58.0
+5a5b31c4d5,Ipsos BVA,2017-04-12,2017-04-13,927,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,45.0,55.0
+1c8dbe5a2a,Odoxa,2017-04-12,2017-04-13,732,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,40.0,60.0
+cf227b8e08,Harris Interactive,2017-04-11,2017-04-13,904,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,42.0,58.0
+52321eb423,Elabe,2017-04-11,2017-04-12,1010,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,46.0,54.0
+272835f14b,Elabe,2017-04-09,2017-04-10,1002,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,45.0,55.0
+db740e616e,Verian,2017-04-05,2017-04-07,785,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,47.0,53.0
+790e388c8a,Le Terrain ***,2017-03-23,2017-03-27,654,Mélenchon–Macron,Jean-Luc Mélenchon,Macron,43.0,57.0
+d154e58038,Elabe,2017-04-19,2017-04-20,1445,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,56.0,44.0
+2867241f7e,Harris Interactive,2017-04-18,2017-04-20,962,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,56.0,44.0
+6d88b9991b,Ipsos BVA,2017-04-18,2017-04-19,851,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,58.0,42.0
+b244fa22c6,Harris Interactive,2017-04-18,2017-04-19,2812,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,58.0,42.0
+3890dadf98,Elabe,2017-04-16,2017-04-17,1438,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,57.0,43.0
+667d428f49,Ipsos BVA,2017-04-16,2017-04-17,8274,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,58.0,42.0
+5f3d919c2e,Verian,2017-04-14,2017-04-17,980,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,57.0,43.0
+e1f8eae566,Le Terrain ***,2017-04-13,2017-04-15,642,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,60.0,40.0
+3075cfa71c,Ipsos BVA,2017-04-12,2017-04-14,847,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,58.0,42.0
+5a5b31c4d5,Ipsos BVA,2017-04-12,2017-04-13,927,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,60.0,40.0
+52321eb423,Elabe,2017-04-11,2017-04-12,1010,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,59.0,41.0
+272835f14b,Elabe,2017-04-09,2017-04-10,1002,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,59.0,41.0
+fc44275e2b,Le Terrain ***,2017-03-23,2017-03-27,667,Mélenchon–Fillon,Jean-Luc Mélenchon,Fillon,63.0,37.0
+80e688aeba,Odoxa,2017-04-21,2017-04-21,774,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,54.0,46.0
+195dc473b9,Odoxa,2017-04-20,2017-04-20,1433,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,59.0,41.0
+d154e58038,Elabe,2017-04-19,2017-04-20,1445,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,60.0,40.0
+2867241f7e,Harris Interactive,2017-04-18,2017-04-20,962,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,61.0,39.0
+d22f6e52fb,Ipsos BVA,2017-04-18,2017-04-19,834,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,60.0,40.0
+b244fa22c6,Harris Interactive,2017-04-18,2017-04-19,2812,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,60.0,40.0
+3890dadf98,Elabe,2017-04-16,2017-04-17,1438,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,58.0,42.0
+667d428f49,Ipsos BVA,2017-04-16,2017-04-17,8274,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,57.0,43.0
+48a180d459,Verian,2017-04-14,2017-04-17,941,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,57.0,43.0
+e1f8eae566,Le Terrain ***,2017-04-13,2017-04-15,642,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,64.0,36.0
+407ad0a6af,Ipsos BVA,2017-04-12,2017-04-14,827,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,60.0,40.0
+5a5b31c4d5,Ipsos BVA,2017-04-12,2017-04-13,927,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,60.0,40.0
+1c8dbe5a2a,Odoxa,2017-04-12,2017-04-13,732,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,58.0,42.0
+cf227b8e08,Harris Interactive,2017-04-11,2017-04-13,904,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,64.0,36.0
+52321eb423,Elabe,2017-04-11,2017-04-12,1010,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,63.0,37.0
+272835f14b,Elabe,2017-04-09,2017-04-10,1002,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,61.0,39.0
+9a672b2558,Verian,2017-04-05,2017-04-07,914,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,57.0,43.0
+50d1985bbf,Le Terrain ***,2017-03-23,2017-03-27,647,Mélenchon–Le Pen,Jean-Luc Mélenchon,Marine Le Pen,68.0,32.0
+7dfb2e258e,Odoxa,2015-04-29,2015-04-30,1021,Valls–Le Pen,Valls,Marine Le Pen,55.0,45.0
+1de4e1d1bf,CSA Archived 21 August 2015 at the Wayback Machine,2015-01-27,2015-01-29,951,Valls–Le Pen,Valls,Marine Le Pen,60.0,40.0
+06096b69e2,Ifop,2015-01-21,2015-01-23,983,Valls–Le Pen,Valls,Marine Le Pen,61.0,39.0
+a76d1db748,Ifop,2016-10-17,2016-10-20,1827,Hollande–Le Pen,François Hollande,Marine Le Pen,49.0,51.0
+f05267ef1c,Odoxa,2016-04-14,2016-04-15,949,Hollande–Le Pen,François Hollande,Marine Le Pen,47.0,53.0
+84c9008c4a,Ifop,2016-04-12,2016-04-14,1876,Hollande–Le Pen,François Hollande,Marine Le Pen,47.0,53.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Hollande–Le Pen,François Hollande,Marine Le Pen,54.0,46.0
+cf1a03dce8,Harris Interactive,2015-12-13,2015-12-13,1020,Hollande–Le Pen,François Hollande,Marine Le Pen,60.0,40.0
+7dfb2e258e,Odoxa,2015-04-29,2015-04-30,1021,Hollande–Le Pen,François Hollande,Marine Le Pen,48.0,52.0
+b39dabe104,OpinionWay,2015-04-15,2015-04-16,979,Hollande–Le Pen,François Hollande,Marine Le Pen,52.0,48.0
+1de4e1d1bf,CSA Archived 21 August 2015 at the Wayback Machine,2015-01-27,2015-01-29,951,Hollande–Le Pen,François Hollande,Marine Le Pen,51.0,49.0
+06096b69e2,Ifop,2015-01-21,2015-01-23,983,Hollande–Le Pen,François Hollande,Marine Le Pen,55.0,45.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Hollande–Le Pen,François Hollande,Marine Le Pen,46.0,54.0
+8a31e86a33,OpinionWay,2014-04-11,2014-04-13,988,Hollande–Le Pen,François Hollande,Marine Le Pen,54.0,46.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Hollande–Fillon,François Hollande,Fillon,38.0,62.0
+a76d1db748,Ifop,2016-10-17,2016-10-20,1827,Juppé–Le Pen,Juppé,Marine Le Pen,68.0,32.0
+b210efcb8f,Ipsos BVA,2016-10-14,2016-10-16,916,Juppé–Le Pen,Juppé,Marine Le Pen,68.0,32.0
+273a4bed64,Ipsos BVA,2016-09-09,2016-09-11,912,Juppé–Le Pen,Juppé,Marine Le Pen,66.0,34.0
+bae8130d2c,Ipsos BVA,2016-07-08,2016-07-10,936,Juppé–Le Pen,Juppé,Marine Le Pen,68.0,32.0
+ad62c852e0,Ifop,2016-06-14,2016-06-17,1858,Juppé–Le Pen,Juppé,Marine Le Pen,67.0,33.0
+b2f83672bb,Ipsos BVA,2016-06-10,2016-06-12,910,Juppé–Le Pen,Juppé,Marine Le Pen,70.0,30.0
+a13d053bc4,Ipsos BVA,2016-05-13,2016-05-16,927,Juppé–Le Pen,Juppé,Marine Le Pen,70.0,30.0
+85ef29c6f6,Ipsos BVA,2016-04-15,2016-04-17,949,Juppé–Le Pen,Juppé,Marine Le Pen,70.0,30.0
+f05267ef1c,Odoxa,2016-04-14,2016-04-15,949,Juppé–Le Pen,Juppé,Marine Le Pen,66.0,34.0
+84c9008c4a,Ifop,2016-04-12,2016-04-14,1876,Juppé–Le Pen,Juppé,Marine Le Pen,67.0,33.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Juppé–Le Pen,Juppé,Marine Le Pen,70.0,30.0
+d05f12f0d7,TNS Sofres Archived 27 February 2016 at the Wayback Machine,2015-12-14,2015-12-15,1000,Juppé–Le Pen,Juppé,Marine Le Pen,70.0,30.0
+cf1a03dce8,Harris Interactive,2015-12-13,2015-12-13,1020,Juppé–Le Pen,Juppé,Marine Le Pen,71.0,29.0
+1df2da99ea,Odoxa,2015-05-21,2015-05-22,911,Juppé–Le Pen,Juppé,Marine Le Pen,67.0,33.0
+b39dabe104,OpinionWay,2015-04-15,2015-04-16,979,Juppé–Le Pen,Juppé,Marine Le Pen,70.0,30.0
+1de4e1d1bf,CSA Archived 21 August 2015 at the Wayback Machine,2015-01-27,2015-01-29,951,Juppé–Le Pen,Juppé,Marine Le Pen,62.0,38.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Juppé–Le Pen,Juppé,Marine Le Pen,64.0,36.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Hollande–Juppé,François Hollande,Juppé,30.0,70.0
+1df2da99ea,Odoxa,2015-05-21,2015-05-22,911,Hollande–Juppé,François Hollande,Juppé,29.0,71.0
+b39dabe104,OpinionWay,2015-04-15,2015-04-16,979,Hollande–Juppé,François Hollande,Juppé,30.0,70.0
+06096b69e2,Ifop,2015-01-21,2015-01-23,983,Hollande–Juppé,François Hollande,Juppé,40.0,60.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Hollande–Juppé,François Hollande,Juppé,34.0,66.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Macron–Juppé,Macron,Juppé,39.0,61.0
+a76d1db748,Ifop,2016-10-17,2016-10-20,1827,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,58.0,42.0
+b210efcb8f,Ipsos BVA,2016-10-14,2016-10-16,916,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,58.0,42.0
+273a4bed64,Ipsos BVA,2016-09-09,2016-09-11,912,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,56.0,44.0
+bae8130d2c,Ipsos BVA,2016-07-08,2016-07-10,936,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,58.0,42.0
+ad62c852e0,Ifop,2016-06-14,2016-06-17,1858,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,57.0,43.0
+b2f83672bb,Ipsos BVA,2016-06-10,2016-06-12,910,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,61.0,39.0
+a13d053bc4,Ipsos BVA,2016-05-13,2016-05-16,927,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,56.0,44.0
+85ef29c6f6,Ipsos BVA,2016-04-15,2016-04-17,949,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,60.0,40.0
+f05267ef1c,Odoxa,2016-04-14,2016-04-15,949,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,55.0,45.0
+84c9008c4a,Ifop,2016-04-12,2016-04-14,1876,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,58.0,42.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,56.0,44.0
+d05f12f0d7,TNS Sofres Archived 27 February 2016 at the Wayback Machine,2015-12-14,2015-12-15,1000,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,64.0,36.0
+cf1a03dce8,Harris Interactive,2015-12-13,2015-12-13,1020,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,62.0,38.0
+1df2da99ea,Odoxa,2015-05-21,2015-05-22,911,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,59.0,41.0
+7dfb2e258e,Odoxa,2015-04-29,2015-04-30,1021,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,59.0,41.0
+b39dabe104,OpinionWay,2015-04-15,2015-04-16,979,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,63.0,37.0
+1de4e1d1bf,CSA Archived 21 August 2015 at the Wayback Machine,2015-01-27,2015-01-29,951,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,57.0,43.0
+06096b69e2,Ifop,2015-01-21,2015-01-23,983,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,60.0,40.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,60.0,40.0
+8a31e86a33,OpinionWay,2014-04-11,2014-04-13,988,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,60.0,40.0
+e4a63b85a5,CSA,2013-04-26,2013-04-28,993,Sarkozy–Le Pen,Sarkozy,Marine Le Pen,69.0,31.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Hollande–Sarkozy,François Hollande,Sarkozy,46.0,54.0
+1df2da99ea,Odoxa,2015-05-21,2015-05-22,911,Hollande–Sarkozy,François Hollande,Sarkozy,42.0,58.0
+7dfb2e258e,Odoxa,2015-04-29,2015-04-30,1021,Hollande–Sarkozy,François Hollande,Sarkozy,40.0,60.0
+b39dabe104,OpinionWay,2015-04-15,2015-04-16,979,Hollande–Sarkozy,François Hollande,Sarkozy,40.0,60.0
+06096b69e2,Ifop,2015-01-21,2015-01-23,983,Hollande–Sarkozy,François Hollande,Sarkozy,43.0,57.0
+5cc1512327,Ifop,2014-09-03,2014-09-04,994,Hollande–Sarkozy,François Hollande,Sarkozy,39.0,61.0
+8a31e86a33,OpinionWay,2014-04-11,2014-04-13,988,Hollande–Sarkozy,François Hollande,Sarkozy,39.0,61.0
+e4a63b85a5,CSA,2013-04-26,2013-04-28,993,Hollande–Sarkozy,François Hollande,Sarkozy,39.0,61.0
+90e27de2ec,OpinionWay,2013-04-16,2013-04-17,971,Hollande–Sarkozy,François Hollande,Sarkozy,47.0,53.0
+b9d87a86f4,Ifop,2012-10-09,2012-10-12,1607,Hollande–Sarkozy,François Hollande,Sarkozy,50.0,50.0
+7dfb2e258e,Odoxa,2015-04-29,2015-04-30,1021,Valls–Sarkozy,Valls,Sarkozy,48.0,52.0
+71f534a3d6,Odoxa,2016-01-14,2016-01-15,1011,Macron–Sarkozy,Macron,Sarkozy,64.0,36.0
+273a4bed64,Ipsos BVA,2016-09-09,2016-09-11,912,Le Maire–Le Pen,Le Maire,Marine Le Pen,58.0,42.0
+ad62c852e0,Ifop,2016-06-14,2016-06-17,1858,Le Maire–Le Pen,Le Maire,Marine Le Pen,57.0,43.0
+b2f83672bb,Ipsos BVA,2016-06-10,2016-06-12,910,Le Maire–Le Pen,Le Maire,Marine Le Pen,63.0,37.0
+a13d053bc4,Ipsos BVA,2016-05-13,2016-05-16,927,Le Maire–Le Pen,Le Maire,Marine Le Pen,58.0,42.0
+85ef29c6f6,Ipsos BVA,2016-04-15,2016-04-17,949,Le Maire–Le Pen,Le Maire,Marine Le Pen,61.0,39.0
+84c9008c4a,Ifop,2016-04-12,2016-04-14,1876,Le Maire–Le Pen,Le Maire,Marine Le Pen,60.0,40.0

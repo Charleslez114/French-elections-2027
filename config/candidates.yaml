@@ -1,0 +1,220 @@
+# Candidates tracked by the model.
+#
+# Any candidate that appears in a poll but is missing here is still modelled
+# automatically (bloc "other", grey colour). Add an entry to give them a bloc,
+# a colour and alt-data identifiers.
+#
+# Fields
+#   name         canonical name (must match Wikipedia / prediction markets)
+#   aliases      other spellings found in poll tables (surname alone is
+#                matched automatically)
+#   party        short party label shown on the dashboard
+#   bloc         far_left | left_radical | left | centre | right | far_right | other
+#                (used for vote-transfer fallbacks and runoff priors)
+#   color        party colour (dashboard)
+#   wiki_fr      French Wikipedia article (page views)
+#   run_prior    probability of being on the ballot, used ONLY when no
+#                prediction market prices the candidacy (Polymarket
+#                "who will be on the ballot?")
+#   group        mutually exclusive candidacies: exactly one member of a
+#                group runs (e.g. Le Pen or Bardella for the RN)
+#   youtube      official channel id (optional, YouTube Data API)
+#   bluesky      official handle (optional)
+
+election:
+  first_round: 2027-04-18
+  second_round: 2027-05-02
+  signatures_deadline: 2027-03-12
+
+candidates:
+  - name: Nathalie Arthaud
+    party: LO
+    bloc: far_left
+    color: "#8E1B1B"
+    wiki_fr: Nathalie_Arthaud
+    run_prior: 0.9
+
+  - name: Philippe Poutou
+    party: NPA
+    bloc: far_left
+    color: "#B23A48"
+    wiki_fr: Philippe_Poutou
+    run_prior: 0.3
+
+  - name: Jean-Luc Mélenchon
+    aliases: [Jean-Luc Melenchon]
+    party: LFI
+    bloc: left_radical
+    color: "#C9462C"
+    wiki_fr: Jean-Luc_Mélenchon
+    run_prior: 0.97
+
+  - name: Fabien Roussel
+    party: PCF
+    bloc: left_radical
+    color: "#D62828"
+    wiki_fr: Fabien_Roussel
+    run_prior: 0.8
+
+  - name: François Ruffin
+    aliases: [Francois Ruffin]
+    party: Debout
+    bloc: left
+    color: "#A0446E"
+    wiki_fr: François_Ruffin
+    run_prior: 0.02
+
+  - name: Marine Tondelier
+    party: LÉ
+    bloc: left
+    color: "#3A9D23"
+    wiki_fr: Marine_Tondelier
+    run_prior: 0.15
+
+  - name: Raphaël Glucksmann
+    aliases: [Raphael Glucksmann]
+    party: PS-PP
+    bloc: left
+    color: "#E8559B"
+    wiki_fr: Raphaël_Glucksmann
+    run_prior: 0.85
+
+  - name: François Hollande
+    aliases: [Francois Hollande]
+    party: PS (diss.)
+    bloc: left
+    color: "#B0185A"
+    wiki_fr: François_Hollande
+    run_prior: 0.35
+
+  - name: Karim Bouamrane
+    party: PS
+    bloc: left
+    color: "#F28DB2"
+    wiki_fr: Karim_Bouamrane
+    run_prior: 0.05
+
+  - name: Natacha Polony
+    party: DIV
+    bloc: other
+    color: "#9C7C6B"
+    wiki_fr: Natacha_Polony
+    run_prior: 0.2
+
+  - name: Gabriel Attal
+    party: RE
+    bloc: centre
+    color: "#E6A800"
+    wiki_fr: Gabriel_Attal
+    run_prior: 0.15
+
+  - name: Édouard Philippe
+    aliases: [Edouard Philippe]
+    party: HOR
+    bloc: centre
+    color: "#2B8CC4"
+    wiki_fr: Édouard_Philippe
+    run_prior: 0.6
+
+  - name: Christine Lagarde
+    party: DIV
+    bloc: centre
+    color: "#7B7FD6"
+    wiki_fr: Christine_Lagarde
+    run_prior: 0.1
+
+  - name: Teddy Riner
+    party: DIV
+    bloc: other
+    color: "#13A085"
+    wiki_fr: Teddy_Riner
+    run_prior: 0.35
+
+  - name: Dominique de Villepin
+    aliases: [de Villepin]
+    party: LFH
+    bloc: centre
+    color: "#6C7A89"
+    wiki_fr: Dominique_de_Villepin
+    run_prior: 0.45
+
+  - name: David Lisnard
+    party: NE
+    bloc: right
+    color: "#E67E22"
+    wiki_fr: David_Lisnard
+    run_prior: 0.85
+
+  - name: Bruno Retailleau
+    party: LR
+    bloc: right
+    color: "#1F5FBF"
+    wiki_fr: Bruno_Retailleau
+    run_prior: 0.25
+
+  - name: Xavier Bertrand
+    party: LR
+    bloc: right
+    color: "#4F7CC4"
+    wiki_fr: Xavier_Bertrand
+    run_prior: 0.1
+
+  - name: Laurent Wauquiez
+    party: LR
+    bloc: right
+    color: "#3569B8"
+    wiki_fr: Laurent_Wauquiez
+    run_prior: 0.02
+
+  - name: Nicolas Dupont-Aignan
+    party: DLF
+    bloc: far_right
+    color: "#6B3FA0"
+    wiki_fr: Nicolas_Dupont-Aignan
+    run_prior: 0.6
+
+  - name: Marine Le Pen
+    party: RN
+    bloc: far_right
+    color: "#0D2A6B"
+    wiki_fr: Marine_Le_Pen
+    run_prior: 0.92
+    group: rn
+
+  - name: Jordan Bardella
+    party: RN
+    bloc: far_right
+    color: "#4061A8"
+    wiki_fr: Jordan_Bardella
+    run_prior: 0.08
+    group: rn
+
+  - name: Éric Zemmour
+    aliases: [Eric Zemmour]
+    party: REC
+    bloc: far_right
+    color: "#4A3B2A"
+    wiki_fr: Éric_Zemmour
+    run_prior: 0.65
+
+  - name: Sarah Knafo
+    party: REC
+    bloc: far_right
+    color: "#8A6E4F"
+    wiki_fr: Sarah_Knafo
+    run_prior: 0.1
+
+  - name: Florian Philippot
+    party: LP
+    bloc: far_right
+    color: "#5F6A8A"
+    wiki_fr: Florian_Philippot
+    run_prior: 0.2
+
+  - name: François Asselineau
+    aliases: [Francois Asselineau]
+    party: UPR
+    bloc: far_right
+    color: "#8C9497"
+    wiki_fr: François_Asselineau
+    run_prior: 0.2

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Présidentielle 2027 · prévisions probabilistes</title>
+<meta name="description" content="Probabilités de victoire et de qualification au second tour de la présidentielle française de 2027, à partir des sondages, des marchés prédictifs et de données alternatives. Mise à jour quotidienne.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page viz-root">
+  <header class="top">
+    <div>
+      <p class="kicker">Présidentielle 2027 · 1er tour le <span id="d-first"></span>, 2nd tour le <span id="d-second"></span></p>
+      <h1>Qui va gagner l'élection présidentielle ?</h1>
+      <p class="lede">Probabilités issues de 20 000 simulations des deux tours, nourries par l'ensemble des sondages publiés, les marchés prédictifs et des données alternatives (presse, Wikipédia, recherches, réseaux sociaux). Mis à jour chaque jour.</p>
+    </div>
+    <div class="theme">
+      <label for="theme">Thème</label>
+      <select id="theme">
+        <option value="auto">Système</option>
+        <option value="light">Clair</option>
+        <option value="dark">Sombre</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="hero card" aria-live="polite">
+    <div class="hero-main">
+      <p class="label">Favori · probabilité de victoire (prévision combinée)</p>
+      <p class="hero-fig"><span id="hero-value">–</span></p>
+      <p class="hero-name"><span class="swatch" id="hero-swatch"></span><span id="hero-name"></span></p>
+      <p class="sub" id="hero-sub"></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Probabilité de remporter l'élection</h2>
+      <p class="sub">La prévision combinée met à égalité le modèle (sondages + données alternatives) et les marchés prédictifs. Les deux sources sont affichées séparément pour voir où elles divergent.</p>
+    </div>
+    <div class="legend" id="legend-win"></div>
+    <div id="chart-win" class="chart"></div>
+    <details><summary>Voir le tableau</summary><div id="table-win"></div></details>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-head">
+        <h2>Qualification pour le second tour</h2>
+        <p class="sub">Probabilité de finir dans les deux premiers au 1er tour.</p>
+      </div>
+      <div class="legend" id="legend-qual"></div>
+      <div id="chart-qual" class="chart"></div>
+      <details><summary>Voir le tableau</summary><div id="table-qual"></div></details>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>Duels les plus probables au second tour</h2>
+        <p class="sub">Chance que le duel ait lieu, puis, s'il a lieu, chance de victoire du favori (modèle). Le trait blanc marque 50 %.</p>
+      </div>
+      <div id="chart-pairs" class="chart"></div>
+      <details><summary>Voir le tableau</summary><div id="table-pairs"></div></details>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Score attendu au premier tour</h2>
+      <p class="sub">Si le candidat se présente (le pourcentage gris avant la barre est sa chance d'être candidat). Point : médiane simulée. Barre épaisse : 50 % des simulations. Trait fin : 90 %. Le losange creux marque la moyenne des sondages d'aujourd'hui dans le champ de candidats le plus probable.</p>
+    </div>
+    <div id="chart-share" class="chart"></div>
+    <details><summary>Voir le tableau</summary><div id="table-share"></div></details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Évolution de la probabilité de victoire</h2>
+      <p class="sub">Avant le premier jour de collecte en direct, l'historique du modèle est recalculé avec les seuls sondages connus à chaque date (voir la méthodologie).</p>
+    </div>
+    <div class="legend" id="legend-hist"></div>
+    <div id="chart-hist" class="sm-grid"></div>
+    <details><summary>Voir le tableau</summary><div id="table-hist"></div></details>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Intentions de vote au premier tour</h2>
+      <p class="sub">Moyenne des sondages corrigée des effets d'instituts et des scénarios testés (ligne), avec intervalle à 95 % (zone). Points : chaque scénario de chaque sondage, tel que publié. Échelle propre à chaque candidat.</p>
+    </div>
+    <div id="chart-polls" class="sm-grid"></div>
+    <details><summary>Voir le tableau</summary><div id="table-polls"></div></details>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-head">
+        <h2>Qui bat qui au second tour ?</h2>
+        <p class="sub">Probabilité que le candidat en ligne batte le candidat en colonne, d'après les sondages de second tour (modèle de Bradley-Terry, incertitude jusqu'au vote).</p>
+      </div>
+      <div id="chart-h2h" class="chart"></div>
+      <div class="legend" id="legend-h2h"></div>
+      <details><summary>Voir le tableau</summary><div id="table-h2h"></div></details>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>Effets d'instituts</h2>
+        <p class="sub">Écart moyen (points) entre un institut et la moyenne des instituts, à scénario égal. Bleu : l'institut donne plus que les autres.</p>
+      </div>
+      <div id="chart-house" class="chart"></div>
+      <details><summary>Voir le tableau</summary><div id="table-house"></div></details>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Données alternatives : pic d'attention</h2>
+      <p class="sub">Pour chaque candidat, écart de l'attention des 7 derniers jours à sa propre moyenne des 90 jours précédents (en écarts-types), moyenne des sources disponibles : vues Wikipédia, articles de presse (GDELT, Google Actualités), recherches Google, YouTube, Bluesky, Reddit.</p>
+    </div>
+    <div id="alt-model" class="kpis kpis-inline"></div>
+    <div id="chart-surge" class="chart"></div>
+    <div class="legend" id="legend-surge"></div>
+    <details><summary>Voir le tableau</summary><div id="table-surge"></div></details>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-head">
+        <h2>Contexte économique</h2>
+        <p class="sub">Eurostat, France, données mensuelles. Affiché comme contexte : non utilisé directement dans les probabilités (voir la méthodologie).</p>
+      </div>
+      <div id="chart-econ" class="sm-grid sm-3"></div>
+      <details><summary>Voir le tableau</summary><div id="table-econ"></div></details>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>Chronologie de la campagne</h2>
+        <p class="sub">Événements recensés dans le suivi des sondages de Wikipédia (libellés d'origine, en anglais).</p>
+      </div>
+      <ol id="events" class="events"></ol>
+    </section>
+  </div>
+
+  <section class="card method">
+    <h2>Comment lire ces chiffres</h2>
+    <ul>
+      <li><strong>Une probabilité n'est pas un score.</strong> « 70 % » veut dire que le candidat perd 3 fois sur 10 dans les simulations. Un favori à 70 % qui perd n'invalide pas le modèle.</li>
+      <li><strong>Candidatures incertaines.</strong> Chaque simulation tire la liste des candidats (500 parrainages avant le 12 mars 2027, primaire de la droite et du centre, décision de la Cour de cassation sur Marine Le Pen) avec les probabilités des marchés « qui sera sur le bulletin ».</li>
+      <li><strong>Erreur historique.</strong> L'écart entre la moyenne des sondages et le résultat, mesuré en 2017 et 2022 selon le nombre de jours restants, fixe l'incertitude jusqu'au vote.</li>
+      <li><strong>Modèle contre marchés.</strong> Les écarts entre les deux sont une information en soi : les marchés intègrent des anticipations (alliances, désistements) que les sondages ne mesurent pas encore.</li>
+    </ul>
+    <p class="links" id="links"></p>
+  </section>
+
+  <footer class="foot">
+    <p id="foot-update"></p>
+    <p>Sources : Wikipédia (recensement des sondages), Polymarket, Kalshi, Manifold, Wikimedia, GDELT, Google Actualités, Google Trends, YouTube, Bluesky, Reddit, Eurostat. Projet étudiant indépendant, sans lien avec les instituts ni les plateformes cités. Les sondages restent la propriété de leurs auteurs et commanditaires.</p>
+  </footer>
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
