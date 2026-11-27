@@ -132,6 +132,14 @@ class Registry:
             key = fold(" ".join(words))
             if key in self._index:
                 return self._index[key]
+        # "Christine de Lagarde" vs "Christine Lagarde": same first and last word
+        toks = fold(" ".join(words)).split()
+        if len(toks) >= 2:
+            for c in candidates():
+                ct = fold(c.name).split()
+                if ct[0] == toks[0] and ct[-1] == toks[-1]:
+                    self._index[fold(" ".join(words))] = c.name
+                    return c.name
         lowered = key
         if any(t in lowered for t in ("generic", "abs", "other", "autre", "blank", "undecided", "none")):
             return None

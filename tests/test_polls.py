@@ -32,6 +32,7 @@ def test_parse_dates(text, start, end):
     ("Arthaud (LO)", "Nathalie Arthaud"),
     ("Dominique de Villepin", "Dominique de Villepin"),
     ("Eric Zemmour", "Éric Zemmour"),
+    ("Christine de Lagarde", "Christine Lagarde"),
 ])
 def test_registry_resolves(raw, name):
     assert config.registry().resolve(raw) == name
