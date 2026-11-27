@@ -55,6 +55,11 @@
     return w[w.length - 1];
   }
   function parseD(s) { return new Date(s + "T00:00:00"); }
+  function isoLocal(t) {
+    const d = new Date(t);
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function m2s(s) { const d = parseD(s); return MONTHS[d.getMonth()] + " " + d.getFullYear(); }
   function width(node) { return Math.max(280, Math.floor(node.getBoundingClientRect().width)); }
   function niceMax(v) {
     const steps = [0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 25, 40, 50, 60, 80, 100];
@@ -305,7 +310,7 @@
           return { color: css(s.var), value: q ? opt.vFmt(q.v) : "–", label: s.label };
         });
         if (p.band) { const b = p.band.find((z) => z.t === best); if (b) rows.push({ value: opt.vFmt(b.lo) + "–" + opt.vFmt(b.hi), label: "intervalle à 95 %" }); }
-        return { title: p.title + " · " + d2s(new Date(best).toISOString().slice(0, 10)), rows };
+        return { title: p.title + " · " + (opt.monthly ? m2s(isoLocal(best)) : d2s(isoLocal(best))), rows };
       });
       hit.addEventListener("pointerleave", () => cross.setAttribute("visibility", "hidden"));
     }
@@ -577,10 +582,10 @@
       const lo = Math.min(...pts_.map((p) => p.v)), hi = Math.max(...pts_.map((p) => p.v));
       const pad = (hi - lo) * 0.1 || 1;
       const last = pts_[pts_.length - 1];
-      return { title: labels[k], note: `Dernier point : ${pts(last.v)} (${d2s(new Date(last.t).toISOString().slice(0, 10))})`,
+      return { title: labels[k], note: `Dernier point : ${pts(last.v)} (${m2s(isoLocal(last.t))})`,
         series: [{ label: labels[k], var: "--series-1", points: pts_ }], yMin: Math.floor(lo - pad), yMax: Math.ceil(hi + pad) };
     });
-    smallLines(c, panels, { xDomain: [x0, x1], xTicks: yearTicks, xFmt: (d) => String(d.getFullYear()), vFmt: (v) => pts(v), height: 110, minW: 300 });
+    smallLines(c, panels, { xDomain: [x0, x1], xTicks: yearTicks, xFmt: (d) => String(d.getFullYear()), vFmt: (v) => pts(v), height: 110, minW: 300, monthly: true });
     table($("table-econ"), ["Mois", "Série", "Valeur"], e.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 60)
       .map((r) => [r.date.slice(0, 7), labels[r.series] || r.series, pts(r.value)]));
   }

@@ -369,26 +369,31 @@ def load() -> pd.DataFrame:
 
 EUROSTAT = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{ds}"
 ECONOMY = {
-    "unemployment": ("une_rt_m", {"geo": "FR", "s_adj": "SA", "age": "TOTAL", "sex": "T", "unit": "PC_ACT"}),
-    "inflation": ("prc_hicp_manr", {"geo": "FR", "coicop": "CP00", "unit": "RCH_A"}),
-    "consumer_confidence": ("ei_bsco_m", {"geo": "FR", "indic": "BS-CSMCI", "s_adj": "SA", "unit": "BAL"}),
+    "unemployment": [("une_rt_m", {"geo": "FR", "s_adj": "SA", "age": "TOTAL", "sex": "T", "unit": "PC_ACT"})],
+    # HICP moved to ECOICOP v2 in 2026 (prc_hicp_minr); the old table stops in late 2025
+    "inflation": [("prc_hicp_manr", {"geo": "FR", "coicop": "CP00", "unit": "RCH_A"}),
+                  ("prc_hicp_minr", {"geo": "FR", "coicop18": "TOTAL", "unit": "RCH_A"})],
+    "consumer_confidence": [("ei_bsco_m", {"geo": "FR", "indic": "BS-CSMCI", "s_adj": "SA", "unit": "BAL"})],
 }
 
 
 def economy() -> pd.DataFrame:
-    rows = []
-    for name, (ds, filt) in ECONOMY.items():
-        try:
-            data = get_json(EUROSTAT.format(ds=ds), params={**filt, "sinceTimePeriod": "2019-01"}, timeout=60, patient=False)
-            times = data["dimension"]["time"]["category"]["index"]
-            values = data["value"]
-            for period, pos in times.items():
-                v = values.get(str(pos))
-                if v is not None:
-                    rows.append({"date": dt.date.fromisoformat(period + "-01"), "series": name, "value": float(v)})
-        except Exception as exc:
-            log.warning("eurostat %s: %s", name, exc)
-    df = pd.DataFrame(rows, columns=["date", "series", "value"])
+    rows = {}
+    for name, tables in ECONOMY.items():
+        for ds, filt in tables:  # later tables override earlier ones
+            try:
+                data = get_json(EUROSTAT.format(ds=ds), params={**filt, "sinceTimePeriod": "2019-01"},
+                                timeout=60, patient=False)
+                times = data["dimension"]["time"]["category"]["index"]
+                values = data["value"]
+                for period, pos in times.items():
+                    v = values.get(str(pos))
+                    if v is not None:
+                        rows[(dt.date.fromisoformat(period + "-01"), name)] = float(v)
+            except Exception as exc:
+                log.warning("eurostat %s/%s: %s", name, ds, exc)
+    df = pd.DataFrame([{"date": d, "series": n, "value": v} for (d, n), v in sorted(rows.items())],
+                      columns=["date", "series", "value"])
     if not df.empty:
         df.to_csv(config.RAW / "economy.csv", index=False)
     return df
