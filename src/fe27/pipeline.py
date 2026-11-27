@@ -99,9 +99,11 @@ def _market_for_date(snap: pd.DataFrame, hist: pd.DataFrame, d: dt.date, market:
     if live and snap[(snap.market == market) & (snap.date <= d)].date.max() == d:
         return live
     if market == "winner" and not hist.empty:
-        h = hist[hist.date <= d]
+        # last price of each contract within the 5 previous days: the daily
+        # history has holes, and one missing contract must not distort the rest
+        h = hist[(hist.date <= d) & (hist.date >= d - dt.timedelta(days=5))]
         if not h.empty:
-            h = h[h.date == h.date.max()].groupby("candidate").prob.mean()
+            h = h.sort_values("date").groupby("candidate").prob.last()
             if h.sum() > 0:
                 return (h / h.sum()).to_dict()
     return live
@@ -134,6 +136,12 @@ def model(n_sims: int = 20000, backfill: bool = True) -> dict:
         if (config.RAW / "markets_history.csv").exists() else pd.DataFrame(columns=["date", "candidate", "prob"])
     if not mhist.empty:
         mhist["date"] = mhist.date.dt.date
+        # trailing 5-day median per contract: removes one-day spikes such as the
+        # 50 % opening price of a newly listed contract, without using future prices
+        mhist = mhist.sort_values(["candidate", "date"])
+        mhist["prob"] = (mhist.groupby("candidate").prob
+                         .transform(lambda x: x.rolling(5, min_periods=3).median()))
+        mhist = mhist.dropna(subset=["prob"])
     ballot = mk.consensus(snap, "ballot", normalise=False)
 
     # real-time nowcast history and alt-data layer

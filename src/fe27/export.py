@@ -74,6 +74,11 @@ def write(state: dict) -> dict:
     h2h = [{"a": a, "b": b, "p": rom.win_prob(f2, a, b, sd2)} for a in finalists for b in finalists if a != b]
 
     hist = state["history"].copy()
+    # start the series once the market history covers several candidates
+    covered = hist.dropna(subset=["p_win_market"]).groupby("date").candidate.nunique()
+    covered = covered[covered >= 3]
+    if not covered.empty:
+        hist = hist[hist.date >= covered.index.min()]
     hist = hist[hist.candidate.isin(main)]
     polls_fr = state["polls"]["polls_first_round"]
     start = res.asof - dt.timedelta(days=240)

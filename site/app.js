@@ -657,6 +657,120 @@
       bt.slice().sort((a, b) => (a.asof < b.asof ? 1 : -1)).map((r) => [String(r.year), d2s(r.asof), String(r.T), pct(r.p_winner), pts(r.brier, 3), pts(r.brier_uniform, 3)]));
   }
 
+  // ---------------------------------------------------------------- combined-probability time series
+  const EVO = { hidden: new Set(), scale: "lin", slots: null };
+
+  function renderEvolution() {
+    const hist = (DATA.history || []).filter((r) => r.p_win_ensemble != null);
+    const c = $("chart-evo");
+    if (!hist.length) { c.replaceChildren(); return; }
+    const dates = Array.from(new Set(hist.map((r) => r.date))).sort();
+    const lastD = dates[dates.length - 1];
+    // the 8 most likely candidates today keep the same colour for the whole session
+    if (!EVO.slots) {
+      const today = hist.filter((r) => r.date === lastD).sort((a, b) => b.p_win_ensemble - a.p_win_ensemble).slice(0, 8);
+      EVO.slots = today.map((r, i) => ({ name: r.candidate, var: "--cat-" + (i + 1) }));
+    }
+    const slots = EVO.slots;
+    const firstLive = (hist.find((r) => r.kind === "live") || {}).date;
+
+    // toggles = legend
+    const chips = $("chips-evo"); chips.replaceChildren();
+    for (const sl of slots) {
+      const b = h("button", { class: "chip", type: "button", "aria-pressed": String(!EVO.hidden.has(sl.name)) }, chips);
+      const i = h("i", {}, b); i.style.background = css(sl.var);
+      h("span", {}, b, sl.name);
+      b.addEventListener("click", () => {
+        if (EVO.hidden.has(sl.name)) EVO.hidden.delete(sl.name);
+        else if (slots.length - EVO.hidden.size > 1) EVO.hidden.add(sl.name);
+        renderEvolution();
+      });
+    }
+
+    const series = slots.filter((sl) => !EVO.hidden.has(sl.name)).map((sl) => ({
+      name: sl.name, var: sl.var,
+      points: hist.filter((r) => r.candidate === sl.name).sort((a, b) => (a.date < b.date ? -1 : 1))
+        .map((r) => ({ t: parseD(r.date).getTime(), v: r.p_win_ensemble })),
+    }));
+
+    c.replaceChildren();
+    const W = width(c), H = 380;
+    const m = { l: 46, r: 150, t: 12, b: 26 };
+    const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Probabilité de victoire combinée dans le temps" }, c);
+    const x0 = parseD(dates[0]).getTime(), x1 = parseD(lastD).getTime();
+    const X = (t) => m.l + ((t - x0) / Math.max(x1 - x0, 1)) * (W - m.l - m.r);
+    const vmax = Math.max(0.05, ...series.flatMap((s2) => s2.points.map((p2) => p2.v)));
+    const log = EVO.scale === "log";
+    const lo = 0.002, hi = log ? Math.min(1, vmax * 1.3) : Math.min(1, niceMax(vmax * 100) / 100);
+    const Y = log
+      ? (v) => { const a = Math.log(lo), b = Math.log(hi); return H - m.b - ((Math.log(Math.max(v, lo)) - a) / (b - a)) * (H - m.t - m.b); }
+      : (v) => H - m.b - (v / hi) * (H - m.t - m.b);
+    const yt = log ? [0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1].filter((t) => t <= hi * 1.001)
+                   : ticks(hi * 100, 5).map((t) => t / 100);
+    for (const t of yt) {
+      el("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "grid" }, svg);
+      txt(svg, m.l - 6, Y(t) + 4, t === 0 ? "0 %" : pts(100 * t, t < 0.01 ? 1 : 0) + " %", { "text-anchor": "end", "font-size": 11 });
+    }
+    el("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, class: "axis" }, svg);
+    let lastX = -1e9;
+    for (const d of monthTicks(parseD(dates[0]), parseD(lastD))) {
+      const xx = X(d.getTime());
+      if (xx - lastX < 46 || xx > W - m.r - 10) continue;
+      lastX = xx;
+      txt(svg, xx, H - 8, d2short(d), { "text-anchor": "middle", "font-size": 11 });
+    }
+    if (firstLive && firstLive > dates[0]) {
+      const xl = X(parseD(firstLive).getTime());
+      el("line", { x1: xl, x2: xl, y1: m.t, y2: H - m.b, stroke: css("--axis"), "stroke-dasharray": "3 3" }, svg);
+      txt(svg, xl - 6, m.t + 10, "← recalculé", { "text-anchor": "end", "font-size": 11 });
+      if (W - m.r - xl > 50) txt(svg, xl + 6, m.t + 10, "publié →", { "font-size": 11 });
+    }
+    const surf = css("--surface-1");
+    for (const s2 of series) {
+      if (!s2.points.length) continue;
+      const d = "M" + s2.points.map((q) => `${X(q.t).toFixed(1)},${Y(q.v).toFixed(1)}`).join("L");
+      el("path", { d, fill: "none", stroke: css(s2.var), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    }
+    // direct labels at the line ends, nudged apart
+    const ends = series.filter((s2) => s2.points.length).map((s2) => {
+      const q = s2.points[s2.points.length - 1];
+      return { s: s2, x: X(q.t), y: Y(q.v), v: q.v };
+    }).sort((a, b) => a.y - b.y);
+    const gap = 14;
+    for (let i = 1; i < ends.length; i++) ends[i].ly = Math.max(ends[i].y, (ends[i - 1].ly != null ? ends[i - 1].ly : ends[i - 1].y) + gap);
+    if (ends.length) ends[0].ly = ends[0].y;
+    const over = ends.length ? ends[ends.length - 1].ly - (H - m.b) : 0;
+    if (over > 0) ends.forEach((e) => { e.ly -= over; });
+    for (const e of ends) {
+      el("circle", { cx: e.x, cy: e.y, r: 4, fill: css(e.s.var), stroke: surf, "stroke-width": 2 }, svg);
+      txt(svg, e.x + 10, e.ly + 4, `${shortName(e.s.name)} ${pct(e.v)}`, { class: "t-primary", "font-size": 12 });
+    }
+    // crosshair + tooltip
+    const cross = el("line", { y1: m.t, y2: H - m.b, class: "axis", visibility: "hidden" }, svg);
+    const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, class: "hit" }, svg);
+    const allT = dates.map((d) => parseD(d).getTime());
+    bindTip(hit, (e) => {
+      const r = svg.getBoundingClientRect();
+      const px = e.clientX != null ? (e.clientX - r.left) * (W / r.width) : W - m.r;
+      const t = x0 + ((px - m.l) / (W - m.l - m.r)) * (x1 - x0);
+      let best = allT[0];
+      for (const q of allT) if (Math.abs(q - t) < Math.abs(best - t)) best = q;
+      cross.setAttribute("x1", X(best)); cross.setAttribute("x2", X(best)); cross.setAttribute("visibility", "visible");
+      const rows = series.map((s2) => ({ s: s2, q: s2.points.find((z) => z.t === best) }))
+        .filter((o) => o.q).sort((a, b) => b.q.v - a.q.v)
+        .map((o) => ({ color: css(o.s.var), value: pct(o.q.v, 1), label: o.s.name }));
+      const iso = isoLocal(best);
+      return { title: d2s(iso) + (firstLive && iso >= firstLive ? " · publié" : " · recalculé"), rows };
+    });
+    hit.addEventListener("pointerleave", () => cross.setAttribute("visibility", "hidden"));
+
+    const names = slots.map((sl) => sl.name);
+    const byDate = {};
+    hist.filter((r) => names.includes(r.candidate)).forEach((r) => { (byDate[r.date] = byDate[r.date] || {})[r.candidate] = r.p_win_ensemble; });
+    table($("table-evo"), ["Date"].concat(names.map(shortName)),
+      Object.keys(byDate).sort().reverse().map((d) => [d2s(d)].concat(names.map((n) => pct(byDate[d][n], 1)))));
+  }
+
   function renderMeta() {
     $("d-first").textContent = d2s(DATA.meta.first_round);
     $("d-second").textContent = d2s(DATA.meta.second_round);
@@ -675,7 +789,7 @@
     if (!DATA) return;
     renderMeta(); renderHero(); renderWin(); renderQual(); renderPairs(); renderShare();
     renderHistory(); renderPolls(); renderH2H(); renderHouse(); renderAlt(); renderEcon(); renderEvents();
-    renderAccuracy();
+    renderAccuracy(); renderEvolution();
   }
 
   // ---------------------------------------------------------------- theme
@@ -690,6 +804,7 @@
   $("theme").value = saved;
   if (saved !== "auto") document.documentElement.setAttribute("data-theme", saved);
   $("theme").addEventListener("change", (e) => applyTheme(e.target.value));
+  $("scale-evo").addEventListener("change", (e) => { EVO.scale = e.target.value; renderEvolution(); });
   window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
   let rt = null;
   window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderAll, 150); });

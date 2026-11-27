@@ -153,6 +153,24 @@
     <details><summary>Voir le tableau</summary><div id="table-acc"></div></details>
   </section>
 
+  <section class="card">
+    <div class="card-head">
+      <h2>Évolution de la probabilité de victoire combinée</h2>
+      <p class="sub">Prévision combinée (modèle et marchés à parts égales), jour par jour, pour les huit candidats les plus probables aujourd'hui. Cliquez sur un nom pour le masquer ou l'afficher. Avant le trait vertical, les jours sont recalculés après coup avec les sondages connus à chaque date ; après, ce sont les prévisions publiées et archivées.</p>
+    </div>
+    <div class="controls">
+      <div class="chips" id="chips-evo" role="group" aria-label="Candidats affichés"></div>
+      <label class="scale">Échelle
+        <select id="scale-evo">
+          <option value="lin">linéaire</option>
+          <option value="log">logarithmique</option>
+        </select>
+      </label>
+    </div>
+    <div id="chart-evo" class="chart"></div>
+    <details><summary>Voir le tableau</summary><div id="table-evo"></div></details>
+  </section>
+
   <section class="card method">
     <h2>Comment lire ces chiffres</h2>
     <ul>

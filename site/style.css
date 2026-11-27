@@ -16,6 +16,8 @@
   --div-mid: #efefef;
   --div-pos: #257de0;
   --dot-muted: #b9b9b9;
+  --cat-1: #257de0; --cat-2: #f47230; --cat-3: #00b894; --cat-4: #f2a600;
+  --cat-5: #ee7fac; --cat-6: #008a17; --cat-7: #6a4ce2; --cat-8: #ec4647;
 }
 @media (prefers-color-scheme: dark) {
   :root:where(:not([data-theme="light"])) .viz-root {
@@ -35,6 +37,8 @@
     --div-mid: #383838;
     --div-pos: #338ced;
     --dot-muted: #5a5a5a;
+    --cat-1: #338ced; --cat-2: #e76624; --cat-3: #00a888; --cat-4: #d28e05;
+    --cat-5: #e24d8b; --cat-6: #0aac23; --cat-7: #9887ef; --cat-8: #eb6263;
   }
 }
 :root[data-theme="dark"] .viz-root {
@@ -54,6 +58,8 @@
   --div-mid: #383838;
   --div-pos: #338ced;
   --dot-muted: #5a5a5a;
+  --cat-1: #338ced; --cat-2: #e76624; --cat-3: #00a888; --cat-4: #d28e05;
+  --cat-5: #e24d8b; --cat-6: #0aac23; --cat-7: #9887ef; --cat-8: #eb6263;
 }
 
 * { box-sizing: border-box; }
@@ -164,3 +170,16 @@ table.data th { color: var(--text-secondary); font-weight: 600; }
 .tip .t-row { display: flex; align-items: center; gap: 8px; }
 .tip .t-row b { font-weight: 650; min-width: 44px; }
 .tip .t-row i { display: inline-block; width: 12px; height: 2px; border-radius: 1px; }
+
+/* candidate toggles */
+.controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: center; margin-bottom: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: inherit; font-size: 12.5px; color: var(--text-primary); background: var(--surface-1);
+  border: 1px solid var(--border); border-radius: 999px; padding: 3px 10px 3px 8px; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; }
+.chip i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.chip[aria-pressed="false"] { color: var(--text-secondary); opacity: 0.55; }
+.chip[aria-pressed="false"] i { background: var(--grid) !important; }
+.chip:focus-visible { outline: 2px solid var(--series-1); outline-offset: 1px; }
+.scale { font-size: 13px; color: var(--text-secondary); display: inline-flex; gap: 6px; align-items: center; }
+.scale select { font: inherit; color: var(--text-primary); background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; }
