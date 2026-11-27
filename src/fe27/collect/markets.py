@@ -15,7 +15,7 @@ import logging
 import pandas as pd
 
 from .. import config
-from ..http import get_json
+from ..http import Breaker, get_json
 
 log = logging.getLogger("fe27.markets")
 
@@ -129,7 +129,7 @@ def collect(today: dt.date | None = None) -> pd.DataFrame:
         for r in rows:
             frames.append({"date": today, "source": source, "market": market, "candidate": r["candidate"],
                            "prob": r["prob"], "volume": r["volume"]})
-            if source == "polymarket" and market == "winner" and r.get("token"):
+            if source == "polymarket" and market == "winner" and r.get("token") and (r["prob"] or 0) >= 0.005:
                 tokens[r["candidate"]] = r["token"]
         log.info("markets: %s/%s -> %d contracts", source, market, len(rows))
     snap = pd.DataFrame(frames)
@@ -148,12 +148,16 @@ def collect(today: dt.date | None = None) -> pd.DataFrame:
 def _history(tokens: dict[str, str]) -> None:
     """Daily price history of the main Polymarket contracts (backfill)."""
     rows = []
+    br = Breaker("polymarket history", budget=180)
     for cand, tok in tokens.items():
+        if br.open:
+            break
         try:
             h = get_json(CLOB_HISTORY, params={"market": tok, "interval": "max", "fidelity": 1440},
-                         throttle_key="clob", min_interval=0.3)
+                         throttle_key="clob", min_interval=0.3, patient=False, timeout=30)
+            br.ok()
         except Exception as exc:
-            log.warning("polymarket history %s: %s", cand, exc)
+            br.fail(exc)
             continue
         for pt in h.get("history", []):
             rows.append({"date": dt.datetime.utcfromtimestamp(pt["t"]).date(), "candidate": cand,

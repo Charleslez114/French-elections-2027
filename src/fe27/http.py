@@ -13,25 +13,51 @@ from .config import USER_AGENT
 
 log = logging.getLogger("fe27")
 
-_session: requests.Session | None = None
+_sessions: dict[bool, requests.Session] = {}
 _last_call: dict[str, float] = {}
 
 
-def session() -> requests.Session:
-    global _session
-    if _session is None:
+def session(patient: bool = True) -> requests.Session:
+    """patient=True retries 5xx/429 with back-off (core data); patient=False
+    fails fast (optional alt-data sources, which must never stall the run)."""
+    if patient not in _sessions:
         s = requests.Session()
         retry = Retry(
-            total=4,
-            backoff_factor=2.0,
-            status_forcelist=(429, 500, 502, 503, 504),
+            total=4 if patient else 1,
+            backoff_factor=2.0 if patient else 0.5,
+            status_forcelist=(429, 500, 502, 503, 504) if patient else (500, 502, 503, 504),
             allowed_methods=("GET", "POST"),
-            respect_retry_after_header=True,
+            respect_retry_after_header=patient,
         )
         s.mount("https://", HTTPAdapter(max_retries=retry))
         s.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"})
-        _session = s
-    return _session
+        _sessions[patient] = s
+    return _sessions[patient]
+
+
+class Breaker:
+    """Stops querying a source after `limit` consecutive failures or once its
+    time budget (seconds) is spent."""
+
+    def __init__(self, name: str, limit: int = 3, budget: float = 300.0):
+        self.name, self.limit, self.budget = name, limit, budget
+        self.fails = 0
+        self.t0 = time.monotonic()
+
+    @property
+    def open(self) -> bool:
+        if self.fails >= self.limit:
+            return True
+        return time.monotonic() - self.t0 > self.budget
+
+    def ok(self) -> None:
+        self.fails = 0
+
+    def fail(self, exc: Exception) -> None:
+        self.fails += 1
+        log.warning("%s: %s", self.name, exc)
+        if self.fails == self.limit:
+            log.warning("%s: %d failures in a row, source skipped for this run", self.name, self.limit)
 
 
 def throttle(key: str, min_interval: float) -> None:
@@ -45,10 +71,10 @@ def throttle(key: str, min_interval: float) -> None:
 
 
 def get(url: str, *, params: dict | None = None, timeout: float = 30, throttle_key: str | None = None,
-        min_interval: float = 0.0, headers: dict | None = None) -> requests.Response:
+        min_interval: float = 0.0, headers: dict | None = None, patient: bool = True) -> requests.Response:
     if throttle_key:
         throttle(throttle_key, min_interval)
-    r = session().get(url, params=params, timeout=timeout, headers=headers)
+    r = session(patient).get(url, params=params, timeout=timeout, headers=headers)
     r.raise_for_status()
     return r
 

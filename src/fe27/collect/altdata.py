@@ -26,7 +26,7 @@ import feedparser
 import pandas as pd
 
 from .. import config
-from ..http import get, get_json, session, throttle
+from ..http import Breaker, get, get_json, session, throttle
 
 log = logging.getLogger("fe27.altdata")
 OUT = config.RAW / "altdata_daily.csv"
@@ -53,14 +53,18 @@ def tracked(polls_fr: pd.DataFrame | None = None, days: int = 60, top: int = 16)
 def wikipedia(cands: list[str], start: dt.date, end: dt.date) -> list[dict]:
     reg = config.registry()
     rows = []
+    br = Breaker("wikipedia", budget=240)
     for c in cands:
+        if br.open:
+            break
         art = reg.get(c).wiki_fr or c.replace(" ", "_")
         url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/fr.wikipedia.org/"
                f"all-access/user/{urllib.parse.quote(art, safe='')}/daily/{start:%Y%m%d}00/{end:%Y%m%d}00")
         try:
-            data = get_json(url, throttle_key="wiki", min_interval=0.1)
+            data = get_json(url, throttle_key="wiki", min_interval=0.1, patient=False)
+            br.ok()
         except Exception as exc:
-            log.warning("wikipedia %s: %s", c, exc)
+            br.fail(exc)
             continue
         for it in data.get("items", []):
             d = dt.datetime.strptime(it["timestamp"][:8], "%Y%m%d").date()
@@ -77,16 +81,22 @@ def gdelt(cands: list[str], days: int = 85) -> list[dict]:
     end = dt.datetime.utcnow().replace(minute=0, second=0, microsecond=0)
     start = end - dt.timedelta(days=days)
     rows = []
-    for c in cands:
+    br = Breaker("gdelt", limit=3, budget=360)
+    for c in cands[:12]:
         for mode, metric in (("timelinevolraw", "articles"), ("timelinetone", "tone")):
+            if br.open:
+                return rows
             params = {"query": f'"{c}" sourcelang:french', "mode": mode, "format": "json",
                       "startdatetime": start.strftime("%Y%m%d%H%M%S"),
                       "enddatetime": end.strftime("%Y%m%d%H%M%S")}
             try:
-                r = get(GDELT, params=params, throttle_key="gdelt", min_interval=6.0, timeout=60)
-                data = r.json() if r.text.strip().startswith("{") else {}
+                r = get(GDELT, params=params, throttle_key="gdelt", min_interval=6.0, timeout=40, patient=False)
+                if not r.text.strip().startswith("{"):
+                    raise RuntimeError(r.text.strip()[:120])
+                data = r.json()
+                br.ok()
             except Exception as exc:
-                log.warning("gdelt %s %s: %s", c, mode, exc)
+                br.fail(exc)
                 continue
             for series in data.get("timeline", []):
                 for pt in series.get("data", []):
@@ -103,14 +113,20 @@ def gdelt(cands: list[str], days: int = 85) -> list[dict]:
 
 def google_news(cands: list[str], today: dt.date) -> list[dict]:
     rows = []
+    br = Breaker("google_news", budget=180)
     for c in cands:
+        if br.open:
+            break
         url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f'"{c}" when:1d')
                + "&hl=fr&gl=FR&ceid=FR:fr")
         try:
             throttle("gnews", 1.0)
-            feed = feedparser.parse(session().get(url, timeout=30).content)
+            resp = session(False).get(url, timeout=30)
+            resp.raise_for_status()
+            feed = feedparser.parse(resp.content)
+            br.ok()
         except Exception as exc:
-            log.warning("google news %s: %s", c, exc)
+            br.fail(exc)
             continue
         n = len(feed.entries)
         outlets = len({e.get("source", {}).get("title", "") for e in feed.entries})
@@ -129,11 +145,15 @@ def google_trends(cands: list[str]) -> list[dict]:
     groups = [[anchor] + others[i:i + 4] for i in range(0, len(others), 4)]
     key = config.env("SERPAPI_KEY")
     rows = []
+    br = Breaker("google_trends", limit=1, budget=180)
     for g in groups:
+        if br.open:
+            break
         try:
             df = _trends_serpapi(g, key) if key else _trends_pytrends(g)
+            br.ok()
         except Exception as exc:
-            log.warning("google trends %s: %s", g, exc)
+            br.fail(exc)
             continue
         if df is None or df.empty or anchor not in df:
             continue
@@ -149,7 +169,7 @@ def google_trends(cands: list[str]) -> list[dict]:
 
 def _trends_pytrends(group):
     from pytrends.request import TrendReq  # optional dependency
-    py = TrendReq(hl="fr-FR", tz=-60, timeout=(10, 30))
+    py = TrendReq(hl="fr-FR", tz=-60, timeout=(10, 25), retries=0)
     py.build_payload(group, timeframe="today 3-m", geo="FR")
     df = py.interest_over_time()
     if df.empty:
@@ -161,7 +181,7 @@ def _trends_pytrends(group):
 def _trends_serpapi(group, key):
     data = get_json("https://serpapi.com/search.json", params={
         "engine": "google_trends", "q": ",".join(group), "geo": "FR", "date": "today 3-m",
-        "data_type": "TIMESERIES", "api_key": key}, timeout=60)
+        "data_type": "TIMESERIES", "api_key": key}, timeout=60, patient=False)
     recs = {}
     for pt in data.get("interest_over_time", {}).get("timeline_data", []):
         d = dt.datetime.utcfromtimestamp(int(pt["timestamp"])).date()
@@ -179,19 +199,23 @@ def youtube(cands: list[str], today: dt.date) -> list[dict]:
         return []
     since = (dt.datetime.combine(today, dt.time()) - dt.timedelta(days=1)).isoformat() + "Z"
     rows = []
+    br = Breaker("youtube", budget=240)
     for c in cands:
+        if br.open:
+            break
         try:
-            s = get_json("https://www.googleapis.com/youtube/v3/search", params={
+            s = get_json("https://www.googleapis.com/youtube/v3/search", patient=False, params={
                 "part": "id", "q": f'"{c}"', "type": "video", "publishedAfter": since, "maxResults": 50,
                 "regionCode": "FR", "relevanceLanguage": "fr", "key": key})
             ids = [it["id"]["videoId"] for it in s.get("items", []) if it.get("id", {}).get("videoId")]
             views = 0
             if ids:
-                v = get_json("https://www.googleapis.com/youtube/v3/videos", params={
+                v = get_json("https://www.googleapis.com/youtube/v3/videos", patient=False, params={
                     "part": "statistics", "id": ",".join(ids), "key": key})
                 views = sum(int(it.get("statistics", {}).get("viewCount", 0)) for it in v.get("items", []))
+            br.ok()
         except Exception as exc:
-            log.warning("youtube %s: %s", c, exc)
+            br.fail(exc)
             continue
         rows.append({"date": today, "candidate": c, "source": "youtube", "metric": "videos", "value": len(ids)})
         rows.append({"date": today, "candidate": c, "source": "youtube", "metric": "views", "value": views})
@@ -204,7 +228,7 @@ def _bsky_token() -> str | None:
     handle, pwd = config.env("BSKY_HANDLE"), config.env("BSKY_APP_PASSWORD")
     if not (handle and pwd):
         return None
-    r = session().post("https://bsky.social/xrpc/com.atproto.server.createSession",
+    r = session(False).post("https://bsky.social/xrpc/com.atproto.server.createSession",
                        json={"identifier": handle, "password": pwd}, timeout=30)
     r.raise_for_status()
     return r.json()["accessJwt"]
@@ -216,7 +240,10 @@ def bluesky(cands: list[str], today: dt.date, max_pages: int = 5) -> list[dict]:
     token = None
     base = "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts"
     rows = []
+    br = Breaker("bluesky", budget=240)
     for c in cands:
+        if br.open:
+            break
         n = likes = 0
         cursor = None
         try:
@@ -227,7 +254,7 @@ def bluesky(cands: list[str], today: dt.date, max_pages: int = 5) -> list[dict]:
                 headers = {"Authorization": f"Bearer {token}"} if token else None
                 url = "https://bsky.social/xrpc/app.bsky.feed.searchPosts" if token else base
                 throttle("bsky", 0.5)
-                r = session().get(url, params=params, headers=headers, timeout=30)
+                r = session(False).get(url, params=params, headers=headers, timeout=30)
                 if r.status_code in (401, 403) and token is None:
                     token = _bsky_token()
                     if token is None:
@@ -241,8 +268,9 @@ def bluesky(cands: list[str], today: dt.date, max_pages: int = 5) -> list[dict]:
                 cursor = data.get("cursor")
                 if not cursor or not posts:
                     break
+            br.ok()
         except Exception as exc:
-            log.warning("bluesky %s: %s", c, exc)
+            br.fail(exc)
             if "BSKY_HANDLE" in str(exc):
                 return rows
             continue
@@ -262,7 +290,7 @@ def reddit(cands: list[str], today: dt.date) -> list[dict]:
         log.info("reddit: no REDDIT_CLIENT_ID/SECRET, skipped")
         return []
     try:
-        r = session().post("https://www.reddit.com/api/v1/access_token", auth=(cid, secret),
+        r = session(False).post("https://www.reddit.com/api/v1/access_token", auth=(cid, secret),
                            data={"grant_type": "client_credentials"}, timeout=30)
         r.raise_for_status()
         token = r.json()["access_token"]
@@ -270,16 +298,20 @@ def reddit(cands: list[str], today: dt.date) -> list[dict]:
         log.warning("reddit auth: %s", exc)
         return []
     rows = []
+    br = Breaker("reddit", budget=180)
     for c in cands:
+        if br.open:
+            break
         try:
             throttle("reddit", 1.1)
-            r = session().get(f"https://oauth.reddit.com/r/{SUBREDDITS}/search",
+            r = session(False).get(f"https://oauth.reddit.com/r/{SUBREDDITS}/search",
                               params={"q": f'"{c}"', "restrict_sr": 1, "sort": "new", "t": "day", "limit": 100},
                               headers={"Authorization": f"bearer {token}"}, timeout=30)
             r.raise_for_status()
             posts = [ch["data"] for ch in r.json().get("data", {}).get("children", [])]
+            br.ok()
         except Exception as exc:
-            log.warning("reddit %s: %s", c, exc)
+            br.fail(exc)
             continue
         rows.append({"date": today, "candidate": c, "source": "reddit", "metric": "posts", "value": len(posts)})
         rows.append({"date": today, "candidate": c, "source": "reddit", "metric": "comments",
@@ -347,7 +379,7 @@ def economy() -> pd.DataFrame:
     rows = []
     for name, (ds, filt) in ECONOMY.items():
         try:
-            data = get_json(EUROSTAT.format(ds=ds), params={**filt, "sinceTimePeriod": "2019-01"}, timeout=60)
+            data = get_json(EUROSTAT.format(ds=ds), params={**filt, "sinceTimePeriod": "2019-01"}, timeout=60, patient=False)
             times = data["dimension"]["time"]["category"]["index"]
             values = data["value"]
             for period, pos in times.items():

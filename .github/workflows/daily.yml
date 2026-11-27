@@ -33,6 +33,7 @@ jobs:
         run: pip install -e ".[trends]"
 
       - name: Collect polls, markets, alternative data
+        timeout-minutes: 25
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
@@ -43,6 +44,7 @@ jobs:
         run: fe27 collect
 
       - name: Model and simulate
+        timeout-minutes: 15
         run: fe27 model
 
       - name: Commit data
