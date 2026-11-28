@@ -1,9 +1,10 @@
 {
- "generated": "2026-11-27 13:55 UTC",
- "n_days": 1,
+ "generated": "2026-11-28 14:16 UTC",
+ "n_days": 2,
  "first_date": "2026-11-27",
- "last_date": "2026-11-27",
+ "last_date": "2026-11-28",
  "model_versions": [
+  "327c522",
   "a91c307"
  ],
  "status": "pending"
