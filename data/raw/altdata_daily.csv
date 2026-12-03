@@ -8464,47 +8464,113 @@ date,candidate,source,metric,value
 2026-12-01,Bruno Retailleau,google_news,articles,68.0
 2026-12-01,Bruno Retailleau,google_news,outlets,44.0
 2026-12-01,Bruno Retailleau,google_trends,interest,2.857142857142857
+2026-12-01,Bruno Retailleau,wikipedia,views,1815.0
 2026-12-01,Christine Lagarde,google_news,articles,44.0
 2026-12-01,Christine Lagarde,google_news,outlets,36.0
 2026-12-01,Christine Lagarde,google_trends,interest,8.196721311475411
+2026-12-01,Christine Lagarde,wikipedia,views,3091.0
 2026-12-01,David Lisnard,google_news,articles,100.0
 2026-12-01,David Lisnard,google_news,outlets,49.0
 2026-12-01,David Lisnard,google_trends,interest,71.42857142857143
+2026-12-01,David Lisnard,wikipedia,views,35251.0
 2026-12-01,Dominique de Villepin,google_news,articles,9.0
 2026-12-01,Dominique de Villepin,google_news,outlets,8.0
+2026-12-01,Dominique de Villepin,wikipedia,views,4138.0
 2026-12-01,Fabien Roussel,google_news,articles,29.0
 2026-12-01,Fabien Roussel,google_news,outlets,19.0
+2026-12-01,Fabien Roussel,wikipedia,views,2049.0
 2026-12-01,François Hollande,google_news,articles,33.0
 2026-12-01,François Hollande,google_news,outlets,28.0
 2026-12-01,François Hollande,google_trends,interest,5.714285714285714
+2026-12-01,François Hollande,wikipedia,views,2251.0
 2026-12-01,François Ruffin,google_news,articles,9.0
 2026-12-01,François Ruffin,google_news,outlets,7.0
 2026-12-01,François Ruffin,google_trends,interest,0.0
+2026-12-01,François Ruffin,wikipedia,views,937.0
 2026-12-01,Gabriel Attal,google_news,articles,49.0
 2026-12-01,Gabriel Attal,google_news,outlets,33.0
 2026-12-01,Gabriel Attal,google_trends,interest,5.714285714285714
+2026-12-01,Gabriel Attal,wikipedia,views,2297.0
 2026-12-01,Jean-Luc Mélenchon,google_news,articles,100.0
 2026-12-01,Jean-Luc Mélenchon,google_news,outlets,63.0
 2026-12-01,Jean-Luc Mélenchon,google_trends,interest,1.639344262295082
+2026-12-01,Jean-Luc Mélenchon,wikipedia,views,7220.0
 2026-12-01,Jordan Bardella,google_news,articles,38.0
 2026-12-01,Jordan Bardella,google_news,outlets,27.0
+2026-12-01,Jordan Bardella,wikipedia,views,2192.0
 2026-12-01,Marine Le Pen,google_news,articles,100.0
 2026-12-01,Marine Le Pen,google_news,outlets,59.0
 2026-12-01,Marine Le Pen,google_trends,interest,19.672131147540984
+2026-12-01,Marine Le Pen,wikipedia,views,3548.0
 2026-12-01,Marine Tondelier,google_news,articles,100.0
 2026-12-01,Marine Tondelier,google_news,outlets,63.0
 2026-12-01,Marine Tondelier,google_trends,interest,10.0
+2026-12-01,Marine Tondelier,wikipedia,views,6399.0
 2026-12-01,Nicolas Dupont-Aignan,google_news,articles,9.0
 2026-12-01,Nicolas Dupont-Aignan,google_news,outlets,8.0
+2026-12-01,Nicolas Dupont-Aignan,wikipedia,views,1104.0
 2026-12-01,Raphaël Glucksmann,google_news,articles,79.0
 2026-12-01,Raphaël Glucksmann,google_news,outlets,48.0
 2026-12-01,Raphaël Glucksmann,google_trends,interest,8.196721311475411
+2026-12-01,Raphaël Glucksmann,wikipedia,views,9216.0
 2026-12-01,Teddy Riner,google_news,articles,85.0
 2026-12-01,Teddy Riner,google_news,outlets,58.0
 2026-12-01,Teddy Riner,google_trends,interest,80.0
+2026-12-01,Teddy Riner,wikipedia,views,10597.0
 2026-12-01,Édouard Philippe,google_news,articles,59.0
 2026-12-01,Édouard Philippe,google_news,outlets,37.0
 2026-12-01,Édouard Philippe,google_trends,interest,1.639344262295082
+2026-12-01,Édouard Philippe,wikipedia,views,1786.0
 2026-12-01,Éric Zemmour,google_news,articles,8.0
 2026-12-01,Éric Zemmour,google_news,outlets,8.0
 2026-12-01,Éric Zemmour,google_trends,interest,0.0
+2026-12-01,Éric Zemmour,wikipedia,views,3941.0
+2026-12-02,Bruno Retailleau,wikipedia,views,2881.0
+2026-12-02,Christine Lagarde,wikipedia,views,2681.0
+2026-12-02,David Lisnard,wikipedia,views,67693.0
+2026-12-02,Dominique de Villepin,wikipedia,views,3694.0
+2026-12-02,Fabien Roussel,wikipedia,views,920.0
+2026-12-02,François Hollande,wikipedia,views,1701.0
+2026-12-02,François Ruffin,wikipedia,views,817.0
+2026-12-02,Gabriel Attal,wikipedia,views,2337.0
+2026-12-02,Jean-Luc Mélenchon,wikipedia,views,7045.0
+2026-12-02,Jordan Bardella,wikipedia,views,2218.0
+2026-12-02,Marine Le Pen,wikipedia,views,3622.0
+2026-12-02,Marine Tondelier,wikipedia,views,3995.0
+2026-12-02,Nicolas Dupont-Aignan,wikipedia,views,712.0
+2026-12-02,Raphaël Glucksmann,wikipedia,views,5441.0
+2026-12-02,Teddy Riner,wikipedia,views,6548.0
+2026-12-02,Édouard Philippe,wikipedia,views,2621.0
+2026-12-02,Éric Zemmour,wikipedia,views,3358.0
+2026-12-03,Bruno Retailleau,google_news,articles,79.0
+2026-12-03,Bruno Retailleau,google_news,outlets,40.0
+2026-12-03,Christine Lagarde,google_news,articles,12.0
+2026-12-03,Christine Lagarde,google_news,outlets,11.0
+2026-12-03,David Lisnard,google_news,articles,100.0
+2026-12-03,David Lisnard,google_news,outlets,62.0
+2026-12-03,Dominique de Villepin,google_news,articles,9.0
+2026-12-03,Dominique de Villepin,google_news,outlets,7.0
+2026-12-03,François Hollande,google_news,articles,17.0
+2026-12-03,François Hollande,google_news,outlets,14.0
+2026-12-03,François Ruffin,google_news,articles,10.0
+2026-12-03,François Ruffin,google_news,outlets,10.0
+2026-12-03,Gabriel Attal,google_news,articles,68.0
+2026-12-03,Gabriel Attal,google_news,outlets,45.0
+2026-12-03,Jean-Luc Mélenchon,google_news,articles,100.0
+2026-12-03,Jean-Luc Mélenchon,google_news,outlets,58.0
+2026-12-03,Jordan Bardella,google_news,articles,78.0
+2026-12-03,Jordan Bardella,google_news,outlets,58.0
+2026-12-03,Marine Le Pen,google_news,articles,100.0
+2026-12-03,Marine Le Pen,google_news,outlets,55.0
+2026-12-03,Marine Tondelier,google_news,articles,50.0
+2026-12-03,Marine Tondelier,google_news,outlets,39.0
+2026-12-03,Nicolas Dupont-Aignan,google_news,articles,9.0
+2026-12-03,Nicolas Dupont-Aignan,google_news,outlets,6.0
+2026-12-03,Raphaël Glucksmann,google_news,articles,53.0
+2026-12-03,Raphaël Glucksmann,google_news,outlets,40.0
+2026-12-03,Teddy Riner,google_news,articles,61.0
+2026-12-03,Teddy Riner,google_news,outlets,48.0
+2026-12-03,Édouard Philippe,google_news,articles,96.0
+2026-12-03,Édouard Philippe,google_news,outlets,49.0
+2026-12-03,Éric Zemmour,google_news,articles,12.0
+2026-12-03,Éric Zemmour,google_news,outlets,11.0
