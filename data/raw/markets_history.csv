@@ -2343,6 +2343,7 @@ date,candidate,prob
 2026-09-23,Marine Le Pen,0.3835
 2026-09-23,Raphaël Glucksmann,0.0175
 2026-09-23,Édouard Philippe,0.235
+2026-09-24,Christine Lagarde,0.005
 2026-09-24,David Lisnard,0.074
 2026-09-24,Dominique de Villepin,0.0105
 2026-09-24,François Hollande,0.0595
@@ -2351,6 +2352,7 @@ date,candidate,prob
 2026-09-24,Marine Le Pen,0.3835
 2026-09-24,Raphaël Glucksmann,0.0165
 2026-09-24,Édouard Philippe,0.235
+2026-09-25,Christine Lagarde,0.002
 2026-09-25,David Lisnard,0.0705
 2026-09-25,Dominique de Villepin,0.0105
 2026-09-25,François Hollande,0.0595
@@ -2359,6 +2361,7 @@ date,candidate,prob
 2026-09-25,Marine Le Pen,0.3835
 2026-09-25,Raphaël Glucksmann,0.0175
 2026-09-25,Édouard Philippe,0.235
+2026-09-26,Christine Lagarde,0.0025
 2026-09-26,David Lisnard,0.0725
 2026-09-26,Dominique de Villepin,0.0065
 2026-09-26,François Hollande,0.0635
@@ -2367,6 +2370,7 @@ date,candidate,prob
 2026-09-26,Marine Le Pen,0.3835
 2026-09-26,Raphaël Glucksmann,0.0165
 2026-09-26,Édouard Philippe,0.235
+2026-09-27,Christine Lagarde,0.0045
 2026-09-27,David Lisnard,0.0825
 2026-09-27,Dominique de Villepin,0.005
 2026-09-27,François Hollande,0.0485
@@ -2375,6 +2379,7 @@ date,candidate,prob
 2026-09-27,Marine Le Pen,0.3835
 2026-09-27,Raphaël Glucksmann,0.018
 2026-09-27,Édouard Philippe,0.215
+2026-09-28,Christine Lagarde,0.0035
 2026-09-28,David Lisnard,0.0815
 2026-09-28,Dominique de Villepin,0.006
 2026-09-28,François Hollande,0.055
@@ -2383,6 +2388,7 @@ date,candidate,prob
 2026-09-28,Marine Le Pen,0.3835
 2026-09-28,Raphaël Glucksmann,0.0215
 2026-09-28,Édouard Philippe,0.205
+2026-09-29,Christine Lagarde,0.011
 2026-09-29,David Lisnard,0.0825
 2026-09-29,Dominique de Villepin,0.0075
 2026-09-29,François Hollande,0.0515
@@ -2391,6 +2397,7 @@ date,candidate,prob
 2026-09-29,Marine Le Pen,0.3945
 2026-09-29,Raphaël Glucksmann,0.0185
 2026-09-29,Édouard Philippe,0.195
+2026-09-30,Christine Lagarde,0.0035
 2026-09-30,David Lisnard,0.078
 2026-09-30,Dominique de Villepin,0.0035
 2026-09-30,François Hollande,0.0545
@@ -2399,6 +2406,7 @@ date,candidate,prob
 2026-09-30,Marine Le Pen,0.4275
 2026-09-30,Raphaël Glucksmann,0.0165
 2026-09-30,Édouard Philippe,0.185
+2026-10-01,Christine Lagarde,0.0035
 2026-10-01,David Lisnard,0.0695
 2026-10-01,Dominique de Villepin,0.0035
 2026-10-01,François Hollande,0.0555
@@ -2407,6 +2415,7 @@ date,candidate,prob
 2026-10-01,Marine Le Pen,0.4315
 2026-10-01,Raphaël Glucksmann,0.0185
 2026-10-01,Édouard Philippe,0.195
+2026-10-02,Christine Lagarde,0.0035
 2026-10-02,David Lisnard,0.0795
 2026-10-02,Dominique de Villepin,0.0045
 2026-10-02,François Hollande,0.056
@@ -2415,6 +2424,7 @@ date,candidate,prob
 2026-10-02,Marine Le Pen,0.433
 2026-10-02,Raphaël Glucksmann,0.0165
 2026-10-02,Édouard Philippe,0.195
+2026-10-03,Christine Lagarde,0.0055
 2026-10-03,David Lisnard,0.0795
 2026-10-03,Dominique de Villepin,0.0035
 2026-10-03,François Hollande,0.0485
@@ -2423,6 +2433,7 @@ date,candidate,prob
 2026-10-03,Marine Le Pen,0.4565
 2026-10-03,Raphaël Glucksmann,0.016
 2026-10-03,Édouard Philippe,0.185
+2026-10-04,Christine Lagarde,0.0055
 2026-10-04,David Lisnard,0.0925
 2026-10-04,Dominique de Villepin,0.0035
 2026-10-04,François Hollande,0.0485
@@ -2431,6 +2442,7 @@ date,candidate,prob
 2026-10-04,Marine Le Pen,0.4505
 2026-10-04,Raphaël Glucksmann,0.0165
 2026-10-04,Édouard Philippe,0.175
+2026-10-05,Christine Lagarde,0.0055
 2026-10-05,David Lisnard,0.106
 2026-10-05,Dominique de Villepin,0.0025
 2026-10-05,François Hollande,0.036
@@ -2439,6 +2451,7 @@ date,candidate,prob
 2026-10-05,Marine Le Pen,0.4485
 2026-10-05,Raphaël Glucksmann,0.0145
 2026-10-05,Édouard Philippe,0.18
+2026-10-06,Christine Lagarde,0.0045
 2026-10-06,David Lisnard,0.124
 2026-10-06,Dominique de Villepin,0.0035
 2026-10-06,François Hollande,0.0505
@@ -2447,6 +2460,7 @@ date,candidate,prob
 2026-10-06,Marine Le Pen,0.4255
 2026-10-06,Raphaël Glucksmann,0.0145
 2026-10-06,Édouard Philippe,0.185
+2026-10-07,Christine Lagarde,0.007
 2026-10-07,David Lisnard,0.1245
 2026-10-07,Dominique de Villepin,0.0115
 2026-10-07,François Hollande,0.0365
@@ -2455,6 +2469,7 @@ date,candidate,prob
 2026-10-07,Marine Le Pen,0.4325
 2026-10-07,Raphaël Glucksmann,0.0135
 2026-10-07,Édouard Philippe,0.175
+2026-10-08,Christine Lagarde,0.006
 2026-10-08,David Lisnard,0.1245
 2026-10-08,Dominique de Villepin,0.01
 2026-10-08,François Hollande,0.0345
@@ -2463,6 +2478,7 @@ date,candidate,prob
 2026-10-08,Marine Le Pen,0.4325
 2026-10-08,Raphaël Glucksmann,0.0105
 2026-10-08,Édouard Philippe,0.175
+2026-10-09,Christine Lagarde,0.0075
 2026-10-09,David Lisnard,0.1275
 2026-10-09,Dominique de Villepin,0.0065
 2026-10-09,François Hollande,0.029
@@ -2471,6 +2487,7 @@ date,candidate,prob
 2026-10-09,Marine Le Pen,0.4125
 2026-10-09,Raphaël Glucksmann,0.0155
 2026-10-09,Édouard Philippe,0.215
+2026-10-10,Christine Lagarde,0.0065
 2026-10-10,David Lisnard,0.1285
 2026-10-10,Dominique de Villepin,0.0065
 2026-10-10,François Hollande,0.0245
@@ -2479,6 +2496,7 @@ date,candidate,prob
 2026-10-10,Marine Le Pen,0.4085
 2026-10-10,Raphaël Glucksmann,0.0105
 2026-10-10,Édouard Philippe,0.225
+2026-10-11,Christine Lagarde,0.0055
 2026-10-11,David Lisnard,0.133
 2026-10-11,Dominique de Villepin,0.0065
 2026-10-11,François Hollande,0.0325
@@ -2487,6 +2505,7 @@ date,candidate,prob
 2026-10-11,Marine Le Pen,0.394
 2026-10-11,Raphaël Glucksmann,0.0165
 2026-10-11,Édouard Philippe,0.22
+2026-10-12,Christine Lagarde,0.0065
 2026-10-12,David Lisnard,0.1405
 2026-10-12,Dominique de Villepin,0.0055
 2026-10-12,François Hollande,0.0335
@@ -2495,6 +2514,7 @@ date,candidate,prob
 2026-10-12,Marine Le Pen,0.3995
 2026-10-12,Raphaël Glucksmann,0.0265
 2026-10-12,Édouard Philippe,0.235
+2026-10-13,Christine Lagarde,0.0065
 2026-10-13,David Lisnard,0.1355
 2026-10-13,Dominique de Villepin,0.007
 2026-10-13,François Hollande,0.0305
@@ -2503,6 +2523,7 @@ date,candidate,prob
 2026-10-13,Marine Le Pen,0.4185
 2026-10-13,Raphaël Glucksmann,0.0135
 2026-10-13,Édouard Philippe,0.215
+2026-10-14,Christine Lagarde,0.0075
 2026-10-14,David Lisnard,0.1295
 2026-10-14,Dominique de Villepin,0.0055
 2026-10-14,François Hollande,0.0345
@@ -2511,6 +2532,7 @@ date,candidate,prob
 2026-10-14,Marine Le Pen,0.4315
 2026-10-14,Raphaël Glucksmann,0.0175
 2026-10-14,Édouard Philippe,0.195
+2026-10-15,Christine Lagarde,0.0095
 2026-10-15,David Lisnard,0.128
 2026-10-15,Dominique de Villepin,0.0055
 2026-10-15,François Hollande,0.0255
@@ -2518,6 +2540,7 @@ date,candidate,prob
 2026-10-15,Jordan Bardella,0.0065
 2026-10-15,Raphaël Glucksmann,0.0195
 2026-10-15,Édouard Philippe,0.195
+2026-10-16,Christine Lagarde,0.0085
 2026-10-16,David Lisnard,0.118
 2026-10-16,Dominique de Villepin,0.0065
 2026-10-16,François Hollande,0.017
@@ -2526,6 +2549,7 @@ date,candidate,prob
 2026-10-16,Marine Le Pen,0.4735
 2026-10-16,Raphaël Glucksmann,0.022
 2026-10-16,Édouard Philippe,0.195
+2026-10-17,Christine Lagarde,0.0075
 2026-10-17,David Lisnard,0.1165
 2026-10-17,Dominique de Villepin,0.005
 2026-10-17,François Hollande,0.0225
@@ -2534,8 +2558,10 @@ date,candidate,prob
 2026-10-17,Marine Le Pen,0.4575
 2026-10-17,Raphaël Glucksmann,0.0345
 2026-10-17,Édouard Philippe,0.175
+2026-10-18,Christine Lagarde,0.0065
 2026-10-18,David Lisnard,0.1165
 2026-10-18,Édouard Philippe,0.175
+2026-10-19,Christine Lagarde,0.0065
 2026-10-19,David Lisnard,0.1175
 2026-10-19,Dominique de Villepin,0.0055
 2026-10-19,François Hollande,0.0155
@@ -2544,6 +2570,7 @@ date,candidate,prob
 2026-10-19,Marine Le Pen,0.4825
 2026-10-19,Raphaël Glucksmann,0.0435
 2026-10-19,Édouard Philippe,0.195
+2026-10-20,Christine Lagarde,0.0065
 2026-10-20,David Lisnard,0.1175
 2026-10-20,Dominique de Villepin,0.0055
 2026-10-20,François Hollande,0.0195
@@ -2552,6 +2579,7 @@ date,candidate,prob
 2026-10-20,Marine Le Pen,0.4605
 2026-10-20,Raphaël Glucksmann,0.0475
 2026-10-20,Édouard Philippe,0.185
+2026-10-21,Christine Lagarde,0.0065
 2026-10-21,David Lisnard,0.1165
 2026-10-21,Dominique de Villepin,0.005
 2026-10-21,François Hollande,0.0205
@@ -2560,10 +2588,12 @@ date,candidate,prob
 2026-10-21,Marine Le Pen,0.4645
 2026-10-21,Raphaël Glucksmann,0.0495
 2026-10-21,Édouard Philippe,0.185
+2026-10-23,Christine Lagarde,0.006
 2026-10-23,David Lisnard,0.136
 2026-10-23,Dominique de Villepin,0.0055
 2026-10-23,Jordan Bardella,0.0075
 2026-10-23,Édouard Philippe,0.175
+2026-10-24,Christine Lagarde,0.0055
 2026-10-24,David Lisnard,0.1375
 2026-10-24,Dominique de Villepin,0.0055
 2026-10-24,François Hollande,0.0225
@@ -2576,11 +2606,14 @@ date,candidate,prob
 2026-10-25,Jean-Luc Mélenchon,0.105
 2026-10-25,Marine Le Pen,0.458
 2026-10-25,Raphaël Glucksmann,0.0425
+2026-10-26,Christine Lagarde,0.0025
+2026-10-27,Christine Lagarde,0.0025
 2026-10-27,David Lisnard,0.1365
 2026-10-27,Dominique de Villepin,0.0065
 2026-10-27,François Hollande,0.0325
 2026-10-27,Jordan Bardella,0.0085
 2026-10-27,Édouard Philippe,0.185
+2026-10-28,Christine Lagarde,0.0025
 2026-10-28,David Lisnard,0.1535
 2026-10-28,Dominique de Villepin,0.0065
 2026-10-28,François Hollande,0.025
@@ -2589,6 +2622,7 @@ date,candidate,prob
 2026-10-28,Marine Le Pen,0.4325
 2026-10-28,Raphaël Glucksmann,0.0355
 2026-10-28,Édouard Philippe,0.175
+2026-10-30,Christine Lagarde,0.0315
 2026-10-30,David Lisnard,0.1555
 2026-10-30,Dominique de Villepin,0.0065
 2026-10-30,François Hollande,0.0215
@@ -2597,16 +2631,19 @@ date,candidate,prob
 2026-10-30,Marine Le Pen,0.4215
 2026-10-30,Raphaël Glucksmann,0.0305
 2026-10-30,Édouard Philippe,0.165
+2026-10-31,Christine Lagarde,0.0325
 2026-10-31,David Lisnard,0.179
 2026-10-31,Dominique de Villepin,0.0065
 2026-10-31,Jordan Bardella,0.0165
 2026-10-31,Édouard Philippe,0.155
+2026-11-01,Christine Lagarde,0.0615
 2026-11-01,David Lisnard,0.1745
 2026-11-01,Dominique de Villepin,0.0065
 2026-11-01,François Hollande,0.0185
 2026-11-01,Jean-Luc Mélenchon,0.115
 2026-11-01,Jordan Bardella,0.0225
 2026-11-01,Édouard Philippe,0.135
+2026-11-02,Christine Lagarde,0.075
 2026-11-02,David Lisnard,0.1535
 2026-11-02,Dominique de Villepin,0.013
 2026-11-02,François Hollande,0.0205
@@ -2615,6 +2652,7 @@ date,candidate,prob
 2026-11-02,Marine Le Pen,0.4025
 2026-11-02,Raphaël Glucksmann,0.0235
 2026-11-02,Édouard Philippe,0.115
+2026-11-03,Christine Lagarde,0.083
 2026-11-03,David Lisnard,0.1575
 2026-11-03,Dominique de Villepin,0.011
 2026-11-03,François Hollande,0.0205
@@ -2623,6 +2661,7 @@ date,candidate,prob
 2026-11-03,Marine Le Pen,0.4025
 2026-11-03,Raphaël Glucksmann,0.029
 2026-11-03,Édouard Philippe,0.115
+2026-11-04,Christine Lagarde,0.079
 2026-11-04,David Lisnard,0.1535
 2026-11-04,Dominique de Villepin,0.0165
 2026-11-04,François Hollande,0.022
@@ -2631,6 +2670,7 @@ date,candidate,prob
 2026-11-04,Marine Le Pen,0.4015
 2026-11-04,Raphaël Glucksmann,0.0215
 2026-11-04,Édouard Philippe,0.115
+2026-11-05,Christine Lagarde,0.0675
 2026-11-05,David Lisnard,0.1585
 2026-11-05,Dominique de Villepin,0.0195
 2026-11-05,François Hollande,0.0245
@@ -2639,6 +2679,7 @@ date,candidate,prob
 2026-11-05,Marine Le Pen,0.4145
 2026-11-05,Raphaël Glucksmann,0.0265
 2026-11-05,Édouard Philippe,0.115
+2026-11-06,Christine Lagarde,0.0655
 2026-11-06,David Lisnard,0.1525
 2026-11-06,Dominique de Villepin,0.0215
 2026-11-06,François Hollande,0.0235
@@ -2647,6 +2688,7 @@ date,candidate,prob
 2026-11-06,Marine Le Pen,0.4425
 2026-11-06,Raphaël Glucksmann,0.0275
 2026-11-06,Édouard Philippe,0.115
+2026-11-07,Christine Lagarde,0.0745
 2026-11-07,David Lisnard,0.1485
 2026-11-07,Dominique de Villepin,0.0215
 2026-11-07,François Hollande,0.0215
@@ -2655,6 +2697,7 @@ date,candidate,prob
 2026-11-07,Marine Le Pen,0.4515
 2026-11-07,Raphaël Glucksmann,0.0275
 2026-11-07,Édouard Philippe,0.105
+2026-11-08,Christine Lagarde,0.0735
 2026-11-08,David Lisnard,0.1485
 2026-11-08,Dominique de Villepin,0.0195
 2026-11-08,François Hollande,0.0205
@@ -2663,6 +2706,7 @@ date,candidate,prob
 2026-11-08,Marine Le Pen,0.4495
 2026-11-08,Raphaël Glucksmann,0.0275
 2026-11-08,Édouard Philippe,0.095
+2026-11-09,Christine Lagarde,0.0675
 2026-11-09,David Lisnard,0.1485
 2026-11-09,Dominique de Villepin,0.0185
 2026-11-09,François Hollande,0.0195
@@ -2671,6 +2715,7 @@ date,candidate,prob
 2026-11-09,Marine Le Pen,0.4555
 2026-11-09,Raphaël Glucksmann,0.0245
 2026-11-09,Édouard Philippe,0.095
+2026-11-10,Christine Lagarde,0.0585
 2026-11-10,David Lisnard,0.1395
 2026-11-10,Dominique de Villepin,0.0185
 2026-11-10,François Hollande,0.0175
@@ -2679,6 +2724,7 @@ date,candidate,prob
 2026-11-10,Marine Le Pen,0.4525
 2026-11-10,Raphaël Glucksmann,0.0235
 2026-11-10,Édouard Philippe,0.095
+2026-11-11,Christine Lagarde,0.0605
 2026-11-11,David Lisnard,0.1315
 2026-11-11,Dominique de Villepin,0.0185
 2026-11-11,François Hollande,0.0195
@@ -2687,6 +2733,7 @@ date,candidate,prob
 2026-11-11,Marine Le Pen,0.4545
 2026-11-11,Raphaël Glucksmann,0.0205
 2026-11-11,Édouard Philippe,0.085
+2026-11-12,Christine Lagarde,0.0715
 2026-11-12,David Lisnard,0.1545
 2026-11-12,Dominique de Villepin,0.0185
 2026-11-12,François Hollande,0.02
@@ -2695,6 +2742,7 @@ date,candidate,prob
 2026-11-12,Marine Le Pen,0.4635
 2026-11-12,Raphaël Glucksmann,0.0185
 2026-11-12,Édouard Philippe,0.075
+2026-11-13,Christine Lagarde,0.0745
 2026-11-13,David Lisnard,0.1665
 2026-11-13,Dominique de Villepin,0.0175
 2026-11-13,François Hollande,0.0165
@@ -2703,6 +2751,7 @@ date,candidate,prob
 2026-11-13,Marine Le Pen,0.4605
 2026-11-13,Raphaël Glucksmann,0.0205
 2026-11-13,Édouard Philippe,0.055
+2026-11-14,Christine Lagarde,0.0755
 2026-11-14,David Lisnard,0.1795
 2026-11-14,Dominique de Villepin,0.0105
 2026-11-14,François Hollande,0.0165
@@ -2711,6 +2760,8 @@ date,candidate,prob
 2026-11-14,Marine Le Pen,0.4745
 2026-11-14,Raphaël Glucksmann,0.018
 2026-11-14,Édouard Philippe,0.045
+2026-11-15,Christine Lagarde,0.0745
+2026-11-16,Christine Lagarde,0.0765
 2026-11-16,David Lisnard,0.159
 2026-11-16,Dominique de Villepin,0.009
 2026-11-16,François Hollande,0.0195
@@ -2719,6 +2770,7 @@ date,candidate,prob
 2026-11-16,Marine Le Pen,0.4645
 2026-11-16,Raphaël Glucksmann,0.0165
 2026-11-16,Édouard Philippe,0.065
+2026-11-17,Christine Lagarde,0.071
 2026-11-17,David Lisnard,0.16
 2026-11-17,Dominique de Villepin,0.0085
 2026-11-17,François Hollande,0.0225
@@ -2727,6 +2779,7 @@ date,candidate,prob
 2026-11-17,Marine Le Pen,0.4645
 2026-11-17,Raphaël Glucksmann,0.0175
 2026-11-17,Édouard Philippe,0.065
+2026-11-18,Christine Lagarde,0.0595
 2026-11-18,David Lisnard,0.1785
 2026-11-18,Dominique de Villepin,0.0085
 2026-11-18,François Hollande,0.0225
@@ -2735,6 +2788,7 @@ date,candidate,prob
 2026-11-18,Marine Le Pen,0.4965
 2026-11-18,Raphaël Glucksmann,0.0185
 2026-11-18,Édouard Philippe,0.045
+2026-11-19,Christine Lagarde,0.044
 2026-11-19,David Lisnard,0.1765
 2026-11-19,Dominique de Villepin,0.0085
 2026-11-19,François Hollande,0.0225
@@ -2743,6 +2797,7 @@ date,candidate,prob
 2026-11-19,Marine Le Pen,0.4775
 2026-11-19,Raphaël Glucksmann,0.0155
 2026-11-19,Édouard Philippe,0.055
+2026-11-20,Christine Lagarde,0.053
 2026-11-20,David Lisnard,0.1805
 2026-11-20,Dominique de Villepin,0.017
 2026-11-20,François Hollande,0.0265
@@ -2751,6 +2806,7 @@ date,candidate,prob
 2026-11-20,Marine Le Pen,0.4555
 2026-11-20,Raphaël Glucksmann,0.0145
 2026-11-20,Édouard Philippe,0.055
+2026-11-21,Christine Lagarde,0.0375
 2026-11-21,David Lisnard,0.1775
 2026-11-21,Dominique de Villepin,0.0345
 2026-11-21,François Hollande,0.0305
@@ -2759,6 +2815,7 @@ date,candidate,prob
 2026-11-21,Marine Le Pen,0.4565
 2026-11-21,Raphaël Glucksmann,0.0145
 2026-11-21,Édouard Philippe,0.055
+2026-11-22,Christine Lagarde,0.039
 2026-11-22,David Lisnard,0.1715
 2026-11-22,Dominique de Villepin,0.0245
 2026-11-22,François Hollande,0.034
@@ -2767,6 +2824,7 @@ date,candidate,prob
 2026-11-22,Marine Le Pen,0.4675
 2026-11-22,Raphaël Glucksmann,0.0145
 2026-11-22,Édouard Philippe,0.045
+2026-11-23,Christine Lagarde,0.0405
 2026-11-23,David Lisnard,0.1715
 2026-11-23,Dominique de Villepin,0.0235
 2026-11-23,François Hollande,0.0465
@@ -2775,6 +2833,7 @@ date,candidate,prob
 2026-11-23,Marine Le Pen,0.4735
 2026-11-23,Raphaël Glucksmann,0.0125
 2026-11-23,Édouard Philippe,0.045
+2026-11-24,Christine Lagarde,0.0395
 2026-11-24,David Lisnard,0.2365
 2026-11-24,Dominique de Villepin,0.0235
 2026-11-24,François Hollande,0.0385
@@ -2783,6 +2842,7 @@ date,candidate,prob
 2026-11-24,Marine Le Pen,0.4565
 2026-11-24,Raphaël Glucksmann,0.0105
 2026-11-24,Édouard Philippe,0.0395
+2026-11-25,Christine Lagarde,0.0405
 2026-11-25,David Lisnard,0.248
 2026-11-25,Dominique de Villepin,0.0135
 2026-11-25,François Hollande,0.0375
@@ -2791,6 +2851,7 @@ date,candidate,prob
 2026-11-25,Marine Le Pen,0.4585
 2026-11-25,Raphaël Glucksmann,0.0115
 2026-11-25,Édouard Philippe,0.04
+2026-11-26,Christine Lagarde,0.0385
 2026-11-26,David Lisnard,0.2225
 2026-11-26,Dominique de Villepin,0.0135
 2026-11-26,François Hollande,0.0525
@@ -2799,6 +2860,7 @@ date,candidate,prob
 2026-11-26,Marine Le Pen,0.4415
 2026-11-26,Raphaël Glucksmann,0.0115
 2026-11-26,Édouard Philippe,0.0395
+2026-11-27,Christine Lagarde,0.0375
 2026-11-27,David Lisnard,0.236
 2026-11-27,Dominique de Villepin,0.013
 2026-11-27,François Hollande,0.0495
@@ -2807,51 +2869,63 @@ date,candidate,prob
 2026-11-27,Marine Le Pen,0.4425
 2026-11-27,Raphaël Glucksmann,0.0115
 2026-11-27,Édouard Philippe,0.0565
+2026-11-28,Christine Lagarde,0.0345
 2026-11-28,David Lisnard,0.2615
 2026-11-28,Dominique de Villepin,0.013
+2026-11-28,Emmanuel Macron,0.0015
 2026-11-28,François Hollande,0.0415
 2026-11-28,Jean-Luc Mélenchon,0.145
 2026-11-28,Jordan Bardella,0.0125
 2026-11-28,Marine Le Pen,0.4415
 2026-11-28,Raphaël Glucksmann,0.0115
 2026-11-28,Édouard Philippe,0.0385
+2026-11-29,Christine Lagarde,0.0315
 2026-11-29,David Lisnard,0.2555
 2026-11-29,Dominique de Villepin,0.0095
+2026-11-29,Emmanuel Macron,0.0005
 2026-11-29,François Hollande,0.0615
 2026-11-29,Jean-Luc Mélenchon,0.145
 2026-11-29,Jordan Bardella,0.0105
 2026-11-29,Marine Le Pen,0.4415
 2026-11-29,Raphaël Glucksmann,0.0085
 2026-11-29,Édouard Philippe,0.0375
+2026-12-01,Christine Lagarde,0.035
 2026-12-01,David Lisnard,0.2215
 2026-12-01,Dominique de Villepin,0.0185
+2026-12-01,Emmanuel Macron,0.0005
 2026-12-01,François Hollande,0.057
 2026-12-01,Jean-Luc Mélenchon,0.145
 2026-12-01,Jordan Bardella,0.0155
 2026-12-01,Marine Le Pen,0.4545
 2026-12-01,Raphaël Glucksmann,0.016
 2026-12-01,Édouard Philippe,0.0385
+2026-12-02,Christine Lagarde,0.01
 2026-12-02,David Lisnard,0.268
 2026-12-02,Dominique de Villepin,0.0205
+2026-12-02,Emmanuel Macron,0.0005
 2026-12-02,François Hollande,0.0475
 2026-12-02,Jean-Luc Mélenchon,0.145
 2026-12-02,Jordan Bardella,0.0125
 2026-12-02,Marine Le Pen,0.4545
 2026-12-02,Raphaël Glucksmann,0.0115
 2026-12-02,Édouard Philippe,0.0365
+2026-12-03,Christine Lagarde,0.0055
 2026-12-03,David Lisnard,0.269
 2026-12-03,Dominique de Villepin,0.0135
+2026-12-03,Emmanuel Macron,0.0005
 2026-12-03,François Hollande,0.046
 2026-12-03,Jean-Luc Mélenchon,0.145
 2026-12-03,Jordan Bardella,0.0115
 2026-12-03,Marine Le Pen,0.4645
 2026-12-03,Raphaël Glucksmann,0.0115
 2026-12-03,Édouard Philippe,0.0195
-2026-12-05,David Lisnard,0.3285
-2026-12-05,Dominique de Villepin,0.0125
-2026-12-05,François Hollande,0.059
-2026-12-05,Jean-Luc Mélenchon,0.145
-2026-12-05,Jordan Bardella,0.0125
-2026-12-05,Marine Le Pen,0.4135
-2026-12-05,Raphaël Glucksmann,0.0095
-2026-12-05,Édouard Philippe,0.0205
+2026-12-06,Christine Lagarde,0.0055
+2026-12-06,David Lisnard,0.3275
+2026-12-06,Dominique de Villepin,0.015
+2026-12-06,Emmanuel Macron,0.007
+2026-12-06,François Hollande,0.0455
+2026-12-06,Jean-Luc Mélenchon,0.145
+2026-12-06,Jordan Bardella,0.0145
+2026-12-06,Marine Le Pen,0.4115
+2026-12-06,Raphaël Glucksmann,0.0095
+2026-12-06,Édouard Philippe,0.0195
