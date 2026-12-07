@@ -8738,47 +8738,98 @@ date,candidate,source,metric,value
 2026-12-06,Bruno Retailleau,google_news,articles,55.0
 2026-12-06,Bruno Retailleau,google_news,outlets,40.0
 2026-12-06,Bruno Retailleau,google_trends,interest,2.9411764705882355
+2026-12-06,Bruno Retailleau,wikipedia,views,1616.0
 2026-12-06,Christine Lagarde,google_news,articles,11.0
 2026-12-06,Christine Lagarde,google_news,outlets,9.0
 2026-12-06,Christine Lagarde,google_trends,interest,6.557377049180328
+2026-12-06,Christine Lagarde,wikipedia,views,2918.0
 2026-12-06,David Lisnard,google_news,articles,100.0
 2026-12-06,David Lisnard,google_news,outlets,47.0
 2026-12-06,David Lisnard,google_trends,interest,64.70588235294119
+2026-12-06,David Lisnard,wikipedia,views,49361.0
 2026-12-06,Dominique de Villepin,google_news,articles,8.0
 2026-12-06,Dominique de Villepin,google_news,outlets,8.0
+2026-12-06,Dominique de Villepin,wikipedia,views,2956.0
 2026-12-06,Fabien Roussel,google_news,articles,21.0
 2026-12-06,Fabien Roussel,google_news,outlets,16.0
+2026-12-06,Fabien Roussel,wikipedia,views,1904.0
 2026-12-06,François Hollande,google_news,articles,25.0
 2026-12-06,François Hollande,google_news,outlets,22.0
 2026-12-06,François Hollande,google_trends,interest,2.9411764705882355
+2026-12-06,François Hollande,wikipedia,views,1691.0
 2026-12-06,François Ruffin,google_news,articles,5.0
 2026-12-06,François Ruffin,google_news,outlets,5.0
 2026-12-06,François Ruffin,google_trends,interest,0.0
+2026-12-06,François Ruffin,wikipedia,views,639.0
 2026-12-06,Gabriel Attal,google_news,articles,54.0
 2026-12-06,Gabriel Attal,google_news,outlets,39.0
 2026-12-06,Gabriel Attal,google_trends,interest,2.9411764705882355
+2026-12-06,Gabriel Attal,wikipedia,views,2021.0
 2026-12-06,Jean-Luc Mélenchon,google_news,articles,100.0
 2026-12-06,Jean-Luc Mélenchon,google_news,outlets,55.0
 2026-12-06,Jean-Luc Mélenchon,google_trends,interest,1.639344262295082
+2026-12-06,Jean-Luc Mélenchon,wikipedia,views,10481.0
 2026-12-06,Jordan Bardella,google_news,articles,51.0
 2026-12-06,Jordan Bardella,google_news,outlets,34.0
+2026-12-06,Jordan Bardella,wikipedia,views,2444.0
 2026-12-06,Marine Le Pen,google_news,articles,100.0
 2026-12-06,Marine Le Pen,google_news,outlets,50.0
 2026-12-06,Marine Le Pen,google_trends,interest,44.26229508196722
+2026-12-06,Marine Le Pen,wikipedia,views,8269.0
 2026-12-06,Marine Tondelier,google_news,articles,15.0
 2026-12-06,Marine Tondelier,google_news,outlets,13.0
 2026-12-06,Marine Tondelier,google_trends,interest,0.0
+2026-12-06,Marine Tondelier,wikipedia,views,1120.0
 2026-12-06,Nicolas Dupont-Aignan,google_news,articles,6.0
 2026-12-06,Nicolas Dupont-Aignan,google_news,outlets,6.0
+2026-12-06,Nicolas Dupont-Aignan,wikipedia,views,606.0
 2026-12-06,Raphaël Glucksmann,google_news,articles,48.0
 2026-12-06,Raphaël Glucksmann,google_news,outlets,34.0
 2026-12-06,Raphaël Glucksmann,google_trends,interest,6.557377049180328
+2026-12-06,Raphaël Glucksmann,wikipedia,views,22097.0
 2026-12-06,Teddy Riner,google_news,articles,51.0
 2026-12-06,Teddy Riner,google_news,outlets,20.0
 2026-12-06,Teddy Riner,google_trends,interest,20.0
+2026-12-06,Teddy Riner,wikipedia,views,2576.0
 2026-12-06,Édouard Philippe,google_news,articles,72.0
 2026-12-06,Édouard Philippe,google_news,outlets,41.0
 2026-12-06,Édouard Philippe,google_trends,interest,1.639344262295082
+2026-12-06,Édouard Philippe,wikipedia,views,4332.0
 2026-12-06,Éric Zemmour,google_news,articles,57.0
 2026-12-06,Éric Zemmour,google_news,outlets,41.0
 2026-12-06,Éric Zemmour,google_trends,interest,0.0
+2026-12-06,Éric Zemmour,wikipedia,views,3934.0
+2026-12-07,Bruno Retailleau,google_news,articles,52.0
+2026-12-07,Bruno Retailleau,google_news,outlets,40.0
+2026-12-07,Christine Lagarde,google_news,articles,22.0
+2026-12-07,Christine Lagarde,google_news,outlets,21.0
+2026-12-07,David Lisnard,google_news,articles,100.0
+2026-12-07,David Lisnard,google_news,outlets,51.0
+2026-12-07,Dominique de Villepin,google_news,articles,12.0
+2026-12-07,Dominique de Villepin,google_news,outlets,11.0
+2026-12-07,Fabien Roussel,google_news,articles,64.0
+2026-12-07,Fabien Roussel,google_news,outlets,34.0
+2026-12-07,François Hollande,google_news,articles,25.0
+2026-12-07,François Hollande,google_news,outlets,21.0
+2026-12-07,François Ruffin,google_news,articles,9.0
+2026-12-07,François Ruffin,google_news,outlets,7.0
+2026-12-07,Gabriel Attal,google_news,articles,41.0
+2026-12-07,Gabriel Attal,google_news,outlets,28.0
+2026-12-07,Jean-Luc Mélenchon,google_news,articles,100.0
+2026-12-07,Jean-Luc Mélenchon,google_news,outlets,62.0
+2026-12-07,Jordan Bardella,google_news,articles,44.0
+2026-12-07,Jordan Bardella,google_news,outlets,36.0
+2026-12-07,Marine Le Pen,google_news,articles,100.0
+2026-12-07,Marine Le Pen,google_news,outlets,53.0
+2026-12-07,Marine Tondelier,google_news,articles,43.0
+2026-12-07,Marine Tondelier,google_news,outlets,28.0
+2026-12-07,Nicolas Dupont-Aignan,google_news,articles,26.0
+2026-12-07,Nicolas Dupont-Aignan,google_news,outlets,14.0
+2026-12-07,Raphaël Glucksmann,google_news,articles,99.0
+2026-12-07,Raphaël Glucksmann,google_news,outlets,53.0
+2026-12-07,Teddy Riner,google_news,articles,59.0
+2026-12-07,Teddy Riner,google_news,outlets,39.0
+2026-12-07,Édouard Philippe,google_news,articles,39.0
+2026-12-07,Édouard Philippe,google_news,outlets,34.0
+2026-12-07,Éric Zemmour,google_news,articles,30.0
+2026-12-07,Éric Zemmour,google_news,outlets,26.0
