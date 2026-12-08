@@ -2872,7 +2872,6 @@ date,candidate,prob
 2026-11-28,Christine Lagarde,0.0345
 2026-11-28,David Lisnard,0.2615
 2026-11-28,Dominique de Villepin,0.013
-2026-11-28,Emmanuel Macron,0.0015
 2026-11-28,François Hollande,0.0415
 2026-11-28,Jean-Luc Mélenchon,0.145
 2026-11-28,Jordan Bardella,0.0125
@@ -2882,7 +2881,6 @@ date,candidate,prob
 2026-11-29,Christine Lagarde,0.0315
 2026-11-29,David Lisnard,0.2555
 2026-11-29,Dominique de Villepin,0.0095
-2026-11-29,Emmanuel Macron,0.0005
 2026-11-29,François Hollande,0.0615
 2026-11-29,Jean-Luc Mélenchon,0.145
 2026-11-29,Jordan Bardella,0.0105
@@ -2892,7 +2890,6 @@ date,candidate,prob
 2026-12-01,Christine Lagarde,0.035
 2026-12-01,David Lisnard,0.2215
 2026-12-01,Dominique de Villepin,0.0185
-2026-12-01,Emmanuel Macron,0.0005
 2026-12-01,François Hollande,0.057
 2026-12-01,Jean-Luc Mélenchon,0.145
 2026-12-01,Jordan Bardella,0.0155
@@ -2902,7 +2899,6 @@ date,candidate,prob
 2026-12-02,Christine Lagarde,0.01
 2026-12-02,David Lisnard,0.268
 2026-12-02,Dominique de Villepin,0.0205
-2026-12-02,Emmanuel Macron,0.0005
 2026-12-02,François Hollande,0.0475
 2026-12-02,Jean-Luc Mélenchon,0.145
 2026-12-02,Jordan Bardella,0.0125
@@ -2912,7 +2908,6 @@ date,candidate,prob
 2026-12-03,Christine Lagarde,0.0055
 2026-12-03,David Lisnard,0.269
 2026-12-03,Dominique de Villepin,0.0135
-2026-12-03,Emmanuel Macron,0.0005
 2026-12-03,François Hollande,0.046
 2026-12-03,Jean-Luc Mélenchon,0.145
 2026-12-03,Jordan Bardella,0.0115
@@ -2922,20 +2917,27 @@ date,candidate,prob
 2026-12-06,Christine Lagarde,0.0055
 2026-12-06,David Lisnard,0.3225
 2026-12-06,Dominique de Villepin,0.0115
-2026-12-06,Emmanuel Macron,0.009
 2026-12-06,François Hollande,0.0495
 2026-12-06,Jean-Luc Mélenchon,0.145
 2026-12-06,Jordan Bardella,0.0165
 2026-12-06,Marine Le Pen,0.4105
 2026-12-06,Raphaël Glucksmann,0.0095
 2026-12-06,Édouard Philippe,0.0195
-2026-12-07,Christine Lagarde,0.007
-2026-12-07,David Lisnard,0.3465
-2026-12-07,Dominique de Villepin,0.0185
-2026-12-07,Emmanuel Macron,0.0065
-2026-12-07,François Hollande,0.0565
+2026-12-07,Christine Lagarde,0.0065
+2026-12-07,David Lisnard,0.3395
+2026-12-07,Dominique de Villepin,0.0175
+2026-12-07,François Hollande,0.0475
 2026-12-07,Jean-Luc Mélenchon,0.145
-2026-12-07,Jordan Bardella,0.0115
-2026-12-07,Marine Le Pen,0.385
+2026-12-07,Jordan Bardella,0.0155
+2026-12-07,Marine Le Pen,0.3975
 2026-12-07,Raphaël Glucksmann,0.0145
-2026-12-07,Édouard Philippe,0.017
+2026-12-07,Édouard Philippe,0.0175
+2026-12-08,Christine Lagarde,0.0055
+2026-12-08,David Lisnard,0.3705
+2026-12-08,Dominique de Villepin,0.014
+2026-12-08,François Hollande,0.043
+2026-12-08,Jean-Luc Mélenchon,0.115
+2026-12-08,Jordan Bardella,0.0135
+2026-12-08,Marine Le Pen,0.3795
+2026-12-08,Raphaël Glucksmann,0.0175
+2026-12-08,Édouard Philippe,0.0155
