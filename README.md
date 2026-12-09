@@ -6,7 +6,7 @@
 
 ### [Tableau de bord mis à jour chaque jour](https://charleslez114.github.io/French-elections-2027/)
 
-Ce projet estime, chaque matin, la probabilité de chaque candidat de **se qualifier pour le second tour** et de **remporter l'élection présidentielle française** des 18 avril et 2 mai 2027. 
+Ce projet estime, chaque jour, la probabilité de chaque candidat de **se qualifier pour le second tour** et de **remporter l'élection présidentielle française** des 18 avril et 2 mai 2027. 
 
 Il combine trois familles de données :
 

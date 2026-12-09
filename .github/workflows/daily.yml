@@ -1,8 +1,14 @@
 name: Daily forecast
 
 on:
+  # GitHub delays scheduled runs under load (by many hours) and sometimes
+  # drops them. Four slots a day: the first one that runs publishes the
+  # day's forecast, the later ones see it in the ledger and stop at once.
   schedule:
-    - cron: "17 5 * * *"   # every day, 06:17 Paris time in winter
+    - cron: "17 4 * * *"
+    - cron: "41 9 * * *"
+    - cron: "13 15 * * *"
+    - cron: "37 20 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +24,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: guard
+        name: Already published today?
+        run: |
+          today=$(date -u +%Y-%m-%d)
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^${today}," data/forecasts/ledger.csv 2>/dev/null; then
+            echo "Forecast for ${today} already published: backup slot, nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   forecast:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:

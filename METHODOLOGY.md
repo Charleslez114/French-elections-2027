@@ -43,7 +43,7 @@ flowchart LR
     N --> B
 ```
 
-**La routine quotidienne.** Chaque matin à 6 h 17 (7 h 17 en heure d'été), GitHub Actions (`.github/workflows/daily.yml`) enchaîne :
+**La routine quotidienne.** GitHub Actions (`.github/workflows/daily.yml`) est programmé quatre fois par jour (vers 5 h, 10 h, 16 h et 21 h, heure de Paris), car GitHub retarde souvent de plusieurs heures, voire saute, les tâches programmées. Le premier créneau qui s'exécute publie la prévision du jour ; les suivants voient qu'elle existe déjà dans le journal et s'arrêtent aussitôt. La publication enchaîne :
 
 1. `fe27 collect` : sondages, marchés, alt data et indicateurs économiques. Une source en panne n'arrête pas le pipeline : elle est journalisée et le modèle tourne avec les autres ;
 2. `fe27 model` : agrégation, simulation, prévision combinée, ajout de la prévision du jour au journal (§10.2), notation (§10.3) et construction du site ;
