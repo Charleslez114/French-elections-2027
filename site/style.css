@@ -183,3 +183,4 @@ table.data th { color: var(--text-secondary); font-weight: 600; }
 .chip:focus-visible { outline: 2px solid var(--series-1); outline-offset: 1px; }
 .scale { font-size: 13px; color: var(--text-secondary); display: inline-flex; gap: 6px; align-items: center; }
 .scale select { font: inherit; color: var(--text-primary); background: var(--surface-1); border: 1px solid var(--border); border-radius: 6px; padding: 3px 6px; }
+.byline { margin: 10px 0 0; font-size: 14px; font-weight: 600; color: var(--text-primary); }
