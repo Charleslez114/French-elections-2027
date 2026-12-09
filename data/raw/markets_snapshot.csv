@@ -2411,7 +2411,7 @@ date,source,market,candidate,prob,volume
 2026-12-09,polymarket,winner,Jordan Bardella,0.014499999999999999,4744832.717134
 2026-12-09,polymarket,winner,Éric Zemmour,0.0015,4392053.7524
 2026-12-09,polymarket,winner,Édouard Philippe,0.0175,4813088.604295999
-2026-12-09,polymarket,winner,David Lisnard,0.402,11003465.453352
+2026-12-09,polymarket,winner,David Lisnard,0.401,11003465.453352
 2026-12-09,polymarket,winner,Xavier Bertrand,0.001,7632355.165821002
 2026-12-09,polymarket,winner,Laurent Wauquiez,0.001,3710336.4822649998
 2026-12-09,polymarket,winner,François Ruffin,0.001,4930209.688626999
@@ -2423,7 +2423,7 @@ date,source,market,candidate,prob,volume
 2026-12-09,polymarket,winner,Marine Tondelier,0.001,4737596.139947
 2026-12-09,polymarket,winner,Fabien Roussel,0.001,5069956.7470080005
 2026-12-09,polymarket,winner,Olivier Faure,0.001,6435165.744355001
-2026-12-09,polymarket,winner,Dominique de Villepin,0.0135,5383901.854309
+2026-12-09,polymarket,winner,Dominique de Villepin,0.013000000000000001,5383901.854309
 2026-12-09,polymarket,winner,Ségolène Royal,0.001,7267056.052870999
 2026-12-09,polymarket,winner,François Asselineau,0.001,6670214.207450999
 2026-12-09,polymarket,winner,Clémentine Autain,0.001,4996099.031528
@@ -2460,7 +2460,7 @@ date,source,market,candidate,prob,volume
 2026-12-09,polymarket,qualify,Édouard Philippe,0.05,25728.401848000005
 2026-12-09,polymarket,qualify,David Lisnard,0.5495000000000001,358536.326766
 2026-12-09,polymarket,qualify,Xavier Bertrand,0.013999999999999999,4792.7567659999995
-2026-12-09,polymarket,qualify,Laurent Wauquiez,0.0175,2171.352187
+2026-12-09,polymarket,qualify,Laurent Wauquiez,0.017,2171.352187
 2026-12-09,polymarket,qualify,François Ruffin,0.011,12614.990067
 2026-12-09,polymarket,qualify,Gabriel Attal,0.034,10399.140879999999
 2026-12-09,polymarket,qualify,Bruno Retailleau,0.0455,5037.907973
@@ -2482,40 +2482,40 @@ date,source,market,candidate,prob,volume
 2026-12-09,polymarket,qualify,Yaël Braun-Pivet,0.019000000000000003,4872.710079
 2026-12-09,polymarket,qualify,Jean Castex,0.021500000000000002,3440.738141
 2026-12-09,polymarket,qualify,Gérald Darmanin,0.024,3826.304709
-2026-12-09,polymarket,qualify,Carole Delga,0.0305,12206.988403
+2026-12-09,polymarket,qualify,Carole Delga,0.03,12206.988403
 2026-12-09,polymarket,qualify,Bernard Cazeneuve,0.0325,6054.981705
 2026-12-09,polymarket,qualify,Manuel Bompard,0.028999999999999998,7548.4011279999995
 2026-12-09,polymarket,qualify,Mathilde Panot,0.033,2009.7370210000001
-2026-12-09,polymarket,qualify,Sarah Knafo,0.0485,10366.76533
+2026-12-09,polymarket,qualify,Sarah Knafo,0.049,10366.76533
 2026-12-09,polymarket,qualify,Juan Branco,0.027,5930.505893
 2026-12-09,polymarket,qualify,Clémence Guetté,0.012499999999999999,4523.159138
 2026-12-09,polymarket,qualify,Sébastien Lecornu,0.018,3929.1148940000003
 2026-12-09,polymarket,qualify,Christine Lagarde,0.0335,23763.760019999998
-2026-12-09,polymarket,ballot,Marine Le Pen,0.925,53430.619206999996
-2026-12-09,polymarket,ballot,Jordan Bardella,0.0795,37294.72260799999
-2026-12-09,polymarket,ballot,Éric Zemmour,0.615,32942.179656
-2026-12-09,polymarket,ballot,Édouard Philippe,0.355,47091.111947000005
-2026-12-09,polymarket,ballot,David Lisnard,0.915,44803.43488100001
+2026-12-09,polymarket,ballot,Marine Le Pen,0.925,53430.61920699999
+2026-12-09,polymarket,ballot,Jordan Bardella,0.08,37294.722608
+2026-12-09,polymarket,ballot,Éric Zemmour,0.62,32942.17965600001
+2026-12-09,polymarket,ballot,Édouard Philippe,0.355,47091.111947
+2026-12-09,polymarket,ballot,David Lisnard,0.915,44803.434880999994
 2026-12-09,polymarket,ballot,Xavier Bertrand,0.0815,20183.24422
 2026-12-09,polymarket,ballot,Laurent Wauquiez,0.031,21864.100118000002
 2026-12-09,polymarket,ballot,François Ruffin,0.0335,6691.995492
-2026-12-09,polymarket,ballot,Gabriel Attal,0.12000000000000001,30983.799575999998
-2026-12-09,polymarket,ballot,Bruno Retailleau,0.1,29912.752789000002
-2026-12-09,polymarket,ballot,François Hollande,0.345,72517.67697100001
-2026-12-09,polymarket,ballot,Raphaël Glucksmann,0.735,68905.01944300001
+2026-12-09,polymarket,ballot,Gabriel Attal,0.12000000000000001,30983.799575999994
+2026-12-09,polymarket,ballot,Bruno Retailleau,0.10500000000000001,29912.752789
+2026-12-09,polymarket,ballot,François Hollande,0.345,72517.67697099998
+2026-12-09,polymarket,ballot,Raphaël Glucksmann,0.735,68905.019443
 2026-12-09,polymarket,ballot,Jean-Luc Mélenchon,0.9595,35490.16113300001
 2026-12-09,polymarket,ballot,Marine Tondelier,0.0315,36137.693272
 2026-12-09,polymarket,ballot,Fabien Roussel,0.87,10935.016918000001
 2026-12-09,polymarket,ballot,Olivier Faure,0.026000000000000002,9362.542021000001
-2026-12-09,polymarket,ballot,Dominique de Villepin,0.36,32918.189922
-2026-12-09,polymarket,ballot,Ségolène Royal,0.020999999999999998,6337.050990000001
-2026-12-09,polymarket,ballot,François Asselineau,0.07500000000000001,25354.059890999997
+2026-12-09,polymarket,ballot,Dominique de Villepin,0.36,32918.189922000005
+2026-12-09,polymarket,ballot,Ségolène Royal,0.020999999999999998,6337.05099
+2026-12-09,polymarket,ballot,François Asselineau,0.08,25354.059890999997
 2026-12-09,polymarket,ballot,Clémentine Autain,0.0245,3072.120197
-2026-12-09,polymarket,ballot,Nicolas Dupont-Aignan,0.675,5095.197808999999
-2026-12-09,polymarket,ballot,Michel Barnier,0.031,4407.012133
+2026-12-09,polymarket,ballot,Nicolas Dupont-Aignan,0.6950000000000001,5095.197809
+2026-12-09,polymarket,ballot,Michel Barnier,0.0315,4407.012133
 2026-12-09,polymarket,ballot,Valérie Pécresse,0.015,1582.5140800000001
 2026-12-09,polymarket,ballot,François Bayrou,0.036,5585.4591040000005
-2026-12-09,polymarket,ballot,Élisabeth Borne,0.036500000000000005,4029.903176
+2026-12-09,polymarket,ballot,Élisabeth Borne,0.036000000000000004,4029.903176
 2026-12-09,polymarket,ballot,Yaël Braun-Pivet,0.025500000000000002,2175.245573
 2026-12-09,polymarket,ballot,Jean Castex,0.0165,4492.180085
 2026-12-09,polymarket,ballot,Gérald Darmanin,0.026000000000000002,6276.386074999999
@@ -2523,28 +2523,28 @@ date,source,market,candidate,prob,volume
 2026-12-09,polymarket,ballot,Bernard Cazeneuve,0.0285,14323.808173
 2026-12-09,polymarket,ballot,Manuel Bompard,0.05,4704.3076759999985
 2026-12-09,polymarket,ballot,Mathilde Panot,0.024,3592.7919880000004
-2026-12-09,polymarket,ballot,Sarah Knafo,0.1235,52528.715552
+2026-12-09,polymarket,ballot,Sarah Knafo,0.124,52528.715551999994
 2026-12-09,polymarket,ballot,Sébastien Lecornu,0.034,9328.521256
 2026-12-09,polymarket,ballot,Jean-Michel Fauvergue,0.034999999999999996,4642.303879000001
 2026-12-09,polymarket,ballot,Nathalie Arthaud,0.935,11011.327573
 2026-12-09,polymarket,ballot,Delphine Batho,0.022,5297.795805999999
 2026-12-09,polymarket,ballot,Jérôme Guedj,0.0275,8806.743724
-2026-12-09,polymarket,ballot,Karim Bouamrane,0.0035,12867.830449
-2026-12-09,polymarket,ballot,Michel-Edouard Leclerc,0.038,12019.156664999999
+2026-12-09,polymarket,ballot,Karim Bouamrane,0.0035,12867.830449000001
+2026-12-09,polymarket,ballot,Michel-Edouard Leclerc,0.038,12019.156665000002
 2026-12-09,polymarket,ballot,Manuel Valls,0.0395,1342.6846710000002
 2026-12-09,polymarket,ballot,Teddy Riner,0.1295,141737.414526
-2026-12-09,polymarket,ballot,Matthieu Pigasse,0.10849999999999999,23257.6955
+2026-12-09,polymarket,ballot,Matthieu Pigasse,0.11099999999999999,23257.695499999994
 2026-12-09,polymarket,ballot,Juan Branco,0.056499999999999995,15321.664295999999
-2026-12-09,polymarket,ballot,Philippe de Villiers,0.038,4923.716817
+2026-12-09,polymarket,ballot,Philippe de Villiers,0.038,4923.7168169999995
 2026-12-09,polymarket,ballot,Bally Bagayoko,0.0415,11742.362295
-2026-12-09,polymarket,ballot,Natacha Polony,0.29000000000000004,2993.5600059999997
+2026-12-09,polymarket,ballot,Natacha Polony,0.28,2993.5600060000006
 2026-12-09,polymarket,ballot,Christine Lagarde,0.036500000000000005,19477.975907
-2026-12-09,polymarket,ballot,Jean Lassalle,0.45499999999999996,2537.991908
+2026-12-09,polymarket,ballot,Jean Lassalle,0.45,2537.991908
 2026-12-09,polymarket,first_place,Marine Le Pen,0.765,75470.19985199999
 2026-12-09,polymarket,first_place,Édouard Philippe,0.005,12664.973512999999
-2026-12-09,polymarket,first_place,David Lisnard,0.169,26508.349756000007
-2026-12-09,polymarket,first_place,Jean-Luc Mélenchon,0.0445,43327.018698
-2026-12-09,polymarket,first_place,François Hollande,0.009,14478.106275000002
+2026-12-09,polymarket,first_place,David Lisnard,0.1685,26508.349756000003
+2026-12-09,polymarket,first_place,Jean-Luc Mélenchon,0.045,43327.018698
+2026-12-09,polymarket,first_place,François Hollande,0.009,14478.106275
 2026-12-09,polymarket,first_place,Gabriel Attal,0.001,1793.814
 2026-12-09,polymarket,first_place,Raphaël Glucksmann,0.001,9424.178238
 2026-12-09,polymarket,first_place,Bruno Retailleau,0.002,2718.883524
@@ -2552,7 +2552,7 @@ date,source,market,candidate,prob,volume
 2026-12-09,polymarket,first_place,Dominique de Villepin,0.003,5002.723307
 2026-12-09,polymarket,first_place,Christine Lagarde,0.007,7583.297162999999
 2026-12-09,polymarket,first_place,Éric Zemmour,0.003,798.623666
-2026-12-09,polymarket,first_place,Jordan Bardella,0.028,12586.209886999997
+2026-12-09,polymarket,first_place,Jordan Bardella,0.028,12586.209886999999
 2026-12-09,polymarket,first_place,Sébastien Lecornu,0.002,1915.59
 2026-12-09,polymarket,first_place,François Ruffin,0.001,1955.072166
 2026-12-09,polymarket,first_place,Marine Tondelier,0.001,715.078666
