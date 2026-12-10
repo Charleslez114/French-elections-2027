@@ -3,50 +3,6 @@ poll_id,pollster,start_date,end_date,sample_size,section,candidate_a,candidate_b
 754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,50.0,50.0
 28d81d8d65,Ifop,2026-11-27,2026-11-30,1694,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,47.0,53.0
 2c60274946,OpinionWay,2026-11-25,2026-11-26,912,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,45.0,55.0
-e145a21dc9,Harris Interactive,2026-11-03,2026-11-05,2101,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,42.0,58.0
-b8b902ed84,OpinionWay,2026-10-21,2026-10-22,973,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
-636625faad,Harris Interactive,2026-10-19,2026-10-21,2094,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,43.0,57.0
-62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
-0c9e078258,Elabe,2026-10-14,2026-10-16,1701,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,47.5,52.5
-5edd8eac41,YouGov,2026-10-12,2026-10-15,1094,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
-72acc69ee3,OpinionWay,2026-10-13,2026-10-14,1043,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
-53141e448a,Harris Interactive,2026-10-05,2026-10-08,2004,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
-fcef1a3a32,Odoxa,2026-09-24,2026-10-07,12005,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,47.0,53.0
-4c3fb9028f,Harris Interactive,2026-09-22,2026-09-24,1974,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,43.0,57.0
-d8bb09ba61,Harris Interactive,2026-09-08,2026-09-10,2052,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,45.0,55.0
-50c0845525,Ifop,2026-08-24,2026-08-25,1598,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
-8a8dfc8848,Harris Interactive,2026-08-18,2026-08-19,1764,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,45.0,55.0
-6bfbe225be,Cluster17,2026-07-22,2026-07-24,1506,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
-dd800b961a,Harris Interactive,2026-07-07,2026-07-08,1582,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,49.0,51.0
-667c6beac4,Ifop,2026-07-07,2026-07-08,984,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,46.0,54.0
-f75874578e,Harris Interactive,2026-05-25,2026-05-27,1744,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
-3610a43834,Elabe,2026-03-25,2026-03-27,1504,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,53.0,47.0
-e2586c8410,Odoxa,2025-04-23,2025-04-24,1005,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,54.0,46.0
-19a7dda0b4,Ifop,2025-04-11,2025-04-18,9128,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,52.0,48.0
-126bbd4ff5,Ifop,2024-04-20,2024-04-24,1081,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,49.0,51.0
-be729a8592,Ifop,2024-01-31,2024-02-01,1081,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,50.0,50.0
-62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,42.0,58.0
-5edd8eac41,YouGov,2026-10-12,2026-10-15,1094,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,45.0,55.0
-d8bb09ba61,Harris Interactive,2026-09-08,2026-09-10,2052,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,44.0,56.0
-50c0845525,Ifop,2026-08-24,2026-08-25,1598,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,46.0,54.0
-8a8dfc8848,Harris Interactive,2026-08-18,2026-08-19,1764,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,43.0,57.0
-6bfbe225be,Cluster17,2026-07-22,2026-07-24,1506,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,44.0,56.0
-dd800b961a,Harris Interactive,2026-07-07,2026-07-08,1582,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,45.0,55.0
-667c6beac4,Ifop,2026-07-07,2026-07-08,984,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,45.0,55.0
-f75874578e,Harris Interactive,2026-05-25,2026-05-27,1744,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,46.0,54.0
-3610a43834,Elabe,2026-03-25,2026-03-27,1504,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,49.0,51.0
-126bbd4ff5,Ifop,2024-04-20,2024-04-24,1081,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,47.0,53.0
-be729a8592,Ifop,2024-01-31,2024-02-01,1081,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,49.0,51.0
-e145a21dc9,Harris Interactive,2026-11-03,2026-11-05,2101,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,40.0,60.0
-b8b902ed84,OpinionWay,2026-10-21,2026-10-22,973,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,44.0,56.0
-636625faad,Harris Interactive,2026-10-19,2026-10-21,2094,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,41.0,59.0
-62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,43.0,57.0
-0c9e078258,Elabe,2026-10-14,2026-10-16,1701,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,46.5,53.5
-5edd8eac41,YouGov,2026-10-12,2026-10-15,1094,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,45.0,55.0
-72acc69ee3,OpinionWay,2026-10-13,2026-10-14,1043,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,44.0,56.0
-71a684b0cd,Elabe,2026-08-26,2026-08-28,1501,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,43.0,57.0
-50c0845525,Ifop,2026-08-24,2026-08-25,1598,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,45.0,55.0
-6bfbe225be,Cluster17,2026-07-22,2026-07-24,1506,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,44.0,56.0
 754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,Mélenchon vs. Le Pen,Jean-Luc Mélenchon,Marine Le Pen,31.0,69.0
 3c6c476ac6,Harris Interactive,2026-11-18,2026-11-19,2088,Mélenchon vs. Le Pen,Jean-Luc Mélenchon,Marine Le Pen,35.0,65.0
 eee9f7d913,YouGov,2026-11-12,2026-11-17,952,Mélenchon vs. Le Pen,Jean-Luc Mélenchon,Marine Le Pen,37.0,63.0
@@ -69,6 +25,50 @@ dd800b961a,Harris Interactive,2026-07-07,2026-07-08,1582,Mélenchon vs. Le Pen,J
 f75874578e,Harris Interactive,2026-05-25,2026-05-27,1744,Mélenchon vs. Le Pen,Jean-Luc Mélenchon,Marine Le Pen,33.0,67.0
 b9aee0a33c,Cluster17,2024-04-02,2024-04-05,1686,Mélenchon vs. Le Pen,Jean-Luc Mélenchon,Marine Le Pen,35.0,65.0
 be729a8592,Ifop,2024-01-31,2024-02-01,1081,Mélenchon vs. Le Pen,Jean-Luc Mélenchon,Marine Le Pen,36.0,64.0
+e145a21dc9,Harris Interactive,2026-11-03,2026-11-05,2101,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,42.0,58.0
+b8b902ed84,OpinionWay,2026-10-21,2026-10-22,973,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
+636625faad,Harris Interactive,2026-10-19,2026-10-21,2094,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,43.0,57.0
+62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
+0c9e078258,Elabe,2026-10-14,2026-10-16,1701,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,47.5,52.5
+5edd8eac41,YouGov,2026-10-12,2026-10-15,1094,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
+72acc69ee3,OpinionWay,2026-10-13,2026-10-14,1043,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
+53141e448a,Harris Interactive,2026-10-05,2026-10-08,2004,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,44.0,56.0
+fcef1a3a32,Odoxa,2026-09-24,2026-10-07,12005,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,47.0,53.0
+4c3fb9028f,Harris Interactive,2026-09-22,2026-09-24,1974,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,43.0,57.0
+d8bb09ba61,Harris Interactive,2026-09-08,2026-09-10,2052,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,45.0,55.0
+50c0845525,Ifop,2026-08-24,2026-08-25,1598,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
+8a8dfc8848,Harris Interactive,2026-08-18,2026-08-19,1764,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,45.0,55.0
+6bfbe225be,Cluster17,2026-07-22,2026-07-24,1506,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
+dd800b961a,Harris Interactive,2026-07-07,2026-07-08,1582,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,49.0,51.0
+667c6beac4,Ifop,2026-07-07,2026-07-08,984,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,46.0,54.0
+f75874578e,Harris Interactive,2026-05-25,2026-05-27,1744,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,48.0,52.0
+3610a43834,Elabe,2026-03-25,2026-03-27,1504,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,53.0,47.0
+e2586c8410,Odoxa,2025-04-23,2025-04-24,1005,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,54.0,46.0
+19a7dda0b4,Ifop,2025-04-11,2025-04-18,9128,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,52.0,48.0
+126bbd4ff5,Ifop,2024-04-20,2024-04-24,1081,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,49.0,51.0
+be729a8592,Ifop,2024-01-31,2024-02-01,1081,Philippe vs. Le Pen,Édouard Philippe,Marine Le Pen,50.0,50.0
+e145a21dc9,Harris Interactive,2026-11-03,2026-11-05,2101,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,40.0,60.0
+b8b902ed84,OpinionWay,2026-10-21,2026-10-22,973,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,44.0,56.0
+636625faad,Harris Interactive,2026-10-19,2026-10-21,2094,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,41.0,59.0
+62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,43.0,57.0
+0c9e078258,Elabe,2026-10-14,2026-10-16,1701,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,46.5,53.5
+5edd8eac41,YouGov,2026-10-12,2026-10-15,1094,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,45.0,55.0
+72acc69ee3,OpinionWay,2026-10-13,2026-10-14,1043,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,44.0,56.0
+71a684b0cd,Elabe,2026-08-26,2026-08-28,1501,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,43.0,57.0
+50c0845525,Ifop,2026-08-24,2026-08-25,1598,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,45.0,55.0
+6bfbe225be,Cluster17,2026-07-22,2026-07-24,1506,Glucksmann vs. Le Pen,Raphaël Glucksmann,Marine Le Pen,44.0,56.0
+62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,42.0,58.0
+5edd8eac41,YouGov,2026-10-12,2026-10-15,1094,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,45.0,55.0
+d8bb09ba61,Harris Interactive,2026-09-08,2026-09-10,2052,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,44.0,56.0
+50c0845525,Ifop,2026-08-24,2026-08-25,1598,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,46.0,54.0
+8a8dfc8848,Harris Interactive,2026-08-18,2026-08-19,1764,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,43.0,57.0
+6bfbe225be,Cluster17,2026-07-22,2026-07-24,1506,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,44.0,56.0
+dd800b961a,Harris Interactive,2026-07-07,2026-07-08,1582,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,45.0,55.0
+667c6beac4,Ifop,2026-07-07,2026-07-08,984,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,45.0,55.0
+f75874578e,Harris Interactive,2026-05-25,2026-05-27,1744,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,46.0,54.0
+3610a43834,Elabe,2026-03-25,2026-03-27,1504,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,49.0,51.0
+126bbd4ff5,Ifop,2024-04-20,2024-04-24,1081,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,47.0,53.0
+be729a8592,Ifop,2024-01-31,2024-02-01,1081,Attal vs. Le Pen,Gabriel Attal,Marine Le Pen,49.0,51.0
 62a532ba76,Ifop,2026-10-17,2026-10-19,1928,Hollande vs. Le Pen,François Hollande,Marine Le Pen,41.0,59.0
 50c0845525,Ifop,2026-08-24,2026-08-25,1598,Hollande vs. Le Pen,François Hollande,Marine Le Pen,46.0,54.0
 50c0845525,Ifop,2026-08-24,2026-08-25,1598,Retailleau vs. Le Pen,Bruno Retailleau,Marine Le Pen,42.0,58.0
