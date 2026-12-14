@@ -2,13 +2,13 @@
   "polls": {
     "first_round_rows": 3906,
     "polls": 85,
-    "runoff_rows": 92
+    "runoff_rows": 93
   },
   "markets": {
-    "rows": 3522
+    "rows": 3748
   },
   "altdata": {
-    "rows": 9200
+    "rows": 9264
   },
   "economy": {
     "rows": 284
