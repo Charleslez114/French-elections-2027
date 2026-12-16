@@ -1,4 +1,5 @@
 poll_id,pollster,start_date,end_date,sample_size,section,candidate_a,candidate_b,share_a,share_b
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,51.0,49.0
 974b17cb02,Odoxa,2026-12-02,2026-12-03,1303,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,53.0,47.0
 754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,50.0,50.0
 28d81d8d65,Ifop,2026-11-27,2026-11-30,1694,Lisnard vs. Le Pen,David Lisnard,Marine Le Pen,47.0,53.0

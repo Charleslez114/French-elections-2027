@@ -1,226 +1,206 @@
 {
- "asof": "2026-12-15",
- "updated": "2026-12-15 07:02 UTC",
+ "asof": "2026-12-16",
+ "updated": "2026-12-16 00:23 UTC",
  "candidates": [
   {
    "name": "Marine Le Pen",
-   "p_win": 0.5424,
-   "p_win_model": 0.6322,
-   "p_win_market": 0.4159,
-   "p_qualify": 0.8721,
-   "p_qualify_model": 0.8895,
-   "p_qualify_market": 0.8864,
-   "p_run": 0.925
+   "p_win": 0.5383,
+   "p_win_model": 0.6142,
+   "p_win_market": 0.4284,
+   "p_qualify": 0.8472,
+   "p_qualify_model": 0.8925,
+   "p_qualify_market": 0.8502,
+   "p_run": 0.93
   },
   {
    "name": "David Lisnard",
-   "p_win": 0.3138,
-   "p_win_model": 0.2723,
-   "p_win_market": 0.3374,
-   "p_qualify": 0.4236,
-   "p_qualify_model": 0.4113,
-   "p_qualify_market": 0.4515,
-   "p_run": 0.935
+   "p_win": 0.3213,
+   "p_win_model": 0.2981,
+   "p_win_market": 0.3253,
+   "p_qualify": 0.3896,
+   "p_qualify_model": 0.4333,
+   "p_qualify_market": 0.3703,
+   "p_run": 0.945
   },
   {
    "name": "Jordan Bardella",
-   "p_win": 0.0302,
-   "p_win_model": 0.0597,
-   "p_win_market": 0.0141,
-   "p_qualify": 0.0443,
-   "p_qualify_model": 0.0834,
-   "p_qualify_market": 0.0239,
-   "p_run": 0.0825
+   "p_win": 0.0278,
+   "p_win_model": 0.0541,
+   "p_win_market": 0.0133,
+   "p_qualify": 0.0468,
+   "p_qualify_model": 0.0813,
+   "p_qualify_market": 0.0282,
+   "p_run": 0.0855
   },
   {
    "name": "Raphaël Glucksmann",
-   "p_win": 0.0192,
-   "p_win_model": 0.0135,
-   "p_win_market": 0.0256,
-   "p_qualify": 0.0434,
-   "p_qualify_model": 0.0542,
-   "p_qualify_market": 0.0358,
+   "p_win": 0.0186,
+   "p_win_model": 0.014,
+   "p_win_market": 0.0231,
+   "p_qualify": 0.045,
+   "p_qualify_model": 0.0525,
+   "p_qualify_market": 0.041,
    "p_run": 0.815
   },
   {
    "name": "Jean-Luc Mélenchon",
-   "p_win": 0.0185,
-   "p_win_model": 0.0032,
-   "p_win_market": 0.0953,
-   "p_qualify": 0.4089,
-   "p_qualify_model": 0.5155,
-   "p_qualify_market": 0.3235,
+   "p_win": 0.016,
+   "p_win_model": 0.0023,
+   "p_win_market": 0.0974,
+   "p_qualify": 0.4198,
+   "p_qualify_model": 0.4969,
+   "p_qualify_market": 0.3704,
    "p_run": 0.967
   },
   {
    "name": "Édouard Philippe",
-   "p_win": 0.0136,
-   "p_win_model": 0.0117,
-   "p_win_market": 0.015,
-   "p_qualify": 0.024,
-   "p_qualify_model": 0.0275,
-   "p_qualify_market": 0.0218,
-   "p_run": 0.35
+   "p_win": 0.0142,
+   "p_win_model": 0.0104,
+   "p_win_market": 0.0182,
+   "p_qualify": 0.0257,
+   "p_qualify_model": 0.0254,
+   "p_qualify_market": 0.0277,
+   "p_run": 0.335
   },
   {
    "name": "François Hollande",
-   "p_win": 0.0064,
-   "p_win_model": 0.0011,
-   "p_win_market": 0.0329,
-   "p_qualify": 0.0113,
-   "p_qualify_model": 0.0043,
-   "p_qualify_market": 0.0304,
-   "p_run": 0.26
+   "p_win": 0.0072,
+   "p_win_model": 0.0016,
+   "p_win_market": 0.0293,
+   "p_qualify": 0.0125,
+   "p_qualify_model": 0.0046,
+   "p_qualify_market": 0.0354,
+   "p_run": 0.27
   },
   {
    "name": "Dominique de Villepin",
    "p_win": 0.0036,
-   "p_win_model": 0.0006,
-   "p_win_market": 0.0123,
+   "p_win_model": 0.0004,
+   "p_win_market": 0.012,
    "p_qualify": 0.0036,
    "p_qualify_model": 0.0008,
-   "p_qualify_market": 0.0131,
-   "p_run": 0.425
-  },
-  {
-   "name": "Christine Lagarde",
-   "p_win": 0.0019,
-   "p_win_model": 0.0008,
-   "p_win_market": 0.0033,
-   "p_qualify": 0.0044,
-   "p_qualify_model": 0.0014,
-   "p_qualify_market": 0.0137,
-   "p_run": 0.0325
+   "p_qualify_market": 0.014,
+   "p_run": 0.42
   },
   {
    "name": "Gabriel Attal",
-   "p_win": 0.0019,
+   "p_win": 0.002,
    "p_win_model": 0.0013,
-   "p_win_market": 0.0025,
-   "p_qualify": 0.0066,
-   "p_qualify_model": 0.003,
-   "p_qualify_market": 0.0148,
-   "p_run": 0.16
+   "p_win_market": 0.0028,
+   "p_qualify": 0.0073,
+   "p_qualify_model": 0.0032,
+   "p_qualify_market": 0.0177,
+   "p_run": 0.165
+  },
+  {
+   "name": "Christine Lagarde",
+   "p_win": 0.0017,
+   "p_win_model": 0.0007,
+   "p_win_market": 0.0028,
+   "p_qualify": 0.0048,
+   "p_qualify_model": 0.0015,
+   "p_qualify_market": 0.0154,
+   "p_run": 0.0315
   },
   {
    "name": "Teddy Riner",
    "p_win": 0.0014,
    "p_win_model": 0.0001,
    "p_win_market": 0.0019,
-   "p_qualify": 0.0039,
-   "p_qualify_model": 0.0002,
-   "p_qualify_market": 0.016,
-   "p_run": 0.1315
-  },
-  {
-   "name": "Éric Zemmour",
-   "p_win": 0.0011,
-   "p_win_model": 0.0006,
-   "p_win_market": 0.0012,
-   "p_qualify": 0.0023,
-   "p_qualify_model": 0.0008,
-   "p_qualify_market": 0.0053,
-   "p_run": 0.645
-  },
-  {
-   "name": "Xavier Bertrand",
-   "p_win": 0.0011,
-   "p_win_model": 0.0001,
-   "p_win_market": 0.0012,
-   "p_qualify": 0.0023,
+   "p_qualify": 0.0042,
    "p_qualify_model": 0.0001,
-   "p_qualify_market": 0.0055,
-   "p_run": 0.0805
+   "p_qualify_market": 0.0183,
+   "p_run": 0.156
   },
   {
    "name": "Bruno Retailleau",
    "p_win": 0.0011,
    "p_win_model": 0.0003,
    "p_win_market": 0.0012,
-   "p_qualify": 0.0041,
-   "p_qualify_model": 0.0008,
-   "p_qualify_market": 0.0175,
+   "p_qualify": 0.0047,
+   "p_qualify_model": 0.0011,
+   "p_qualify_market": 0.0209,
    "p_run": 0.07
+  },
+  {
+   "name": "Éric Zemmour",
+   "p_win": 0.0011,
+   "p_win_model": 0.0006,
+   "p_win_market": 0.0012,
+   "p_qualify": 0.0025,
+   "p_qualify_model": 0.0009,
+   "p_qualify_market": 0.0067,
+   "p_run": 0.58
   },
   {
    "name": "François Ruffin",
    "p_win": 0.0011,
-   "p_win_model": 0.0001,
-   "p_win_market": 0.0011,
-   "p_qualify": 0.0021,
+   "p_win_model": 0.0,
+   "p_win_market": 0.0012,
+   "p_qualify": 0.0023,
    "p_qualify_model": 0.0001,
-   "p_qualify_market": 0.0045,
-   "p_run": 0.0345
+   "p_qualify_market": 0.0057,
+   "p_run": 0.0315
   },
   {
-   "name": "Ségolène Royal",
+   "name": "Marine Tondelier",
+   "p_win": 0.001,
+   "p_win_model": 0.0,
+   "p_win_market": 0.0008,
+   "p_qualify": 0.0025,
+   "p_qualify_model": 0.0,
+   "p_qualify_market": 0.0067,
+   "p_run": 0.0245
+  },
+  {
+   "name": "Olivier Faure",
    "p_win": 0.001,
    "p_win_model": 0.0001,
+   "p_win_market": 0.001,
+   "p_qualify": 0.0037,
+   "p_qualify_model": 0.0001,
+   "p_qualify_market": 0.0143,
+   "p_run": 0.0255
+  },
+  {
+   "name": "Fabien Roussel",
+   "p_win": 0.001,
+   "p_win_model": 0.0004,
    "p_win_market": 0.0008,
-   "p_qualify": 0.0023,
-   "p_qualify_model": 0.0002,
-   "p_qualify_market": 0.0055,
-   "p_run": 0.03
+   "p_qualify": 0.0058,
+   "p_qualify_model": 0.0038,
+   "p_qualify_market": 0.0095,
+   "p_run": 0.875
   },
   {
    "name": "Natacha Polony",
    "p_win": 0.001,
    "p_win_model": 0.0001,
    "p_win_market": 0.0008,
-   "p_qualify": 0.0001,
-   "p_qualify_model": 0.0001,
+   "p_qualify": 0.0002,
+   "p_qualify_model": 0.0003,
    "p_qualify_market": null,
-   "p_run": 0.255
-  },
-  {
-   "name": "Fabien Roussel",
-   "p_win": 0.001,
-   "p_win_model": 0.0008,
-   "p_win_market": 0.0008,
-   "p_qualify": 0.0056,
-   "p_qualify_model": 0.0042,
-   "p_qualify_market": 0.0076,
-   "p_run": 0.875
+   "p_run": 0.26
   },
   {
    "name": "François Asselineau",
    "p_win": 0.001,
-   "p_win_model": 0.0004,
-   "p_win_market": 0.0008,
-   "p_qualify": 0.0026,
-   "p_qualify_model": 0.0006,
-   "p_qualify_market": 0.0071,
-   "p_run": 0.16
-  },
-  {
-   "name": "Olivier Faure",
-   "p_win": 0.001,
-   "p_win_model": 0.0,
-   "p_win_market": 0.0009,
-   "p_qualify": 0.0034,
-   "p_qualify_model": 0.0,
-   "p_qualify_market": 0.0117,
-   "p_run": 0.0255
-  },
-  {
-   "name": "Marine Tondelier",
-   "p_win": 0.001,
    "p_win_model": 0.0001,
    "p_win_market": 0.0008,
-   "p_qualify": 0.0023,
+   "p_qualify": 0.0029,
    "p_qualify_model": 0.0001,
-   "p_qualify_market": 0.0053,
-   "p_run": 0.025
+   "p_qualify_market": 0.0089,
+   "p_run": 0.16
   },
   {
    "name": "Nicolas Dupont-Aignan",
    "p_win": 0.001,
-   "p_win_model": 0.0006,
+   "p_win_model": 0.0009,
    "p_win_market": 0.0008,
-   "p_qualify": 0.0025,
-   "p_qualify_model": 0.0009,
-   "p_qualify_market": 0.0063,
-   "p_run": 0.655
+   "p_qualify": 0.0028,
+   "p_qualify_model": 0.001,
+   "p_qualify_market": 0.0079,
+   "p_run": 0.65
   }
  ]
 }
