@@ -5895,7 +5895,7 @@ date,candidate,source,metric,value
 2026-09-21,Bruno Retailleau,wikipedia,views,1214.0
 2026-09-21,Christine Lagarde,google_trends,interest,0.0
 2026-09-21,Christine Lagarde,wikipedia,views,536.0
-2026-09-21,David Lisnard,google_trends,interest,8.823529411764707
+2026-09-21,David Lisnard,google_trends,interest,14.705882352941178
 2026-09-21,David Lisnard,wikipedia,views,6522.0
 2026-09-21,François Hollande,google_trends,interest,0.0
 2026-09-21,François Hollande,wikipedia,views,1962.0
@@ -5916,7 +5916,7 @@ date,candidate,source,metric,value
 2026-09-21,Olivier Faure,wikipedia,views,717.0
 2026-09-21,Raphaël Glucksmann,gdelt,articles,18.0
 2026-09-21,Raphaël Glucksmann,gdelt,articles_share,1.6588332872546308
-2026-09-21,Raphaël Glucksmann,google_trends,interest,12.698412698412698
+2026-09-21,Raphaël Glucksmann,google_trends,interest,11.11111111111111
 2026-09-21,Raphaël Glucksmann,wikipedia,views,11583.0
 2026-09-21,Ségolène Royal,wikipedia,views,8448.0
 2026-09-21,Teddy Riner,google_trends,interest,0.0
@@ -5931,7 +5931,7 @@ date,candidate,source,metric,value
 2026-09-22,Christine Lagarde,wikipedia,views,518.0
 2026-09-22,David Lisnard,google_trends,interest,8.823529411764707
 2026-09-22,David Lisnard,wikipedia,views,5750.0
-2026-09-22,François Hollande,google_trends,interest,2.9411764705882355
+2026-09-22,François Hollande,google_trends,interest,5.882352941176471
 2026-09-22,François Hollande,wikipedia,views,1657.0
 2026-09-22,François Ruffin,google_trends,interest,0.0
 2026-09-22,François Ruffin,wikipedia,views,742.0
@@ -5950,14 +5950,14 @@ date,candidate,source,metric,value
 2026-09-22,Olivier Faure,wikipedia,views,1240.0
 2026-09-22,Raphaël Glucksmann,gdelt,articles,11.0
 2026-09-22,Raphaël Glucksmann,gdelt,articles_share,1.0399039506896453
-2026-09-22,Raphaël Glucksmann,google_trends,interest,12.698412698412698
+2026-09-22,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-09-22,Raphaël Glucksmann,wikipedia,views,6689.0
 2026-09-22,Ségolène Royal,wikipedia,views,5365.0
-2026-09-22,Teddy Riner,google_trends,interest,10.0
+2026-09-22,Teddy Riner,google_trends,interest,9.090909090909092
 2026-09-22,Teddy Riner,wikipedia,views,2844.0
 2026-09-22,Édouard Philippe,google_trends,interest,12.698412698412698
 2026-09-22,Édouard Philippe,wikipedia,views,1690.0
-2026-09-22,Éric Zemmour,google_trends,interest,10.0
+2026-09-22,Éric Zemmour,google_trends,interest,9.090909090909092
 2026-09-22,Éric Zemmour,wikipedia,views,4069.0
 2026-09-23,Bruno Retailleau,google_trends,interest,17.647058823529413
 2026-09-23,Bruno Retailleau,wikipedia,views,2014.0
@@ -5969,7 +5969,7 @@ date,candidate,source,metric,value
 2026-09-23,François Hollande,wikipedia,views,2563.0
 2026-09-23,François Ruffin,google_trends,interest,0.0
 2026-09-23,François Ruffin,wikipedia,views,1765.0
-2026-09-23,Gabriel Attal,google_trends,interest,5.882352941176471
+2026-09-23,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-09-23,Gabriel Attal,wikipedia,views,2411.0
 2026-09-23,Jean-Luc Mélenchon,google_trends,interest,22.22222222222222
 2026-09-23,Jean-Luc Mélenchon,wikipedia,views,3949.0
@@ -5978,7 +5978,7 @@ date,candidate,source,metric,value
 2026-09-23,Jérôme Guedj,wikipedia,views,12292.0
 2026-09-23,Marine Le Pen,google_trends,interest,12.698412698412698
 2026-09-23,Marine Le Pen,wikipedia,views,1979.0
-2026-09-23,Marine Tondelier,google_trends,interest,80.0
+2026-09-23,Marine Tondelier,google_trends,interest,72.72727272727273
 2026-09-23,Marine Tondelier,wikipedia,views,24866.0
 2026-09-23,Olivier Faure,google_trends,interest,10.0
 2026-09-23,Olivier Faure,wikipedia,views,7074.0
@@ -5987,7 +5987,7 @@ date,candidate,source,metric,value
 2026-09-23,Raphaël Glucksmann,google_trends,interest,12.698412698412698
 2026-09-23,Raphaël Glucksmann,wikipedia,views,11784.0
 2026-09-23,Ségolène Royal,wikipedia,views,13702.0
-2026-09-23,Teddy Riner,google_trends,interest,10.0
+2026-09-23,Teddy Riner,google_trends,interest,9.090909090909092
 2026-09-23,Teddy Riner,wikipedia,views,1770.0
 2026-09-23,Édouard Philippe,google_trends,interest,6.349206349206349
 2026-09-23,Édouard Philippe,wikipedia,views,1568.0
@@ -6010,9 +6010,9 @@ date,candidate,source,metric,value
 2026-09-24,Jordan Bardella,wikipedia,views,1807.0
 2026-09-24,Jérôme Guedj,google_trends,interest,0.0
 2026-09-24,Jérôme Guedj,wikipedia,views,7553.0
-2026-09-24,Marine Le Pen,google_trends,interest,23.809523809523807
+2026-09-24,Marine Le Pen,google_trends,interest,25.396825396825395
 2026-09-24,Marine Le Pen,wikipedia,views,1824.0
-2026-09-24,Marine Tondelier,google_trends,interest,20.0
+2026-09-24,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-09-24,Marine Tondelier,wikipedia,views,5788.0
 2026-09-24,Olivier Faure,google_trends,interest,10.0
 2026-09-24,Olivier Faure,wikipedia,views,2758.0
@@ -6021,7 +6021,7 @@ date,candidate,source,metric,value
 2026-09-24,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-09-24,Raphaël Glucksmann,wikipedia,views,9216.0
 2026-09-24,Ségolène Royal,wikipedia,views,12108.0
-2026-09-24,Teddy Riner,google_trends,interest,10.0
+2026-09-24,Teddy Riner,google_trends,interest,9.090909090909092
 2026-09-24,Teddy Riner,wikipedia,views,1899.0
 2026-09-24,Édouard Philippe,google_trends,interest,25.396825396825395
 2026-09-24,Édouard Philippe,wikipedia,views,1950.0
@@ -6031,7 +6031,7 @@ date,candidate,source,metric,value
 2026-09-25,Bruno Retailleau,wikipedia,views,1112.0
 2026-09-25,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-09-25,Christine Lagarde,wikipedia,views,668.0
-2026-09-25,David Lisnard,google_trends,interest,14.705882352941178
+2026-09-25,David Lisnard,google_trends,interest,17.647058823529413
 2026-09-25,David Lisnard,wikipedia,views,8989.0
 2026-09-25,François Hollande,google_trends,interest,2.9411764705882355
 2026-09-25,François Hollande,wikipedia,views,1654.0
@@ -6046,7 +6046,7 @@ date,candidate,source,metric,value
 2026-09-25,Jérôme Guedj,wikipedia,views,2100.0
 2026-09-25,Marine Le Pen,google_trends,interest,38.095238095238095
 2026-09-25,Marine Le Pen,wikipedia,views,1720.0
-2026-09-25,Marine Tondelier,google_trends,interest,40.0
+2026-09-25,Marine Tondelier,google_trends,interest,36.36363636363637
 2026-09-25,Marine Tondelier,wikipedia,views,3514.0
 2026-09-25,Olivier Faure,google_trends,interest,0.0
 2026-09-25,Olivier Faure,wikipedia,views,1020.0
@@ -6055,7 +6055,7 @@ date,candidate,source,metric,value
 2026-09-25,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-09-25,Raphaël Glucksmann,wikipedia,views,6713.0
 2026-09-25,Ségolène Royal,wikipedia,views,5096.0
-2026-09-25,Teddy Riner,google_trends,interest,0.0
+2026-09-25,Teddy Riner,google_trends,interest,9.090909090909092
 2026-09-25,Teddy Riner,wikipedia,views,1189.0
 2026-09-25,Édouard Philippe,google_trends,interest,4.761904761904762
 2026-09-25,Édouard Philippe,wikipedia,views,1534.0
@@ -6063,28 +6063,28 @@ date,candidate,source,metric,value
 2026-09-25,Éric Zemmour,wikipedia,views,2939.0
 2026-09-26,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-09-26,Bruno Retailleau,wikipedia,views,1212.0
-2026-09-26,Christine Lagarde,google_trends,interest,3.1746031746031744
+2026-09-26,Christine Lagarde,google_trends,interest,4.761904761904762
 2026-09-26,Christine Lagarde,wikipedia,views,1058.0
 2026-09-26,David Lisnard,google_trends,interest,35.294117647058826
 2026-09-26,David Lisnard,wikipedia,views,8281.0
-2026-09-26,François Hollande,google_trends,interest,5.882352941176471
+2026-09-26,François Hollande,google_trends,interest,2.9411764705882355
 2026-09-26,François Hollande,wikipedia,views,1332.0
 2026-09-26,François Ruffin,google_trends,interest,0.0
 2026-09-26,François Ruffin,wikipedia,views,765.0
-2026-09-26,Gabriel Attal,google_trends,interest,8.823529411764707
+2026-09-26,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-09-26,Gabriel Attal,wikipedia,views,2379.0
-2026-09-26,Jean-Luc Mélenchon,google_trends,interest,17.46031746031746
+2026-09-26,Jean-Luc Mélenchon,google_trends,interest,19.047619047619047
 2026-09-26,Jean-Luc Mélenchon,wikipedia,views,3892.0
 2026-09-26,Jordan Bardella,wikipedia,views,1920.0
 2026-09-26,Jérôme Guedj,google_trends,interest,0.0
 2026-09-26,Jérôme Guedj,wikipedia,views,1324.0
 2026-09-26,Marine Le Pen,google_trends,interest,14.285714285714285
 2026-09-26,Marine Le Pen,wikipedia,views,1887.0
-2026-09-26,Marine Tondelier,google_trends,interest,20.0
+2026-09-26,Marine Tondelier,google_trends,interest,27.272727272727273
 2026-09-26,Marine Tondelier,wikipedia,views,4365.0
 2026-09-26,Olivier Faure,google_trends,interest,0.0
 2026-09-26,Olivier Faure,wikipedia,views,787.0
-2026-09-26,Raphaël Glucksmann,google_trends,interest,6.349206349206349
+2026-09-26,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-09-26,Raphaël Glucksmann,wikipedia,views,5353.0
 2026-09-26,Ségolène Royal,wikipedia,views,3094.0
 2026-09-26,Teddy Riner,google_trends,interest,0.0
@@ -6095,7 +6095,7 @@ date,candidate,source,metric,value
 2026-09-26,Éric Zemmour,wikipedia,views,2728.0
 2026-09-27,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-09-27,Bruno Retailleau,wikipedia,views,2201.0
-2026-09-27,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-09-27,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-09-27,Christine Lagarde,wikipedia,views,1517.0
 2026-09-27,David Lisnard,google_trends,interest,38.23529411764706
 2026-09-27,David Lisnard,wikipedia,views,11399.0
@@ -6112,7 +6112,7 @@ date,candidate,source,metric,value
 2026-09-27,Jérôme Guedj,wikipedia,views,1084.0
 2026-09-27,Marine Le Pen,google_trends,interest,19.047619047619047
 2026-09-27,Marine Le Pen,wikipedia,views,2306.0
-2026-09-27,Marine Tondelier,google_trends,interest,20.0
+2026-09-27,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-09-27,Marine Tondelier,wikipedia,views,5923.0
 2026-09-27,Olivier Faure,google_trends,interest,10.0
 2026-09-27,Olivier Faure,wikipedia,views,774.0
@@ -6127,7 +6127,7 @@ date,candidate,source,metric,value
 2026-09-27,Édouard Philippe,wikipedia,views,1499.0
 2026-09-27,Éric Zemmour,google_trends,interest,0.0
 2026-09-27,Éric Zemmour,wikipedia,views,3945.0
-2026-09-28,Bruno Retailleau,google_trends,interest,32.352941176470594
+2026-09-28,Bruno Retailleau,google_trends,interest,35.294117647058826
 2026-09-28,Bruno Retailleau,wikipedia,views,2069.0
 2026-09-28,Christine Lagarde,google_trends,interest,4.761904761904762
 2026-09-28,Christine Lagarde,wikipedia,views,5173.0
@@ -6146,13 +6146,13 @@ date,candidate,source,metric,value
 2026-09-28,Jérôme Guedj,wikipedia,views,965.0
 2026-09-28,Marine Le Pen,google_trends,interest,30.158730158730158
 2026-09-28,Marine Le Pen,wikipedia,views,3400.0
-2026-09-28,Marine Tondelier,google_trends,interest,10.0
+2026-09-28,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-09-28,Marine Tondelier,wikipedia,views,2723.0
 2026-09-28,Olivier Faure,google_trends,interest,0.0
 2026-09-28,Olivier Faure,wikipedia,views,987.0
 2026-09-28,Raphaël Glucksmann,gdelt,articles,10.0
 2026-09-28,Raphaël Glucksmann,gdelt,articles_share,0.8257297386565378
-2026-09-28,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
+2026-09-28,Raphaël Glucksmann,google_trends,interest,1.5873015873015872
 2026-09-28,Raphaël Glucksmann,wikipedia,views,3504.0
 2026-09-28,Ségolène Royal,wikipedia,views,2309.0
 2026-09-28,Teddy Riner,google_trends,interest,0.0
@@ -6180,13 +6180,13 @@ date,candidate,source,metric,value
 2026-09-29,Jérôme Guedj,wikipedia,views,937.0
 2026-09-29,Marine Le Pen,google_trends,interest,30.158730158730158
 2026-09-29,Marine Le Pen,wikipedia,views,4659.0
-2026-09-29,Marine Tondelier,google_trends,interest,10.0
+2026-09-29,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-09-29,Marine Tondelier,wikipedia,views,2060.0
 2026-09-29,Olivier Faure,google_trends,interest,0.0
 2026-09-29,Olivier Faure,wikipedia,views,1011.0
 2026-09-29,Raphaël Glucksmann,gdelt,articles,13.0
 2026-09-29,Raphaël Glucksmann,gdelt,articles_share,0.9635410876155323
-2026-09-29,Raphaël Glucksmann,google_trends,interest,0.0
+2026-09-29,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-29,Raphaël Glucksmann,wikipedia,views,3817.0
 2026-09-29,Ségolène Royal,wikipedia,views,1687.0
 2026-09-29,Teddy Riner,google_trends,interest,0.0
@@ -6195,11 +6195,11 @@ date,candidate,source,metric,value
 2026-09-29,Édouard Philippe,wikipedia,views,2927.0
 2026-09-29,Éric Zemmour,google_trends,interest,0.0
 2026-09-29,Éric Zemmour,wikipedia,views,2622.0
-2026-09-30,Bruno Retailleau,google_trends,interest,17.647058823529413
+2026-09-30,Bruno Retailleau,google_trends,interest,20.58823529411765
 2026-09-30,Bruno Retailleau,wikipedia,views,2037.0
 2026-09-30,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-09-30,Christine Lagarde,wikipedia,views,1695.0
-2026-09-30,David Lisnard,google_trends,interest,23.529411764705884
+2026-09-30,David Lisnard,google_trends,interest,26.47058823529412
 2026-09-30,David Lisnard,wikipedia,views,13831.0
 2026-09-30,François Hollande,google_trends,interest,2.9411764705882355
 2026-09-30,François Hollande,wikipedia,views,1257.0
@@ -6212,7 +6212,7 @@ date,candidate,source,metric,value
 2026-09-30,Jordan Bardella,wikipedia,views,17105.0
 2026-09-30,Jérôme Guedj,google_trends,interest,0.0
 2026-09-30,Jérôme Guedj,wikipedia,views,782.0
-2026-09-30,Marine Le Pen,google_trends,interest,25.396825396825395
+2026-09-30,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-09-30,Marine Le Pen,wikipedia,views,3838.0
 2026-09-30,Marine Tondelier,google_trends,interest,0.0
 2026-09-30,Marine Tondelier,wikipedia,views,1513.0
@@ -6220,7 +6220,7 @@ date,candidate,source,metric,value
 2026-09-30,Olivier Faure,wikipedia,views,652.0
 2026-09-30,Raphaël Glucksmann,gdelt,articles,17.0
 2026-09-30,Raphaël Glucksmann,gdelt,articles_share,1.5266352958080391
-2026-09-30,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-09-30,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-09-30,Raphaël Glucksmann,wikipedia,views,4420.0
 2026-09-30,Ségolène Royal,wikipedia,views,1606.0
 2026-09-30,Teddy Riner,google_trends,interest,0.0
@@ -6248,7 +6248,7 @@ date,candidate,source,metric,value
 2026-10-01,Jérôme Guedj,wikipedia,views,16735.0
 2026-10-01,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-10-01,Marine Le Pen,wikipedia,views,3263.0
-2026-10-01,Marine Tondelier,google_trends,interest,10.0
+2026-10-01,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-01,Marine Tondelier,wikipedia,views,2794.0
 2026-10-01,Olivier Faure,google_trends,interest,10.0
 2026-10-01,Olivier Faure,wikipedia,views,7588.0
@@ -6267,7 +6267,7 @@ date,candidate,source,metric,value
 2026-10-02,Bruno Retailleau,wikipedia,views,2933.0
 2026-10-02,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-10-02,Christine Lagarde,wikipedia,views,979.0
-2026-10-02,David Lisnard,google_trends,interest,29.411764705882355
+2026-10-02,David Lisnard,google_trends,interest,32.352941176470594
 2026-10-02,David Lisnard,wikipedia,views,13656.0
 2026-10-02,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-02,François Hollande,wikipedia,views,1537.0
@@ -6299,9 +6299,9 @@ date,candidate,source,metric,value
 2026-10-02,Éric Zemmour,wikipedia,views,3970.0
 2026-10-03,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-10-03,Bruno Retailleau,wikipedia,views,1822.0
-2026-10-03,Christine Lagarde,google_trends,interest,0.0
+2026-10-03,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-10-03,Christine Lagarde,wikipedia,views,798.0
-2026-10-03,David Lisnard,google_trends,interest,26.47058823529412
+2026-10-03,David Lisnard,google_trends,interest,29.411764705882355
 2026-10-03,David Lisnard,wikipedia,views,12889.0
 2026-10-03,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-03,François Hollande,wikipedia,views,1746.0
@@ -6314,7 +6314,7 @@ date,candidate,source,metric,value
 2026-10-03,Jordan Bardella,wikipedia,views,9505.0
 2026-10-03,Jérôme Guedj,google_trends,interest,0.0
 2026-10-03,Jérôme Guedj,wikipedia,views,2374.0
-2026-10-03,Marine Le Pen,google_trends,interest,25.396825396825395
+2026-10-03,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-10-03,Marine Le Pen,wikipedia,views,2741.0
 2026-10-03,Marine Tondelier,google_trends,interest,0.0
 2026-10-03,Marine Tondelier,wikipedia,views,1177.0
@@ -6323,7 +6323,7 @@ date,candidate,source,metric,value
 2026-10-03,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-10-03,Raphaël Glucksmann,wikipedia,views,5529.0
 2026-10-03,Ségolène Royal,wikipedia,views,2642.0
-2026-10-03,Teddy Riner,google_trends,interest,10.0
+2026-10-03,Teddy Riner,google_trends,interest,9.090909090909092
 2026-10-03,Teddy Riner,wikipedia,views,747.0
 2026-10-03,Édouard Philippe,google_trends,interest,4.761904761904762
 2026-10-03,Édouard Philippe,wikipedia,views,2618.0
@@ -6331,7 +6331,7 @@ date,candidate,source,metric,value
 2026-10-03,Éric Zemmour,wikipedia,views,3888.0
 2026-10-04,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-10-04,Bruno Retailleau,wikipedia,views,1774.0
-2026-10-04,Christine Lagarde,google_trends,interest,3.1746031746031744
+2026-10-04,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-10-04,Christine Lagarde,wikipedia,views,734.0
 2026-10-04,David Lisnard,google_trends,interest,32.352941176470594
 2026-10-04,David Lisnard,wikipedia,views,17484.0
@@ -6339,7 +6339,7 @@ date,candidate,source,metric,value
 2026-10-04,François Hollande,wikipedia,views,2763.0
 2026-10-04,François Ruffin,google_trends,interest,0.0
 2026-10-04,François Ruffin,wikipedia,views,1486.0
-2026-10-04,Gabriel Attal,google_trends,interest,17.647058823529413
+2026-10-04,Gabriel Attal,google_trends,interest,20.58823529411765
 2026-10-04,Gabriel Attal,wikipedia,views,2671.0
 2026-10-04,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-10-04,Jean-Luc Mélenchon,wikipedia,views,8165.0
@@ -6355,7 +6355,7 @@ date,candidate,source,metric,value
 2026-10-04,Raphaël Glucksmann,google_trends,interest,53.96825396825397
 2026-10-04,Raphaël Glucksmann,wikipedia,views,14289.0
 2026-10-04,Ségolène Royal,wikipedia,views,9202.0
-2026-10-04,Teddy Riner,google_trends,interest,10.0
+2026-10-04,Teddy Riner,google_trends,interest,9.090909090909092
 2026-10-04,Teddy Riner,wikipedia,views,800.0
 2026-10-04,Édouard Philippe,google_trends,interest,19.047619047619047
 2026-10-04,Édouard Philippe,wikipedia,views,13102.0
@@ -6363,7 +6363,7 @@ date,candidate,source,metric,value
 2026-10-04,Éric Zemmour,wikipedia,views,3659.0
 2026-10-05,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-10-05,Bruno Retailleau,wikipedia,views,2025.0
-2026-10-05,Christine Lagarde,google_trends,interest,3.1746031746031744
+2026-10-05,Christine Lagarde,google_trends,interest,0.0
 2026-10-05,Christine Lagarde,wikipedia,views,728.0
 2026-10-05,David Lisnard,google_trends,interest,29.411764705882355
 2026-10-05,David Lisnard,wikipedia,views,15504.0
@@ -6384,7 +6384,7 @@ date,candidate,source,metric,value
 2026-10-05,Marine Tondelier,wikipedia,views,1085.0
 2026-10-05,Olivier Faure,google_trends,interest,10.0
 2026-10-05,Olivier Faure,wikipedia,views,2827.0
-2026-10-05,Raphaël Glucksmann,google_trends,interest,11.11111111111111
+2026-10-05,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-10-05,Raphaël Glucksmann,wikipedia,views,9190.0
 2026-10-05,Ségolène Royal,wikipedia,views,7423.0
 2026-10-05,Teddy Riner,google_trends,interest,0.0
@@ -6397,7 +6397,7 @@ date,candidate,source,metric,value
 2026-10-06,Bruno Retailleau,wikipedia,views,2006.0
 2026-10-06,Christine Lagarde,google_trends,interest,0.0
 2026-10-06,Christine Lagarde,wikipedia,views,573.0
-2026-10-06,David Lisnard,google_trends,interest,26.47058823529412
+2026-10-06,David Lisnard,google_trends,interest,29.411764705882355
 2026-10-06,David Lisnard,wikipedia,views,15038.0
 2026-10-06,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-06,François Hollande,wikipedia,views,1478.0
@@ -6405,31 +6405,31 @@ date,candidate,source,metric,value
 2026-10-06,François Ruffin,wikipedia,views,2050.0
 2026-10-06,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-10-06,Gabriel Attal,wikipedia,views,3559.0
-2026-10-06,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
+2026-10-06,Jean-Luc Mélenchon,google_trends,interest,4.761904761904762
 2026-10-06,Jean-Luc Mélenchon,wikipedia,views,9188.0
 2026-10-06,Jordan Bardella,wikipedia,views,4196.0
 2026-10-06,Jérôme Guedj,google_trends,interest,0.0
 2026-10-06,Jérôme Guedj,wikipedia,views,2154.0
 2026-10-06,Marine Le Pen,google_trends,interest,42.857142857142854
 2026-10-06,Marine Le Pen,wikipedia,views,2632.0
-2026-10-06,Marine Tondelier,google_trends,interest,10.0
+2026-10-06,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-06,Marine Tondelier,wikipedia,views,2204.0
 2026-10-06,Olivier Faure,google_trends,interest,0.0
 2026-10-06,Olivier Faure,wikipedia,views,1836.0
 2026-10-06,Raphaël Glucksmann,gdelt,articles,1.0
 2026-10-06,Raphaël Glucksmann,gdelt,articles_share,2.5265285497726127
-2026-10-06,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-10-06,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-10-06,Raphaël Glucksmann,wikipedia,views,4924.0
 2026-10-06,Ségolène Royal,wikipedia,views,3884.0
 2026-10-06,Teddy Riner,google_trends,interest,0.0
 2026-10-06,Teddy Riner,wikipedia,views,587.0
-2026-10-06,Édouard Philippe,google_trends,interest,4.761904761904762
+2026-10-06,Édouard Philippe,google_trends,interest,6.349206349206349
 2026-10-06,Édouard Philippe,wikipedia,views,2114.0
 2026-10-06,Éric Zemmour,google_trends,interest,0.0
 2026-10-06,Éric Zemmour,wikipedia,views,3730.0
 2026-10-07,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-10-07,Bruno Retailleau,wikipedia,views,2144.0
-2026-10-07,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-10-07,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-10-07,Christine Lagarde,wikipedia,views,724.0
 2026-10-07,David Lisnard,google_trends,interest,41.1764705882353
 2026-10-07,David Lisnard,wikipedia,views,24589.0
@@ -6437,14 +6437,14 @@ date,candidate,source,metric,value
 2026-10-07,François Hollande,wikipedia,views,1362.0
 2026-10-07,François Ruffin,google_trends,interest,0.0
 2026-10-07,François Ruffin,wikipedia,views,1358.0
-2026-10-07,Gabriel Attal,google_trends,interest,17.647058823529413
+2026-10-07,Gabriel Attal,google_trends,interest,20.58823529411765
 2026-10-07,Gabriel Attal,wikipedia,views,5110.0
 2026-10-07,Jean-Luc Mélenchon,google_trends,interest,23.809523809523807
 2026-10-07,Jean-Luc Mélenchon,wikipedia,views,9256.0
 2026-10-07,Jordan Bardella,wikipedia,views,3850.0
 2026-10-07,Jérôme Guedj,google_trends,interest,0.0
 2026-10-07,Jérôme Guedj,wikipedia,views,1415.0
-2026-10-07,Marine Le Pen,google_trends,interest,26.984126984126984
+2026-10-07,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-10-07,Marine Le Pen,wikipedia,views,2764.0
 2026-10-07,Marine Tondelier,google_trends,interest,0.0
 2026-10-07,Marine Tondelier,wikipedia,views,1235.0
@@ -6461,7 +6461,7 @@ date,candidate,source,metric,value
 2026-10-07,Éric Zemmour,wikipedia,views,3687.0
 2026-10-08,Bruno Retailleau,google_trends,interest,11.764705882352942
 2026-10-08,Bruno Retailleau,wikipedia,views,2875.0
-2026-10-08,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-10-08,Christine Lagarde,google_trends,interest,0.0
 2026-10-08,Christine Lagarde,wikipedia,views,703.0
 2026-10-08,David Lisnard,google_trends,interest,47.05882352941177
 2026-10-08,David Lisnard,wikipedia,views,21139.0
@@ -6471,14 +6471,14 @@ date,candidate,source,metric,value
 2026-10-08,François Ruffin,wikipedia,views,1076.0
 2026-10-08,Gabriel Attal,google_trends,interest,50.0
 2026-10-08,Gabriel Attal,wikipedia,views,4478.0
-2026-10-08,Jean-Luc Mélenchon,google_trends,interest,9.523809523809524
+2026-10-08,Jean-Luc Mélenchon,google_trends,interest,7.936507936507936
 2026-10-08,Jean-Luc Mélenchon,wikipedia,views,8398.0
 2026-10-08,Jordan Bardella,wikipedia,views,7393.0
 2026-10-08,Jérôme Guedj,google_trends,interest,0.0
 2026-10-08,Jérôme Guedj,wikipedia,views,1667.0
 2026-10-08,Marine Le Pen,google_trends,interest,84.12698412698413
 2026-10-08,Marine Le Pen,wikipedia,views,2586.0
-2026-10-08,Marine Tondelier,google_trends,interest,10.0
+2026-10-08,Marine Tondelier,google_trends,interest,0.0
 2026-10-08,Marine Tondelier,wikipedia,views,1689.0
 2026-10-08,Olivier Faure,google_trends,interest,0.0
 2026-10-08,Olivier Faure,wikipedia,views,943.0
@@ -6497,9 +6497,9 @@ date,candidate,source,metric,value
 2026-10-09,Bruno Retailleau,wikipedia,views,2030.0
 2026-10-09,Christine Lagarde,google_trends,interest,0.0
 2026-10-09,Christine Lagarde,wikipedia,views,666.0
-2026-10-09,David Lisnard,google_trends,interest,52.94117647058824
+2026-10-09,David Lisnard,google_trends,interest,55.88235294117648
 2026-10-09,David Lisnard,wikipedia,views,20262.0
-2026-10-09,François Hollande,google_trends,interest,5.882352941176471
+2026-10-09,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-09,François Hollande,wikipedia,views,1733.0
 2026-10-09,François Ruffin,google_trends,interest,0.0
 2026-10-09,François Ruffin,wikipedia,views,1394.0
@@ -6521,15 +6521,15 @@ date,candidate,source,metric,value
 2026-10-09,Ségolène Royal,wikipedia,views,4807.0
 2026-10-09,Teddy Riner,google_trends,interest,0.0
 2026-10-09,Teddy Riner,wikipedia,views,585.0
-2026-10-09,Édouard Philippe,google_trends,interest,38.095238095238095
+2026-10-09,Édouard Philippe,google_trends,interest,36.507936507936506
 2026-10-09,Édouard Philippe,wikipedia,views,9174.0
 2026-10-09,Éric Zemmour,google_trends,interest,0.0
 2026-10-09,Éric Zemmour,wikipedia,views,3236.0
-2026-10-10,Bruno Retailleau,google_trends,interest,17.647058823529413
+2026-10-10,Bruno Retailleau,google_trends,interest,20.58823529411765
 2026-10-10,Bruno Retailleau,wikipedia,views,2097.0
 2026-10-10,Christine Lagarde,google_trends,interest,0.0
 2026-10-10,Christine Lagarde,wikipedia,views,593.0
-2026-10-10,David Lisnard,google_trends,interest,52.94117647058824
+2026-10-10,David Lisnard,google_trends,interest,55.88235294117648
 2026-10-10,David Lisnard,wikipedia,views,25345.0
 2026-10-10,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-10,François Hollande,wikipedia,views,1468.0
@@ -6542,7 +6542,7 @@ date,candidate,source,metric,value
 2026-10-10,Jordan Bardella,wikipedia,views,4384.0
 2026-10-10,Jérôme Guedj,google_trends,interest,0.0
 2026-10-10,Jérôme Guedj,wikipedia,views,1727.0
-2026-10-10,Marine Le Pen,google_trends,interest,30.158730158730158
+2026-10-10,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-10-10,Marine Le Pen,wikipedia,views,2383.0
 2026-10-10,Marine Tondelier,google_trends,interest,0.0
 2026-10-10,Marine Tondelier,wikipedia,views,1246.0
@@ -6553,17 +6553,17 @@ date,candidate,source,metric,value
 2026-10-10,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-10-10,Raphaël Glucksmann,wikipedia,views,5803.0
 2026-10-10,Ségolène Royal,wikipedia,views,3012.0
-2026-10-10,Teddy Riner,google_trends,interest,10.0
+2026-10-10,Teddy Riner,google_trends,interest,9.090909090909092
 2026-10-10,Teddy Riner,wikipedia,views,973.0
 2026-10-10,Édouard Philippe,google_trends,interest,9.523809523809524
 2026-10-10,Édouard Philippe,wikipedia,views,4318.0
 2026-10-10,Éric Zemmour,google_trends,interest,0.0
 2026-10-10,Éric Zemmour,wikipedia,views,2772.0
-2026-10-11,Bruno Retailleau,google_trends,interest,5.882352941176471
+2026-10-11,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-10-11,Bruno Retailleau,wikipedia,views,2168.0
-2026-10-11,Christine Lagarde,google_trends,interest,0.0
+2026-10-11,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-10-11,Christine Lagarde,wikipedia,views,560.0
-2026-10-11,David Lisnard,google_trends,interest,44.117647058823536
+2026-10-11,David Lisnard,google_trends,interest,47.05882352941177
 2026-10-11,David Lisnard,wikipedia,views,24000.0
 2026-10-11,François Hollande,google_trends,interest,8.823529411764707
 2026-10-11,François Hollande,wikipedia,views,3069.0
@@ -6576,9 +6576,9 @@ date,candidate,source,metric,value
 2026-10-11,Jordan Bardella,wikipedia,views,3932.0
 2026-10-11,Jérôme Guedj,google_trends,interest,0.0
 2026-10-11,Jérôme Guedj,wikipedia,views,6994.0
-2026-10-11,Marine Le Pen,google_trends,interest,20.634920634920633
+2026-10-11,Marine Le Pen,google_trends,interest,19.047619047619047
 2026-10-11,Marine Le Pen,wikipedia,views,2699.0
-2026-10-11,Marine Tondelier,google_trends,interest,10.0
+2026-10-11,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-11,Marine Tondelier,wikipedia,views,2062.0
 2026-10-11,Olivier Faure,google_trends,interest,30.0
 2026-10-11,Olivier Faure,wikipedia,views,7030.0
@@ -6593,15 +6593,15 @@ date,candidate,source,metric,value
 2026-10-11,Éric Zemmour,wikipedia,views,2938.0
 2026-10-12,Bruno Retailleau,google_trends,interest,8.823529411764707
 2026-10-12,Bruno Retailleau,wikipedia,views,2067.0
-2026-10-12,Christine Lagarde,google_trends,interest,0.0
+2026-10-12,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-10-12,Christine Lagarde,wikipedia,views,557.0
-2026-10-12,David Lisnard,google_trends,interest,108.82352941176471
+2026-10-12,David Lisnard,google_trends,interest,111.76470588235296
 2026-10-12,David Lisnard,wikipedia,views,21202.0
 2026-10-12,François Hollande,google_trends,interest,5.882352941176471
 2026-10-12,François Hollande,wikipedia,views,2912.0
 2026-10-12,François Ruffin,google_trends,interest,0.0
 2026-10-12,François Ruffin,wikipedia,views,1566.0
-2026-10-12,Gabriel Attal,google_trends,interest,11.764705882352942
+2026-10-12,Gabriel Attal,google_trends,interest,14.705882352941178
 2026-10-12,Gabriel Attal,wikipedia,views,4679.0
 2026-10-12,Jean-Luc Mélenchon,google_trends,interest,4.761904761904762
 2026-10-12,Jean-Luc Mélenchon,wikipedia,views,10772.0
@@ -6621,19 +6621,19 @@ date,candidate,source,metric,value
 2026-10-12,Teddy Riner,wikipedia,views,621.0
 2026-10-12,Édouard Philippe,google_trends,interest,3.1746031746031744
 2026-10-12,Édouard Philippe,wikipedia,views,3442.0
-2026-10-12,Éric Zemmour,google_trends,interest,100.0
+2026-10-12,Éric Zemmour,google_trends,interest,90.90909090909092
 2026-10-12,Éric Zemmour,wikipedia,views,5678.0
-2026-10-13,Bruno Retailleau,google_trends,interest,8.823529411764707
+2026-10-13,Bruno Retailleau,google_trends,interest,11.764705882352942
 2026-10-13,Bruno Retailleau,wikipedia,views,5854.0
 2026-10-13,Christine Lagarde,google_trends,interest,0.0
 2026-10-13,Christine Lagarde,wikipedia,views,616.0
-2026-10-13,David Lisnard,google_trends,interest,70.58823529411765
+2026-10-13,David Lisnard,google_trends,interest,73.52941176470588
 2026-10-13,David Lisnard,wikipedia,views,32057.0
 2026-10-13,François Hollande,google_trends,interest,5.882352941176471
 2026-10-13,François Hollande,wikipedia,views,2668.0
 2026-10-13,François Ruffin,google_trends,interest,0.0
 2026-10-13,François Ruffin,wikipedia,views,1031.0
-2026-10-13,Gabriel Attal,google_trends,interest,5.882352941176471
+2026-10-13,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-10-13,Gabriel Attal,wikipedia,views,3226.0
 2026-10-13,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-10-13,Jean-Luc Mélenchon,wikipedia,views,8456.0
@@ -6642,7 +6642,7 @@ date,candidate,source,metric,value
 2026-10-13,Jérôme Guedj,wikipedia,views,778.0
 2026-10-13,Marine Le Pen,google_trends,interest,19.047619047619047
 2026-10-13,Marine Le Pen,wikipedia,views,2425.0
-2026-10-13,Marine Tondelier,google_trends,interest,30.0
+2026-10-13,Marine Tondelier,google_trends,interest,36.36363636363637
 2026-10-13,Marine Tondelier,wikipedia,views,1257.0
 2026-10-13,Olivier Faure,google_trends,interest,0.0
 2026-10-13,Olivier Faure,wikipedia,views,1122.0
@@ -6653,7 +6653,7 @@ date,candidate,source,metric,value
 2026-10-13,Teddy Riner,wikipedia,views,493.0
 2026-10-13,Édouard Philippe,google_trends,interest,25.396825396825395
 2026-10-13,Édouard Philippe,wikipedia,views,2448.0
-2026-10-13,Éric Zemmour,google_trends,interest,10.0
+2026-10-13,Éric Zemmour,google_trends,interest,18.181818181818183
 2026-10-13,Éric Zemmour,wikipedia,views,4857.0
 2026-10-14,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-10-14,Bruno Retailleau,wikipedia,views,2026.0
@@ -6661,20 +6661,20 @@ date,candidate,source,metric,value
 2026-10-14,Christine Lagarde,wikipedia,views,2295.0
 2026-10-14,David Lisnard,google_trends,interest,55.88235294117648
 2026-10-14,David Lisnard,wikipedia,views,29303.0
-2026-10-14,François Hollande,google_trends,interest,8.823529411764707
+2026-10-14,François Hollande,google_trends,interest,5.882352941176471
 2026-10-14,François Hollande,wikipedia,views,2158.0
 2026-10-14,François Ruffin,google_trends,interest,0.0
 2026-10-14,François Ruffin,wikipedia,views,1068.0
 2026-10-14,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-10-14,Gabriel Attal,wikipedia,views,2459.0
-2026-10-14,Jean-Luc Mélenchon,google_trends,interest,4.761904761904762
+2026-10-14,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-10-14,Jean-Luc Mélenchon,wikipedia,views,7101.0
 2026-10-14,Jordan Bardella,wikipedia,views,2532.0
 2026-10-14,Jérôme Guedj,google_trends,interest,0.0
 2026-10-14,Jérôme Guedj,wikipedia,views,500.0
-2026-10-14,Marine Le Pen,google_trends,interest,39.682539682539684
+2026-10-14,Marine Le Pen,google_trends,interest,41.269841269841265
 2026-10-14,Marine Le Pen,wikipedia,views,2794.0
-2026-10-14,Marine Tondelier,google_trends,interest,30.0
+2026-10-14,Marine Tondelier,google_trends,interest,27.272727272727273
 2026-10-14,Marine Tondelier,wikipedia,views,4806.0
 2026-10-14,Olivier Faure,google_trends,interest,0.0
 2026-10-14,Olivier Faure,wikipedia,views,622.0
@@ -6689,9 +6689,9 @@ date,candidate,source,metric,value
 2026-10-14,Éric Zemmour,wikipedia,views,5993.0
 2026-10-15,Bruno Retailleau,google_trends,interest,8.823529411764707
 2026-10-15,Bruno Retailleau,wikipedia,views,3901.0
-2026-10-15,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-10-15,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-10-15,Christine Lagarde,wikipedia,views,1096.0
-2026-10-15,David Lisnard,google_trends,interest,61.76470588235294
+2026-10-15,David Lisnard,google_trends,interest,64.70588235294119
 2026-10-15,David Lisnard,wikipedia,views,39603.0
 2026-10-15,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-15,François Hollande,wikipedia,views,1513.0
@@ -6704,9 +6704,9 @@ date,candidate,source,metric,value
 2026-10-15,Jordan Bardella,wikipedia,views,2584.0
 2026-10-15,Jérôme Guedj,google_trends,interest,0.0
 2026-10-15,Jérôme Guedj,wikipedia,views,424.0
-2026-10-15,Marine Le Pen,google_trends,interest,95.23809523809523
+2026-10-15,Marine Le Pen,google_trends,interest,96.82539682539682
 2026-10-15,Marine Le Pen,wikipedia,views,7133.0
-2026-10-15,Marine Tondelier,google_trends,interest,10.0
+2026-10-15,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-10-15,Marine Tondelier,wikipedia,views,3230.0
 2026-10-15,Olivier Faure,google_trends,interest,0.0
 2026-10-15,Olivier Faure,wikipedia,views,512.0
@@ -6723,7 +6723,7 @@ date,candidate,source,metric,value
 2026-10-15,Éric Zemmour,wikipedia,views,3750.0
 2026-10-16,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-10-16,Bruno Retailleau,wikipedia,views,2782.0
-2026-10-16,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-10-16,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-10-16,Christine Lagarde,wikipedia,views,635.0
 2026-10-16,David Lisnard,google_trends,interest,50.0
 2026-10-16,David Lisnard,wikipedia,views,24431.0
@@ -6740,13 +6740,13 @@ date,candidate,source,metric,value
 2026-10-16,Jérôme Guedj,wikipedia,views,405.0
 2026-10-16,Marine Le Pen,google_trends,interest,42.857142857142854
 2026-10-16,Marine Le Pen,wikipedia,views,5294.0
-2026-10-16,Marine Tondelier,google_trends,interest,10.0
+2026-10-16,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-16,Marine Tondelier,wikipedia,views,1361.0
 2026-10-16,Olivier Faure,google_trends,interest,10.0
 2026-10-16,Olivier Faure,wikipedia,views,559.0
 2026-10-16,Raphaël Glucksmann,gdelt,articles,22.0
 2026-10-16,Raphaël Glucksmann,gdelt,articles_share,1.4638560630256574
-2026-10-16,Raphaël Glucksmann,google_trends,interest,85.71428571428571
+2026-10-16,Raphaël Glucksmann,google_trends,interest,84.12698412698413
 2026-10-16,Raphaël Glucksmann,wikipedia,views,17836.0
 2026-10-16,Ségolène Royal,wikipedia,views,1202.0
 2026-10-16,Teddy Riner,google_trends,interest,0.0
@@ -6759,13 +6759,13 @@ date,candidate,source,metric,value
 2026-10-17,Bruno Retailleau,wikipedia,views,2370.0
 2026-10-17,Christine Lagarde,google_trends,interest,0.0
 2026-10-17,Christine Lagarde,wikipedia,views,618.0
-2026-10-17,David Lisnard,google_trends,interest,73.52941176470588
+2026-10-17,David Lisnard,google_trends,interest,76.47058823529412
 2026-10-17,David Lisnard,wikipedia,views,21433.0
 2026-10-17,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-17,François Hollande,wikipedia,views,1396.0
 2026-10-17,François Ruffin,google_trends,interest,0.0
 2026-10-17,François Ruffin,wikipedia,views,1770.0
-2026-10-17,Gabriel Attal,google_trends,interest,5.882352941176471
+2026-10-17,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-10-17,Gabriel Attal,wikipedia,views,2624.0
 2026-10-17,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-10-17,Jean-Luc Mélenchon,wikipedia,views,8660.0
@@ -6774,7 +6774,7 @@ date,candidate,source,metric,value
 2026-10-17,Jérôme Guedj,wikipedia,views,342.0
 2026-10-17,Marine Le Pen,google_trends,interest,100.0
 2026-10-17,Marine Le Pen,wikipedia,views,3382.0
-2026-10-17,Marine Tondelier,google_trends,interest,10.0
+2026-10-17,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-17,Marine Tondelier,wikipedia,views,4018.0
 2026-10-17,Olivier Faure,google_trends,interest,0.0
 2026-10-17,Olivier Faure,wikipedia,views,509.0
@@ -6785,7 +6785,7 @@ date,candidate,source,metric,value
 2026-10-17,Ségolène Royal,wikipedia,views,1812.0
 2026-10-17,Teddy Riner,google_trends,interest,0.0
 2026-10-17,Teddy Riner,wikipedia,views,495.0
-2026-10-17,Édouard Philippe,google_trends,interest,42.857142857142854
+2026-10-17,Édouard Philippe,google_trends,interest,44.44444444444444
 2026-10-17,Édouard Philippe,wikipedia,views,2530.0
 2026-10-17,Éric Zemmour,google_trends,interest,0.0
 2026-10-17,Éric Zemmour,wikipedia,views,3586.0
@@ -6793,9 +6793,9 @@ date,candidate,source,metric,value
 2026-10-18,Bruno Retailleau,wikipedia,views,8910.0
 2026-10-18,Christine Lagarde,google_trends,interest,0.0
 2026-10-18,Christine Lagarde,wikipedia,views,588.0
-2026-10-18,David Lisnard,google_trends,interest,91.1764705882353
+2026-10-18,David Lisnard,google_trends,interest,94.11764705882354
 2026-10-18,David Lisnard,wikipedia,views,34158.0
-2026-10-18,François Hollande,google_trends,interest,5.882352941176471
+2026-10-18,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-18,François Hollande,wikipedia,views,1753.0
 2026-10-18,François Ruffin,google_trends,interest,0.0
 2026-10-18,François Ruffin,wikipedia,views,2260.0
@@ -6808,7 +6808,7 @@ date,candidate,source,metric,value
 2026-10-18,Jérôme Guedj,wikipedia,views,393.0
 2026-10-18,Marine Le Pen,google_trends,interest,69.84126984126983
 2026-10-18,Marine Le Pen,wikipedia,views,6180.0
-2026-10-18,Marine Tondelier,google_trends,interest,20.0
+2026-10-18,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-10-18,Marine Tondelier,wikipedia,views,9160.0
 2026-10-18,Olivier Faure,google_trends,interest,0.0
 2026-10-18,Olivier Faure,wikipedia,views,456.0
@@ -6819,11 +6819,11 @@ date,candidate,source,metric,value
 2026-10-18,Ségolène Royal,wikipedia,views,1326.0
 2026-10-18,Teddy Riner,google_trends,interest,0.0
 2026-10-18,Teddy Riner,wikipedia,views,604.0
-2026-10-18,Édouard Philippe,google_trends,interest,17.46031746031746
+2026-10-18,Édouard Philippe,google_trends,interest,15.873015873015872
 2026-10-18,Édouard Philippe,wikipedia,views,5887.0
 2026-10-18,Éric Zemmour,google_trends,interest,0.0
 2026-10-18,Éric Zemmour,wikipedia,views,16618.0
-2026-10-19,Bruno Retailleau,google_trends,interest,11.764705882352942
+2026-10-19,Bruno Retailleau,google_trends,interest,8.823529411764707
 2026-10-19,Bruno Retailleau,wikipedia,views,6874.0
 2026-10-19,Christine Lagarde,google_trends,interest,0.0
 2026-10-19,Christine Lagarde,wikipedia,views,490.0
@@ -6840,15 +6840,15 @@ date,candidate,source,metric,value
 2026-10-19,Jordan Bardella,wikipedia,views,5150.0
 2026-10-19,Jérôme Guedj,google_trends,interest,0.0
 2026-10-19,Jérôme Guedj,wikipedia,views,2494.0
-2026-10-19,Marine Le Pen,google_trends,interest,49.2063492063492
+2026-10-19,Marine Le Pen,google_trends,interest,47.61904761904761
 2026-10-19,Marine Le Pen,wikipedia,views,5025.0
-2026-10-19,Marine Tondelier,google_trends,interest,10.0
+2026-10-19,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-19,Marine Tondelier,wikipedia,views,2296.0
 2026-10-19,Olivier Faure,google_trends,interest,0.0
 2026-10-19,Olivier Faure,wikipedia,views,461.0
 2026-10-19,Raphaël Glucksmann,gdelt,articles,28.0
 2026-10-19,Raphaël Glucksmann,gdelt,articles_share,1.9170597780318643
-2026-10-19,Raphaël Glucksmann,google_trends,interest,7.936507936507936
+2026-10-19,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-10-19,Raphaël Glucksmann,wikipedia,views,12025.0
 2026-10-19,Ségolène Royal,wikipedia,views,958.0
 2026-10-19,Teddy Riner,google_trends,interest,0.0
@@ -6876,7 +6876,7 @@ date,candidate,source,metric,value
 2026-10-20,Jérôme Guedj,wikipedia,views,1340.0
 2026-10-20,Marine Le Pen,google_trends,interest,34.92063492063492
 2026-10-20,Marine Le Pen,wikipedia,views,4624.0
-2026-10-20,Marine Tondelier,google_trends,interest,10.0
+2026-10-20,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-20,Marine Tondelier,wikipedia,views,3223.0
 2026-10-20,Olivier Faure,google_trends,interest,0.0
 2026-10-20,Olivier Faure,wikipedia,views,1517.0
@@ -6895,9 +6895,9 @@ date,candidate,source,metric,value
 2026-10-21,Bruno Retailleau,wikipedia,views,3335.0
 2026-10-21,Christine Lagarde,google_trends,interest,0.0
 2026-10-21,Christine Lagarde,wikipedia,views,503.0
-2026-10-21,David Lisnard,google_trends,interest,73.52941176470588
+2026-10-21,David Lisnard,google_trends,interest,76.47058823529412
 2026-10-21,David Lisnard,wikipedia,views,36181.0
-2026-10-21,François Hollande,google_trends,interest,2.9411764705882355
+2026-10-21,François Hollande,google_trends,interest,5.882352941176471
 2026-10-21,François Hollande,wikipedia,views,1714.0
 2026-10-21,François Ruffin,google_trends,interest,0.0
 2026-10-21,François Ruffin,wikipedia,views,1392.0
@@ -6921,23 +6921,23 @@ date,candidate,source,metric,value
 2026-10-21,Ségolène Royal,wikipedia,views,856.0
 2026-10-21,Teddy Riner,google_trends,interest,0.0
 2026-10-21,Teddy Riner,wikipedia,views,363.0
-2026-10-21,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-10-21,Édouard Philippe,google_trends,interest,0.0
 2026-10-21,Édouard Philippe,wikipedia,views,3034.0
 2026-10-21,Éric Zemmour,google_trends,interest,0.0
 2026-10-21,Éric Zemmour,wikipedia,views,8091.0
-2026-10-22,Bruno Retailleau,google_trends,interest,14.705882352941178
+2026-10-22,Bruno Retailleau,google_trends,interest,17.647058823529413
 2026-10-22,Bruno Retailleau,wikipedia,views,10172.0
 2026-10-22,Christine Lagarde,google_trends,interest,0.0
 2026-10-22,Christine Lagarde,wikipedia,views,583.0
-2026-10-22,David Lisnard,google_trends,interest,47.05882352941177
+2026-10-22,David Lisnard,google_trends,interest,50.0
 2026-10-22,David Lisnard,wikipedia,views,25540.0
 2026-10-22,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-22,François Hollande,wikipedia,views,1674.0
 2026-10-22,François Ruffin,google_trends,interest,0.0
 2026-10-22,François Ruffin,wikipedia,views,1502.0
-2026-10-22,Gabriel Attal,google_trends,interest,5.882352941176471
+2026-10-22,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-10-22,Gabriel Attal,wikipedia,views,3023.0
-2026-10-22,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
+2026-10-22,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-10-22,Jean-Luc Mélenchon,wikipedia,views,9386.0
 2026-10-22,Jordan Bardella,wikipedia,views,3533.0
 2026-10-22,Jérôme Guedj,google_trends,interest,0.0
@@ -6955,13 +6955,13 @@ date,candidate,source,metric,value
 2026-10-22,Ségolène Royal,wikipedia,views,816.0
 2026-10-22,Teddy Riner,google_trends,interest,0.0
 2026-10-22,Teddy Riner,wikipedia,views,426.0
-2026-10-22,Édouard Philippe,google_trends,interest,3.1746031746031744
+2026-10-22,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-10-22,Édouard Philippe,wikipedia,views,2763.0
 2026-10-22,Éric Zemmour,google_trends,interest,0.0
 2026-10-22,Éric Zemmour,wikipedia,views,15038.0
 2026-10-23,Bruno Retailleau,google_trends,interest,20.58823529411765
 2026-10-23,Bruno Retailleau,wikipedia,views,10686.0
-2026-10-23,Christine Lagarde,google_trends,interest,0.0
+2026-10-23,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-10-23,Christine Lagarde,wikipedia,views,624.0
 2026-10-23,David Lisnard,google_trends,interest,44.117647058823536
 2026-10-23,David Lisnard,wikipedia,views,22565.0
@@ -6971,14 +6971,14 @@ date,candidate,source,metric,value
 2026-10-23,François Ruffin,wikipedia,views,1542.0
 2026-10-23,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-10-23,Gabriel Attal,wikipedia,views,2839.0
-2026-10-23,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
+2026-10-23,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-10-23,Jean-Luc Mélenchon,wikipedia,views,8177.0
 2026-10-23,Jordan Bardella,wikipedia,views,3568.0
 2026-10-23,Jérôme Guedj,google_trends,interest,0.0
 2026-10-23,Jérôme Guedj,wikipedia,views,328.0
 2026-10-23,Marine Le Pen,google_trends,interest,30.158730158730158
 2026-10-23,Marine Le Pen,wikipedia,views,3875.0
-2026-10-23,Marine Tondelier,google_trends,interest,10.0
+2026-10-23,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-23,Marine Tondelier,wikipedia,views,3464.0
 2026-10-23,Olivier Faure,google_trends,interest,0.0
 2026-10-23,Olivier Faure,wikipedia,views,811.0
@@ -6993,11 +6993,11 @@ date,candidate,source,metric,value
 2026-10-23,Édouard Philippe,wikipedia,views,2377.0
 2026-10-23,Éric Zemmour,google_trends,interest,0.0
 2026-10-23,Éric Zemmour,wikipedia,views,11236.0
-2026-10-24,Bruno Retailleau,google_trends,interest,14.705882352941178
+2026-10-24,Bruno Retailleau,google_trends,interest,11.764705882352942
 2026-10-24,Bruno Retailleau,wikipedia,views,5887.0
 2026-10-24,Christine Lagarde,google_trends,interest,0.0
 2026-10-24,Christine Lagarde,wikipedia,views,475.0
-2026-10-24,David Lisnard,google_trends,interest,35.294117647058826
+2026-10-24,David Lisnard,google_trends,interest,38.23529411764706
 2026-10-24,David Lisnard,wikipedia,views,18477.0
 2026-10-24,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-24,François Hollande,wikipedia,views,1456.0
@@ -7012,18 +7012,18 @@ date,candidate,source,metric,value
 2026-10-24,Jérôme Guedj,wikipedia,views,294.0
 2026-10-24,Marine Le Pen,google_trends,interest,41.269841269841265
 2026-10-24,Marine Le Pen,wikipedia,views,5212.0
-2026-10-24,Marine Tondelier,google_trends,interest,10.0
+2026-10-24,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-24,Marine Tondelier,wikipedia,views,3604.0
 2026-10-24,Olivier Faure,google_trends,interest,10.0
 2026-10-24,Olivier Faure,wikipedia,views,2012.0
 2026-10-24,Raphaël Glucksmann,gdelt,articles,2.0
 2026-10-24,Raphaël Glucksmann,gdelt,articles_share,0.2576555917704804
-2026-10-24,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-10-24,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-10-24,Raphaël Glucksmann,wikipedia,views,7576.0
 2026-10-24,Ségolène Royal,wikipedia,views,841.0
 2026-10-24,Teddy Riner,google_trends,interest,0.0
 2026-10-24,Teddy Riner,wikipedia,views,551.0
-2026-10-24,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-10-24,Édouard Philippe,google_trends,interest,0.0
 2026-10-24,Édouard Philippe,wikipedia,views,2620.0
 2026-10-24,Éric Zemmour,google_trends,interest,0.0
 2026-10-24,Éric Zemmour,wikipedia,views,8387.0
@@ -7046,26 +7046,26 @@ date,candidate,source,metric,value
 2026-10-25,Jérôme Guedj,wikipedia,views,464.0
 2026-10-25,Marine Le Pen,google_trends,interest,93.65079365079364
 2026-10-25,Marine Le Pen,wikipedia,views,13904.0
-2026-10-25,Marine Tondelier,google_trends,interest,0.0
+2026-10-25,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-25,Marine Tondelier,wikipedia,views,1984.0
 2026-10-25,Olivier Faure,google_trends,interest,0.0
 2026-10-25,Olivier Faure,wikipedia,views,1697.0
 2026-10-25,Raphaël Glucksmann,gdelt,articles,2.0
 2026-10-25,Raphaël Glucksmann,gdelt,articles_share,0.62672348959639
-2026-10-25,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-10-25,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-10-25,Raphaël Glucksmann,wikipedia,views,8309.0
 2026-10-25,Ségolène Royal,wikipedia,views,1728.0
 2026-10-25,Teddy Riner,google_trends,interest,0.0
 2026-10-25,Teddy Riner,wikipedia,views,834.0
-2026-10-25,Édouard Philippe,google_trends,interest,3.1746031746031744
+2026-10-25,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-10-25,Édouard Philippe,wikipedia,views,2576.0
 2026-10-25,Éric Zemmour,google_trends,interest,0.0
 2026-10-25,Éric Zemmour,wikipedia,views,7729.0
 2026-10-26,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-10-26,Bruno Retailleau,wikipedia,views,3315.0
-2026-10-26,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-10-26,Christine Lagarde,google_trends,interest,0.0
 2026-10-26,Christine Lagarde,wikipedia,views,532.0
-2026-10-26,David Lisnard,google_trends,interest,29.411764705882355
+2026-10-26,David Lisnard,google_trends,interest,32.352941176470594
 2026-10-26,David Lisnard,wikipedia,views,16107.0
 2026-10-26,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-26,François Hollande,wikipedia,views,1373.0
@@ -7073,14 +7073,14 @@ date,candidate,source,metric,value
 2026-10-26,François Ruffin,wikipedia,views,2721.0
 2026-10-26,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-10-26,Gabriel Attal,wikipedia,views,2240.0
-2026-10-26,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
+2026-10-26,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-10-26,Jean-Luc Mélenchon,wikipedia,views,13269.0
 2026-10-26,Jordan Bardella,wikipedia,views,5106.0
 2026-10-26,Jérôme Guedj,google_trends,interest,0.0
 2026-10-26,Jérôme Guedj,wikipedia,views,563.0
 2026-10-26,Marine Le Pen,google_trends,interest,36.507936507936506
 2026-10-26,Marine Le Pen,wikipedia,views,5712.0
-2026-10-26,Marine Tondelier,google_trends,interest,10.0
+2026-10-26,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-26,Marine Tondelier,wikipedia,views,3610.0
 2026-10-26,Olivier Faure,google_trends,interest,0.0
 2026-10-26,Olivier Faure,wikipedia,views,624.0
@@ -7099,7 +7099,7 @@ date,candidate,source,metric,value
 2026-10-27,Bruno Retailleau,wikipedia,views,2804.0
 2026-10-27,Christine Lagarde,google_trends,interest,0.0
 2026-10-27,Christine Lagarde,wikipedia,views,462.0
-2026-10-27,David Lisnard,google_trends,interest,58.82352941176471
+2026-10-27,David Lisnard,google_trends,interest,61.76470588235294
 2026-10-27,David Lisnard,wikipedia,views,39185.0
 2026-10-27,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-27,François Hollande,wikipedia,views,1466.0
@@ -7112,9 +7112,9 @@ date,candidate,source,metric,value
 2026-10-27,Jordan Bardella,wikipedia,views,3412.0
 2026-10-27,Jérôme Guedj,google_trends,interest,0.0
 2026-10-27,Jérôme Guedj,wikipedia,views,265.0
-2026-10-27,Marine Le Pen,google_trends,interest,44.44444444444444
+2026-10-27,Marine Le Pen,google_trends,interest,46.03174603174603
 2026-10-27,Marine Le Pen,wikipedia,views,4656.0
-2026-10-27,Marine Tondelier,google_trends,interest,10.0
+2026-10-27,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-27,Marine Tondelier,wikipedia,views,2154.0
 2026-10-27,Olivier Faure,google_trends,interest,0.0
 2026-10-27,Olivier Faure,wikipedia,views,375.0
@@ -7133,7 +7133,7 @@ date,candidate,source,metric,value
 2026-10-28,Bruno Retailleau,wikipedia,views,3002.0
 2026-10-28,Christine Lagarde,google_trends,interest,0.0
 2026-10-28,Christine Lagarde,wikipedia,views,505.0
-2026-10-28,David Lisnard,google_trends,interest,50.0
+2026-10-28,David Lisnard,google_trends,interest,52.94117647058824
 2026-10-28,David Lisnard,wikipedia,views,28370.0
 2026-10-28,François Hollande,google_trends,interest,2.9411764705882355
 2026-10-28,François Hollande,wikipedia,views,1294.0
@@ -7157,7 +7157,7 @@ date,candidate,source,metric,value
 2026-10-28,Ségolène Royal,wikipedia,views,814.0
 2026-10-28,Teddy Riner,google_trends,interest,0.0
 2026-10-28,Teddy Riner,wikipedia,views,720.0
-2026-10-28,Édouard Philippe,google_trends,interest,6.349206349206349
+2026-10-28,Édouard Philippe,google_trends,interest,4.761904761904762
 2026-10-28,Édouard Philippe,wikipedia,views,2103.0
 2026-10-28,Éric Zemmour,google_trends,interest,0.0
 2026-10-28,Éric Zemmour,wikipedia,views,6461.0
@@ -7171,7 +7171,7 @@ date,candidate,source,metric,value
 2026-10-29,François Hollande,wikipedia,views,1255.0
 2026-10-29,François Ruffin,google_trends,interest,0.0
 2026-10-29,François Ruffin,wikipedia,views,2101.0
-2026-10-29,Gabriel Attal,google_trends,interest,8.823529411764707
+2026-10-29,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-10-29,Gabriel Attal,wikipedia,views,2946.0
 2026-10-29,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-10-29,Jean-Luc Mélenchon,wikipedia,views,8947.0
@@ -7189,7 +7189,7 @@ date,candidate,source,metric,value
 2026-10-29,Ségolène Royal,wikipedia,views,780.0
 2026-10-29,Teddy Riner,google_trends,interest,0.0
 2026-10-29,Teddy Riner,wikipedia,views,716.0
-2026-10-29,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-10-29,Édouard Philippe,google_trends,interest,0.0
 2026-10-29,Édouard Philippe,wikipedia,views,1943.0
 2026-10-29,Éric Zemmour,google_trends,interest,0.0
 2026-10-29,Éric Zemmour,wikipedia,views,5857.0
@@ -7212,7 +7212,7 @@ date,candidate,source,metric,value
 2026-10-30,Jérôme Guedj,wikipedia,views,240.0
 2026-10-30,Marine Le Pen,google_trends,interest,26.984126984126984
 2026-10-30,Marine Le Pen,wikipedia,views,2761.0
-2026-10-30,Marine Tondelier,google_trends,interest,10.0
+2026-10-30,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-30,Marine Tondelier,wikipedia,views,2689.0
 2026-10-30,Olivier Faure,google_trends,interest,0.0
 2026-10-30,Olivier Faure,wikipedia,views,337.0
@@ -7227,7 +7227,7 @@ date,candidate,source,metric,value
 2026-10-30,Éric Zemmour,wikipedia,views,5561.0
 2026-10-31,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-10-31,Bruno Retailleau,wikipedia,views,1888.0
-2026-10-31,Christine Lagarde,google_trends,interest,49.2063492063492
+2026-10-31,Christine Lagarde,google_trends,interest,50.79365079365079
 2026-10-31,Christine Lagarde,wikipedia,views,15480.0
 2026-10-31,David Lisnard,google_trends,interest,32.352941176470594
 2026-10-31,David Lisnard,wikipedia,views,14373.0
@@ -7244,7 +7244,7 @@ date,candidate,source,metric,value
 2026-10-31,Jérôme Guedj,wikipedia,views,217.0
 2026-10-31,Marine Le Pen,google_trends,interest,25.396825396825395
 2026-10-31,Marine Le Pen,wikipedia,views,2347.0
-2026-10-31,Marine Tondelier,google_trends,interest,0.0
+2026-10-31,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-10-31,Marine Tondelier,wikipedia,views,1714.0
 2026-10-31,Olivier Faure,google_trends,interest,0.0
 2026-10-31,Olivier Faure,wikipedia,views,245.0
@@ -7259,9 +7259,9 @@ date,candidate,source,metric,value
 2026-10-31,Éric Zemmour,wikipedia,views,5209.0
 2026-11-01,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-01,Bruno Retailleau,wikipedia,views,2087.0
-2026-11-01,Christine Lagarde,google_trends,interest,61.9047619047619
+2026-11-01,Christine Lagarde,google_trends,interest,63.49206349206349
 2026-11-01,Christine Lagarde,wikipedia,views,25449.0
-2026-11-01,David Lisnard,google_trends,interest,29.411764705882355
+2026-11-01,David Lisnard,google_trends,interest,32.352941176470594
 2026-11-01,David Lisnard,wikipedia,views,16062.0
 2026-11-01,François Hollande,google_trends,interest,2.9411764705882355
 2026-11-01,François Hollande,wikipedia,views,1297.0
@@ -7274,7 +7274,7 @@ date,candidate,source,metric,value
 2026-11-01,Jordan Bardella,wikipedia,views,2373.0
 2026-11-01,Jérôme Guedj,google_trends,interest,0.0
 2026-11-01,Jérôme Guedj,wikipedia,views,197.0
-2026-11-01,Marine Le Pen,google_trends,interest,22.22222222222222
+2026-11-01,Marine Le Pen,google_trends,interest,20.634920634920633
 2026-11-01,Marine Le Pen,wikipedia,views,2912.0
 2026-11-01,Marine Tondelier,google_trends,interest,0.0
 2026-11-01,Marine Tondelier,wikipedia,views,1455.0
@@ -7312,18 +7312,18 @@ date,candidate,source,metric,value
 2026-11-02,Marine Tondelier,wikipedia,views,1463.0
 2026-11-02,Olivier Faure,google_trends,interest,0.0
 2026-11-02,Olivier Faure,wikipedia,views,268.0
-2026-11-02,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-11-02,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-02,Raphaël Glucksmann,wikipedia,views,5402.0
 2026-11-02,Ségolène Royal,wikipedia,views,711.0
 2026-11-02,Teddy Riner,google_trends,interest,0.0
 2026-11-02,Teddy Riner,wikipedia,views,443.0
-2026-11-02,Édouard Philippe,google_trends,interest,3.1746031746031744
+2026-11-02,Édouard Philippe,google_trends,interest,4.761904761904762
 2026-11-02,Édouard Philippe,wikipedia,views,4041.0
 2026-11-02,Éric Zemmour,google_trends,interest,0.0
 2026-11-02,Éric Zemmour,wikipedia,views,3947.0
 2026-11-03,Bruno Retailleau,google_trends,interest,14.705882352941178
 2026-11-03,Bruno Retailleau,wikipedia,views,9380.0
-2026-11-03,Christine Lagarde,google_trends,interest,28.57142857142857
+2026-11-03,Christine Lagarde,google_trends,interest,26.984126984126984
 2026-11-03,Christine Lagarde,wikipedia,views,9914.0
 2026-11-03,David Lisnard,google_trends,interest,41.1764705882353
 2026-11-03,David Lisnard,wikipedia,views,24634.0
@@ -7340,7 +7340,7 @@ date,candidate,source,metric,value
 2026-11-03,Jérôme Guedj,wikipedia,views,684.0
 2026-11-03,Marine Le Pen,google_trends,interest,17.46031746031746
 2026-11-03,Marine Le Pen,wikipedia,views,2402.0
-2026-11-03,Marine Tondelier,google_trends,interest,10.0
+2026-11-03,Marine Tondelier,google_trends,interest,0.0
 2026-11-03,Marine Tondelier,wikipedia,views,1942.0
 2026-11-03,Olivier Faure,google_trends,interest,0.0
 2026-11-03,Olivier Faure,wikipedia,views,393.0
@@ -7349,15 +7349,15 @@ date,candidate,source,metric,value
 2026-11-03,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-03,Raphaël Glucksmann,wikipedia,views,4097.0
 2026-11-03,Ségolène Royal,wikipedia,views,1070.0
-2026-11-03,Teddy Riner,google_trends,interest,10.0
+2026-11-03,Teddy Riner,google_trends,interest,9.090909090909092
 2026-11-03,Teddy Riner,wikipedia,views,685.0
-2026-11-03,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-11-03,Édouard Philippe,google_trends,interest,3.1746031746031744
 2026-11-03,Édouard Philippe,wikipedia,views,2714.0
 2026-11-03,Éric Zemmour,google_trends,interest,0.0
 2026-11-03,Éric Zemmour,wikipedia,views,4664.0
 2026-11-04,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-11-04,Bruno Retailleau,wikipedia,views,3837.0
-2026-11-04,Christine Lagarde,google_trends,interest,23.809523809523807
+2026-11-04,Christine Lagarde,google_trends,interest,22.22222222222222
 2026-11-04,Christine Lagarde,wikipedia,views,9044.0
 2026-11-04,David Lisnard,google_trends,interest,38.23529411764706
 2026-11-04,David Lisnard,wikipedia,views,21842.0
@@ -7365,7 +7365,7 @@ date,candidate,source,metric,value
 2026-11-04,François Hollande,wikipedia,views,1022.0
 2026-11-04,François Ruffin,google_trends,interest,0.0
 2026-11-04,François Ruffin,wikipedia,views,1347.0
-2026-11-04,Gabriel Attal,google_trends,interest,8.823529411764707
+2026-11-04,Gabriel Attal,google_trends,interest,11.764705882352942
 2026-11-04,Gabriel Attal,wikipedia,views,2531.0
 2026-11-04,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-11-04,Jean-Luc Mélenchon,wikipedia,views,5928.0
@@ -7383,32 +7383,32 @@ date,candidate,source,metric,value
 2026-11-04,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-04,Raphaël Glucksmann,wikipedia,views,4069.0
 2026-11-04,Ségolène Royal,wikipedia,views,769.0
-2026-11-04,Teddy Riner,google_trends,interest,10.0
+2026-11-04,Teddy Riner,google_trends,interest,9.090909090909092
 2026-11-04,Teddy Riner,wikipedia,views,618.0
-2026-11-04,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-11-04,Édouard Philippe,google_trends,interest,0.0
 2026-11-04,Édouard Philippe,wikipedia,views,2999.0
 2026-11-04,Éric Zemmour,google_trends,interest,0.0
 2026-11-04,Éric Zemmour,wikipedia,views,4293.0
 2026-11-05,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-11-05,Bruno Retailleau,wikipedia,views,2470.0
-2026-11-05,Christine Lagarde,google_trends,interest,17.46031746031746
+2026-11-05,Christine Lagarde,google_trends,interest,19.047619047619047
 2026-11-05,Christine Lagarde,wikipedia,views,6526.0
 2026-11-05,David Lisnard,google_trends,interest,38.23529411764706
 2026-11-05,David Lisnard,wikipedia,views,21280.0
 2026-11-05,François Hollande,google_trends,interest,2.9411764705882355
 2026-11-05,François Hollande,wikipedia,views,1158.0
-2026-11-05,François Ruffin,google_trends,interest,10.0
+2026-11-05,François Ruffin,google_trends,interest,9.090909090909092
 2026-11-05,François Ruffin,wikipedia,views,8031.0
 2026-11-05,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-11-05,Gabriel Attal,wikipedia,views,1809.0
-2026-11-05,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
+2026-11-05,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-11-05,Jean-Luc Mélenchon,wikipedia,views,6549.0
 2026-11-05,Jordan Bardella,wikipedia,views,2598.0
 2026-11-05,Jérôme Guedj,google_trends,interest,0.0
 2026-11-05,Jérôme Guedj,wikipedia,views,467.0
-2026-11-05,Marine Le Pen,google_trends,interest,15.873015873015872
+2026-11-05,Marine Le Pen,google_trends,interest,17.46031746031746
 2026-11-05,Marine Le Pen,wikipedia,views,2619.0
-2026-11-05,Marine Tondelier,google_trends,interest,10.0
+2026-11-05,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-05,Marine Tondelier,wikipedia,views,3235.0
 2026-11-05,Olivier Faure,google_trends,interest,0.0
 2026-11-05,Olivier Faure,wikipedia,views,452.0
@@ -7417,15 +7417,15 @@ date,candidate,source,metric,value
 2026-11-05,Raphaël Glucksmann,google_trends,interest,9.523809523809524
 2026-11-05,Raphaël Glucksmann,wikipedia,views,11665.0
 2026-11-05,Ségolène Royal,wikipedia,views,819.0
-2026-11-05,Teddy Riner,google_trends,interest,0.0
+2026-11-05,Teddy Riner,google_trends,interest,9.090909090909092
 2026-11-05,Teddy Riner,wikipedia,views,494.0
-2026-11-05,Édouard Philippe,google_trends,interest,3.1746031746031744
+2026-11-05,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-05,Édouard Philippe,wikipedia,views,2545.0
 2026-11-05,Éric Zemmour,google_trends,interest,0.0
 2026-11-05,Éric Zemmour,wikipedia,views,3536.0
-2026-11-06,Bruno Retailleau,google_trends,interest,2.9411764705882355
+2026-11-06,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-11-06,Bruno Retailleau,wikipedia,views,1921.0
-2026-11-06,Christine Lagarde,google_trends,interest,19.047619047619047
+2026-11-06,Christine Lagarde,google_trends,interest,17.46031746031746
 2026-11-06,Christine Lagarde,wikipedia,views,6290.0
 2026-11-06,David Lisnard,google_trends,interest,35.294117647058826
 2026-11-06,David Lisnard,wikipedia,views,16078.0
@@ -7469,25 +7469,25 @@ date,candidate,source,metric,value
 2026-11-07,François Ruffin,wikipedia,views,2217.0
 2026-11-07,Gabriel Attal,google_trends,interest,11.764705882352942
 2026-11-07,Gabriel Attal,wikipedia,views,3566.0
-2026-11-07,Jean-Luc Mélenchon,google_trends,interest,6.349206349206349
+2026-11-07,Jean-Luc Mélenchon,google_trends,interest,7.936507936507936
 2026-11-07,Jean-Luc Mélenchon,wikipedia,views,20122.0
 2026-11-07,Jordan Bardella,wikipedia,views,4684.0
 2026-11-07,Jérôme Guedj,google_trends,interest,0.0
 2026-11-07,Jérôme Guedj,wikipedia,views,258.0
 2026-11-07,Marine Le Pen,google_trends,interest,25.396825396825395
 2026-11-07,Marine Le Pen,wikipedia,views,2608.0
-2026-11-07,Marine Tondelier,google_trends,interest,0.0
+2026-11-07,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-07,Marine Tondelier,wikipedia,views,1286.0
 2026-11-07,Olivier Faure,google_trends,interest,0.0
 2026-11-07,Olivier Faure,wikipedia,views,322.0
 2026-11-07,Raphaël Glucksmann,gdelt,articles,4.0
 2026-11-07,Raphaël Glucksmann,gdelt,articles_share,1.3394950103810863
-2026-11-07,Raphaël Glucksmann,google_trends,interest,6.349206349206349
+2026-11-07,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-07,Raphaël Glucksmann,wikipedia,views,7739.0
 2026-11-07,Ségolène Royal,wikipedia,views,653.0
 2026-11-07,Teddy Riner,google_trends,interest,0.0
 2026-11-07,Teddy Riner,wikipedia,views,534.0
-2026-11-07,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-11-07,Édouard Philippe,google_trends,interest,0.0
 2026-11-07,Édouard Philippe,wikipedia,views,2443.0
 2026-11-07,Éric Zemmour,google_trends,interest,0.0
 2026-11-07,Éric Zemmour,wikipedia,views,4389.0
@@ -7521,7 +7521,7 @@ date,candidate,source,metric,value
 2026-11-08,Ségolène Royal,wikipedia,views,906.0
 2026-11-08,Teddy Riner,google_trends,interest,0.0
 2026-11-08,Teddy Riner,wikipedia,views,497.0
-2026-11-08,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-11-08,Édouard Philippe,google_trends,interest,0.0
 2026-11-08,Édouard Philippe,wikipedia,views,2401.0
 2026-11-08,Éric Zemmour,google_trends,interest,0.0
 2026-11-08,Éric Zemmour,wikipedia,views,5360.0
@@ -7531,7 +7531,7 @@ date,candidate,source,metric,value
 2026-11-09,Christine Lagarde,wikipedia,views,17692.0
 2026-11-09,David Lisnard,google_trends,interest,52.94117647058824
 2026-11-09,David Lisnard,wikipedia,views,20410.0
-2026-11-09,François Hollande,google_trends,interest,5.882352941176471
+2026-11-09,François Hollande,google_trends,interest,2.9411764705882355
 2026-11-09,François Hollande,wikipedia,views,1475.0
 2026-11-09,François Ruffin,google_trends,interest,0.0
 2026-11-09,François Ruffin,wikipedia,views,2545.0
@@ -7544,18 +7544,18 @@ date,candidate,source,metric,value
 2026-11-09,Jérôme Guedj,wikipedia,views,248.0
 2026-11-09,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-11-09,Marine Le Pen,wikipedia,views,3446.0
-2026-11-09,Marine Tondelier,google_trends,interest,10.0
+2026-11-09,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-09,Marine Tondelier,wikipedia,views,6505.0
 2026-11-09,Olivier Faure,google_trends,interest,0.0
 2026-11-09,Olivier Faure,wikipedia,views,335.0
 2026-11-09,Raphaël Glucksmann,gdelt,articles,5.0
 2026-11-09,Raphaël Glucksmann,gdelt,articles_share,3.73301478273854
-2026-11-09,Raphaël Glucksmann,google_trends,interest,7.936507936507936
+2026-11-09,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-09,Raphaël Glucksmann,wikipedia,views,8640.0
 2026-11-09,Ségolène Royal,wikipedia,views,792.0
-2026-11-09,Teddy Riner,google_trends,interest,1000.0
+2026-11-09,Teddy Riner,google_trends,interest,909.0909090909091
 2026-11-09,Teddy Riner,wikipedia,views,125608.0
-2026-11-09,Édouard Philippe,google_trends,interest,3.1746031746031744
+2026-11-09,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-09,Édouard Philippe,wikipedia,views,2733.0
 2026-11-09,Éric Zemmour,google_trends,interest,0.0
 2026-11-09,Éric Zemmour,wikipedia,views,6460.0
@@ -7563,7 +7563,7 @@ date,candidate,source,metric,value
 2026-11-10,Bruno Retailleau,wikipedia,views,1702.0
 2026-11-10,Christine Lagarde,google_trends,interest,23.809523809523807
 2026-11-10,Christine Lagarde,wikipedia,views,9548.0
-2026-11-10,David Lisnard,google_trends,interest,38.23529411764706
+2026-11-10,David Lisnard,google_trends,interest,41.1764705882353
 2026-11-10,David Lisnard,wikipedia,views,18621.0
 2026-11-10,Dominique de Villepin,wikipedia,views,5585.0
 2026-11-10,Fabien Roussel,wikipedia,views,894.0
@@ -7573,14 +7573,14 @@ date,candidate,source,metric,value
 2026-11-10,François Ruffin,wikipedia,views,2407.0
 2026-11-10,Gabriel Attal,google_trends,interest,11.764705882352942
 2026-11-10,Gabriel Attal,wikipedia,views,3117.0
-2026-11-10,Jean-Luc Mélenchon,google_trends,interest,4.761904761904762
+2026-11-10,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-11-10,Jean-Luc Mélenchon,wikipedia,views,11423.0
 2026-11-10,Jordan Bardella,wikipedia,views,7401.0
 2026-11-10,Jérôme Guedj,google_trends,interest,0.0
 2026-11-10,Jérôme Guedj,wikipedia,views,230.0
 2026-11-10,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-11-10,Marine Le Pen,wikipedia,views,3445.0
-2026-11-10,Marine Tondelier,google_trends,interest,10.0
+2026-11-10,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-10,Marine Tondelier,wikipedia,views,2728.0
 2026-11-10,Nicolas Dupont-Aignan,wikipedia,views,963.0
 2026-11-10,Olivier Faure,google_trends,interest,0.0
@@ -7590,17 +7590,17 @@ date,candidate,source,metric,value
 2026-11-10,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-10,Raphaël Glucksmann,wikipedia,views,5948.0
 2026-11-10,Ségolène Royal,wikipedia,views,653.0
-2026-11-10,Teddy Riner,google_trends,interest,380.0
+2026-11-10,Teddy Riner,google_trends,interest,345.4545454545455
 2026-11-10,Teddy Riner,wikipedia,views,89958.0
 2026-11-10,Édouard Philippe,google_trends,interest,0.0
 2026-11-10,Édouard Philippe,wikipedia,views,2407.0
-2026-11-10,Éric Zemmour,google_trends,interest,10.0
+2026-11-10,Éric Zemmour,google_trends,interest,9.090909090909092
 2026-11-10,Éric Zemmour,wikipedia,views,18249.0
 2026-11-11,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-11,Bruno Retailleau,wikipedia,views,2157.0
 2026-11-11,Christine Lagarde,google_trends,interest,33.33333333333333
 2026-11-11,Christine Lagarde,wikipedia,views,14761.0
-2026-11-11,David Lisnard,google_trends,interest,32.352941176470594
+2026-11-11,David Lisnard,google_trends,interest,35.294117647058826
 2026-11-11,David Lisnard,wikipedia,views,18403.0
 2026-11-11,Dominique de Villepin,wikipedia,views,2875.0
 2026-11-11,Fabien Roussel,wikipedia,views,877.0
@@ -7615,7 +7615,7 @@ date,candidate,source,metric,value
 2026-11-11,Jordan Bardella,wikipedia,views,4806.0
 2026-11-11,Jérôme Guedj,google_trends,interest,0.0
 2026-11-11,Jérôme Guedj,wikipedia,views,181.0
-2026-11-11,Marine Le Pen,google_trends,interest,38.095238095238095
+2026-11-11,Marine Le Pen,google_trends,interest,36.507936507936506
 2026-11-11,Marine Le Pen,wikipedia,views,5166.0
 2026-11-11,Marine Tondelier,google_trends,interest,0.0
 2026-11-11,Marine Tondelier,wikipedia,views,1682.0
@@ -7627,9 +7627,9 @@ date,candidate,source,metric,value
 2026-11-11,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-11,Raphaël Glucksmann,wikipedia,views,5441.0
 2026-11-11,Ségolène Royal,wikipedia,views,709.0
-2026-11-11,Teddy Riner,google_trends,interest,200.0
+2026-11-11,Teddy Riner,google_trends,interest,190.90909090909093
 2026-11-11,Teddy Riner,wikipedia,views,48269.0
-2026-11-11,Édouard Philippe,google_trends,interest,0.0
+2026-11-11,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-11,Édouard Philippe,wikipedia,views,2576.0
 2026-11-11,Éric Zemmour,google_trends,interest,0.0
 2026-11-11,Éric Zemmour,wikipedia,views,17274.0
@@ -7652,9 +7652,9 @@ date,candidate,source,metric,value
 2026-11-12,Jordan Bardella,wikipedia,views,2918.0
 2026-11-12,Jérôme Guedj,google_trends,interest,0.0
 2026-11-12,Jérôme Guedj,wikipedia,views,495.0
-2026-11-12,Marine Le Pen,google_trends,interest,22.22222222222222
+2026-11-12,Marine Le Pen,google_trends,interest,20.634920634920633
 2026-11-12,Marine Le Pen,wikipedia,views,2813.0
-2026-11-12,Marine Tondelier,google_trends,interest,20.0
+2026-11-12,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-11-12,Marine Tondelier,wikipedia,views,10750.0
 2026-11-12,Nicolas Dupont-Aignan,wikipedia,views,937.0
 2026-11-12,Olivier Faure,google_trends,interest,0.0
@@ -7664,7 +7664,7 @@ date,candidate,source,metric,value
 2026-11-12,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-12,Raphaël Glucksmann,wikipedia,views,5095.0
 2026-11-12,Ségolène Royal,wikipedia,views,1632.0
-2026-11-12,Teddy Riner,google_trends,interest,120.0
+2026-11-12,Teddy Riner,google_trends,interest,109.0909090909091
 2026-11-12,Teddy Riner,wikipedia,views,25506.0
 2026-11-12,Édouard Philippe,google_trends,interest,0.0
 2026-11-12,Édouard Philippe,wikipedia,views,2819.0
@@ -7672,7 +7672,7 @@ date,candidate,source,metric,value
 2026-11-12,Éric Zemmour,wikipedia,views,9004.0
 2026-11-13,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-13,Bruno Retailleau,wikipedia,views,1975.0
-2026-11-13,Christine Lagarde,google_trends,interest,31.746031746031743
+2026-11-13,Christine Lagarde,google_trends,interest,33.33333333333333
 2026-11-13,Christine Lagarde,wikipedia,views,14106.0
 2026-11-13,David Lisnard,google_trends,interest,35.294117647058826
 2026-11-13,David Lisnard,wikipedia,views,17580.0
@@ -7691,7 +7691,7 @@ date,candidate,source,metric,value
 2026-11-13,Jérôme Guedj,wikipedia,views,388.0
 2026-11-13,Marine Le Pen,google_trends,interest,26.984126984126984
 2026-11-13,Marine Le Pen,wikipedia,views,3415.0
-2026-11-13,Marine Tondelier,google_trends,interest,40.0
+2026-11-13,Marine Tondelier,google_trends,interest,36.36363636363637
 2026-11-13,Marine Tondelier,wikipedia,views,7003.0
 2026-11-13,Nicolas Dupont-Aignan,wikipedia,views,750.0
 2026-11-13,Olivier Faure,google_trends,interest,0.0
@@ -7701,7 +7701,7 @@ date,candidate,source,metric,value
 2026-11-13,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-13,Raphaël Glucksmann,wikipedia,views,4274.0
 2026-11-13,Ségolène Royal,wikipedia,views,1346.0
-2026-11-13,Teddy Riner,google_trends,interest,160.0
+2026-11-13,Teddy Riner,google_trends,interest,154.54545454545456
 2026-11-13,Teddy Riner,wikipedia,views,38419.0
 2026-11-13,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-13,Édouard Philippe,wikipedia,views,2694.0
@@ -7728,27 +7728,27 @@ date,candidate,source,metric,value
 2026-11-14,Jérôme Guedj,wikipedia,views,260.0
 2026-11-14,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-11-14,Marine Le Pen,wikipedia,views,2792.0
-2026-11-14,Marine Tondelier,google_trends,interest,10.0
+2026-11-14,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-14,Marine Tondelier,wikipedia,views,2295.0
 2026-11-14,Nicolas Dupont-Aignan,wikipedia,views,822.0
 2026-11-14,Olivier Faure,google_trends,interest,0.0
 2026-11-14,Olivier Faure,wikipedia,views,230.0
 2026-11-14,Raphaël Glucksmann,gdelt,articles,3.0
 2026-11-14,Raphaël Glucksmann,gdelt,articles_share,8.46262341325811
-2026-11-14,Raphaël Glucksmann,google_trends,interest,6.349206349206349
+2026-11-14,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-14,Raphaël Glucksmann,wikipedia,views,5349.0
 2026-11-14,Ségolène Royal,wikipedia,views,1744.0
-2026-11-14,Teddy Riner,google_trends,interest,140.0
+2026-11-14,Teddy Riner,google_trends,interest,127.27272727272728
 2026-11-14,Teddy Riner,wikipedia,views,39176.0
-2026-11-14,Édouard Philippe,google_trends,interest,3.1746031746031744
+2026-11-14,Édouard Philippe,google_trends,interest,0.0
 2026-11-14,Édouard Philippe,wikipedia,views,2428.0
 2026-11-14,Éric Zemmour,google_trends,interest,0.0
 2026-11-14,Éric Zemmour,wikipedia,views,5056.0
-2026-11-15,Bruno Retailleau,google_trends,interest,5.882352941176471
+2026-11-15,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-15,Bruno Retailleau,wikipedia,views,1929.0
 2026-11-15,Christine Lagarde,google_trends,interest,22.22222222222222
 2026-11-15,Christine Lagarde,wikipedia,views,9927.0
-2026-11-15,David Lisnard,google_trends,interest,41.1764705882353
+2026-11-15,David Lisnard,google_trends,interest,44.117647058823536
 2026-11-15,David Lisnard,wikipedia,views,27283.0
 2026-11-15,Dominique de Villepin,wikipedia,views,4051.0
 2026-11-15,Fabien Roussel,wikipedia,views,689.0
@@ -7756,7 +7756,7 @@ date,candidate,source,metric,value
 2026-11-15,François Hollande,wikipedia,views,1538.0
 2026-11-15,François Ruffin,google_trends,interest,0.0
 2026-11-15,François Ruffin,wikipedia,views,1815.0
-2026-11-15,Gabriel Attal,google_trends,interest,8.823529411764707
+2026-11-15,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-11-15,Gabriel Attal,wikipedia,views,2804.0
 2026-11-15,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-11-15,Jean-Luc Mélenchon,wikipedia,views,9331.0
@@ -7765,7 +7765,7 @@ date,candidate,source,metric,value
 2026-11-15,Jérôme Guedj,wikipedia,views,560.0
 2026-11-15,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-11-15,Marine Le Pen,wikipedia,views,3123.0
-2026-11-15,Marine Tondelier,google_trends,interest,10.0
+2026-11-15,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-15,Marine Tondelier,wikipedia,views,3390.0
 2026-11-15,Nicolas Dupont-Aignan,wikipedia,views,728.0
 2026-11-15,Olivier Faure,google_trends,interest,0.0
@@ -7775,17 +7775,17 @@ date,candidate,source,metric,value
 2026-11-15,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-15,Raphaël Glucksmann,wikipedia,views,5370.0
 2026-11-15,Ségolène Royal,wikipedia,views,1210.0
-2026-11-15,Teddy Riner,google_trends,interest,90.0
+2026-11-15,Teddy Riner,google_trends,interest,90.90909090909092
 2026-11-15,Teddy Riner,wikipedia,views,25776.0
 2026-11-15,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-15,Édouard Philippe,wikipedia,views,2875.0
 2026-11-15,Éric Zemmour,google_trends,interest,0.0
 2026-11-15,Éric Zemmour,wikipedia,views,4851.0
-2026-11-16,Bruno Retailleau,google_trends,interest,23.529411764705884
+2026-11-16,Bruno Retailleau,google_trends,interest,26.47058823529412
 2026-11-16,Bruno Retailleau,wikipedia,views,15161.0
 2026-11-16,Christine Lagarde,google_trends,interest,11.11111111111111
 2026-11-16,Christine Lagarde,wikipedia,views,6084.0
-2026-11-16,David Lisnard,google_trends,interest,35.294117647058826
+2026-11-16,David Lisnard,google_trends,interest,38.23529411764706
 2026-11-16,David Lisnard,wikipedia,views,22177.0
 2026-11-16,Dominique de Villepin,wikipedia,views,2689.0
 2026-11-16,Fabien Roussel,wikipedia,views,1634.0
@@ -7802,7 +7802,7 @@ date,candidate,source,metric,value
 2026-11-16,Jérôme Guedj,wikipedia,views,251.0
 2026-11-16,Marine Le Pen,google_trends,interest,53.96825396825397
 2026-11-16,Marine Le Pen,wikipedia,views,7871.0
-2026-11-16,Marine Tondelier,google_trends,interest,10.0
+2026-11-16,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-16,Marine Tondelier,wikipedia,views,3331.0
 2026-11-16,Nicolas Dupont-Aignan,wikipedia,views,1603.0
 2026-11-16,Olivier Faure,google_trends,interest,20.0
@@ -7812,7 +7812,7 @@ date,candidate,source,metric,value
 2026-11-16,Raphaël Glucksmann,google_trends,interest,19.047619047619047
 2026-11-16,Raphaël Glucksmann,wikipedia,views,19859.0
 2026-11-16,Ségolène Royal,wikipedia,views,842.0
-2026-11-16,Teddy Riner,google_trends,interest,60.0
+2026-11-16,Teddy Riner,google_trends,interest,54.54545454545455
 2026-11-16,Teddy Riner,wikipedia,views,14723.0
 2026-11-16,Édouard Philippe,google_trends,interest,19.047619047619047
 2026-11-16,Édouard Philippe,wikipedia,views,2661.0
@@ -7822,7 +7822,7 @@ date,candidate,source,metric,value
 2026-11-17,Bruno Retailleau,wikipedia,views,8310.0
 2026-11-17,Christine Lagarde,google_trends,interest,12.698412698412698
 2026-11-17,Christine Lagarde,wikipedia,views,4200.0
-2026-11-17,David Lisnard,google_trends,interest,26.47058823529412
+2026-11-17,David Lisnard,google_trends,interest,29.411764705882355
 2026-11-17,David Lisnard,wikipedia,views,14870.0
 2026-11-17,Dominique de Villepin,wikipedia,views,3073.0
 2026-11-17,Fabien Roussel,wikipedia,views,973.0
@@ -7830,16 +7830,16 @@ date,candidate,source,metric,value
 2026-11-17,François Hollande,wikipedia,views,1370.0
 2026-11-17,François Ruffin,google_trends,interest,0.0
 2026-11-17,François Ruffin,wikipedia,views,1075.0
-2026-11-17,Gabriel Attal,google_trends,interest,11.764705882352942
+2026-11-17,Gabriel Attal,google_trends,interest,14.705882352941178
 2026-11-17,Gabriel Attal,wikipedia,views,6727.0
 2026-11-17,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-11-17,Jean-Luc Mélenchon,wikipedia,views,15973.0
 2026-11-17,Jordan Bardella,wikipedia,views,6162.0
 2026-11-17,Jérôme Guedj,google_trends,interest,0.0
 2026-11-17,Jérôme Guedj,wikipedia,views,213.0
-2026-11-17,Marine Le Pen,google_trends,interest,55.55555555555555
+2026-11-17,Marine Le Pen,google_trends,interest,57.14285714285714
 2026-11-17,Marine Le Pen,wikipedia,views,7758.0
-2026-11-17,Marine Tondelier,google_trends,interest,10.0
+2026-11-17,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-17,Marine Tondelier,wikipedia,views,1557.0
 2026-11-17,Nicolas Dupont-Aignan,wikipedia,views,784.0
 2026-11-17,Olivier Faure,google_trends,interest,0.0
@@ -7847,7 +7847,7 @@ date,candidate,source,metric,value
 2026-11-17,Raphaël Glucksmann,google_trends,interest,9.523809523809524
 2026-11-17,Raphaël Glucksmann,wikipedia,views,11116.0
 2026-11-17,Ségolène Royal,wikipedia,views,764.0
-2026-11-17,Teddy Riner,google_trends,interest,40.0
+2026-11-17,Teddy Riner,google_trends,interest,36.36363636363637
 2026-11-17,Teddy Riner,wikipedia,views,10083.0
 2026-11-17,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-17,Édouard Philippe,wikipedia,views,2433.0
@@ -7867,14 +7867,14 @@ date,candidate,source,metric,value
 2026-11-18,François Ruffin,wikipedia,views,1056.0
 2026-11-18,Gabriel Attal,google_trends,interest,8.823529411764707
 2026-11-18,Gabriel Attal,wikipedia,views,4679.0
-2026-11-18,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
+2026-11-18,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-11-18,Jean-Luc Mélenchon,wikipedia,views,14008.0
 2026-11-18,Jordan Bardella,wikipedia,views,5265.0
 2026-11-18,Jérôme Guedj,google_trends,interest,0.0
 2026-11-18,Jérôme Guedj,wikipedia,views,757.0
 2026-11-18,Marine Le Pen,google_trends,interest,36.507936507936506
 2026-11-18,Marine Le Pen,wikipedia,views,5129.0
-2026-11-18,Marine Tondelier,google_trends,interest,20.0
+2026-11-18,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-11-18,Marine Tondelier,wikipedia,views,9238.0
 2026-11-18,Nicolas Dupont-Aignan,wikipedia,views,920.0
 2026-11-18,Olivier Faure,google_trends,interest,0.0
@@ -7884,17 +7884,17 @@ date,candidate,source,metric,value
 2026-11-18,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-11-18,Raphaël Glucksmann,wikipedia,views,10237.0
 2026-11-18,Ségolène Royal,wikipedia,views,678.0
-2026-11-18,Teddy Riner,google_trends,interest,30.0
+2026-11-18,Teddy Riner,google_trends,interest,27.272727272727273
 2026-11-18,Teddy Riner,wikipedia,views,6381.0
-2026-11-18,Édouard Philippe,google_trends,interest,12.698412698412698
+2026-11-18,Édouard Philippe,google_trends,interest,11.11111111111111
 2026-11-18,Édouard Philippe,wikipedia,views,5467.0
 2026-11-18,Éric Zemmour,google_trends,interest,0.0
 2026-11-18,Éric Zemmour,wikipedia,views,4188.0
 2026-11-19,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-11-19,Bruno Retailleau,wikipedia,views,3541.0
-2026-11-19,Christine Lagarde,google_trends,interest,6.349206349206349
+2026-11-19,Christine Lagarde,google_trends,interest,7.936507936507936
 2026-11-19,Christine Lagarde,wikipedia,views,2717.0
-2026-11-19,David Lisnard,google_trends,interest,26.47058823529412
+2026-11-19,David Lisnard,google_trends,interest,29.411764705882355
 2026-11-19,David Lisnard,wikipedia,views,14843.0
 2026-11-19,Dominique de Villepin,wikipedia,views,3857.0
 2026-11-19,Fabien Roussel,wikipedia,views,746.0
@@ -7911,17 +7911,17 @@ date,candidate,source,metric,value
 2026-11-19,Jérôme Guedj,wikipedia,views,374.0
 2026-11-19,Marine Le Pen,google_trends,interest,22.22222222222222
 2026-11-19,Marine Le Pen,wikipedia,views,3492.0
-2026-11-19,Marine Tondelier,google_trends,interest,30.0
+2026-11-19,Marine Tondelier,google_trends,interest,27.272727272727273
 2026-11-19,Marine Tondelier,wikipedia,views,11599.0
 2026-11-19,Nicolas Dupont-Aignan,wikipedia,views,739.0
 2026-11-19,Olivier Faure,google_trends,interest,0.0
 2026-11-19,Olivier Faure,wikipedia,views,493.0
 2026-11-19,Raphaël Glucksmann,gdelt,articles,5.0
 2026-11-19,Raphaël Glucksmann,gdelt,articles_share,6.282196255811032
-2026-11-19,Raphaël Glucksmann,google_trends,interest,17.46031746031746
+2026-11-19,Raphaël Glucksmann,google_trends,interest,15.873015873015872
 2026-11-19,Raphaël Glucksmann,wikipedia,views,9958.0
 2026-11-19,Ségolène Royal,wikipedia,views,816.0
-2026-11-19,Teddy Riner,google_trends,interest,60.0
+2026-11-19,Teddy Riner,google_trends,interest,54.54545454545455
 2026-11-19,Teddy Riner,wikipedia,views,9572.0
 2026-11-19,Édouard Philippe,google_trends,interest,6.349206349206349
 2026-11-19,Édouard Philippe,wikipedia,views,3234.0
@@ -7948,7 +7948,7 @@ date,candidate,source,metric,value
 2026-11-20,Jérôme Guedj,wikipedia,views,213.0
 2026-11-20,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-11-20,Marine Le Pen,wikipedia,views,3575.0
-2026-11-20,Marine Tondelier,google_trends,interest,20.0
+2026-11-20,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-11-20,Marine Tondelier,wikipedia,views,6802.0
 2026-11-20,Nicolas Dupont-Aignan,wikipedia,views,910.0
 2026-11-20,Olivier Faure,google_trends,interest,0.0
@@ -7958,71 +7958,71 @@ date,candidate,source,metric,value
 2026-11-20,Raphaël Glucksmann,google_trends,interest,7.936507936507936
 2026-11-20,Raphaël Glucksmann,wikipedia,views,7597.0
 2026-11-20,Ségolène Royal,wikipedia,views,968.0
-2026-11-20,Teddy Riner,google_trends,interest,70.0
+2026-11-20,Teddy Riner,google_trends,interest,63.63636363636364
 2026-11-20,Teddy Riner,wikipedia,views,8211.0
-2026-11-20,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-11-20,Édouard Philippe,google_trends,interest,3.1746031746031744
 2026-11-20,Édouard Philippe,wikipedia,views,2828.0
 2026-11-20,Éric Zemmour,google_trends,interest,0.0
 2026-11-20,Éric Zemmour,wikipedia,views,2952.0
 2026-11-21,Bruno Retailleau,google_trends,interest,5.882352941176471
 2026-11-21,Bruno Retailleau,wikipedia,views,2747.0
-2026-11-21,Christine Lagarde,google_trends,interest,6.349206349206349
+2026-11-21,Christine Lagarde,google_trends,interest,7.936507936507936
 2026-11-21,Christine Lagarde,wikipedia,views,3112.0
-2026-11-21,David Lisnard,google_trends,interest,29.411764705882355
+2026-11-21,David Lisnard,google_trends,interest,26.47058823529412
 2026-11-21,David Lisnard,wikipedia,views,13869.0
 2026-11-21,Dominique de Villepin,wikipedia,views,34656.0
 2026-11-21,Fabien Roussel,wikipedia,views,671.0
 2026-11-21,François Hollande,google_trends,interest,2.9411764705882355
 2026-11-21,François Hollande,wikipedia,views,1656.0
-2026-11-21,François Ruffin,google_trends,interest,10.0
+2026-11-21,François Ruffin,google_trends,interest,18.181818181818183
 2026-11-21,François Ruffin,wikipedia,views,9160.0
 2026-11-21,Gabriel Attal,google_trends,interest,11.764705882352942
 2026-11-21,Gabriel Attal,wikipedia,views,2728.0
-2026-11-21,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
+2026-11-21,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-11-21,Jean-Luc Mélenchon,wikipedia,views,10267.0
 2026-11-21,Jordan Bardella,wikipedia,views,2180.0
 2026-11-21,Jérôme Guedj,google_trends,interest,0.0
 2026-11-21,Jérôme Guedj,wikipedia,views,190.0
 2026-11-21,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-11-21,Marine Le Pen,wikipedia,views,2957.0
-2026-11-21,Marine Tondelier,google_trends,interest,10.0
+2026-11-21,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-21,Marine Tondelier,wikipedia,views,2931.0
 2026-11-21,Nicolas Dupont-Aignan,wikipedia,views,770.0
 2026-11-21,Olivier Faure,google_trends,interest,0.0
 2026-11-21,Olivier Faure,wikipedia,views,287.0
 2026-11-21,Raphaël Glucksmann,gdelt,articles,4.0
 2026-11-21,Raphaël Glucksmann,gdelt,articles_share,2.62501640635254
-2026-11-21,Raphaël Glucksmann,google_trends,interest,6.349206349206349
+2026-11-21,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-21,Raphaël Glucksmann,wikipedia,views,6300.0
 2026-11-21,Ségolène Royal,wikipedia,views,1771.0
-2026-11-21,Teddy Riner,google_trends,interest,30.0
+2026-11-21,Teddy Riner,google_trends,interest,36.36363636363637
 2026-11-21,Teddy Riner,wikipedia,views,5210.0
-2026-11-21,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-11-21,Édouard Philippe,google_trends,interest,0.0
 2026-11-21,Édouard Philippe,wikipedia,views,2114.0
 2026-11-21,Éric Zemmour,google_trends,interest,0.0
 2026-11-21,Éric Zemmour,wikipedia,views,8338.0
-2026-11-22,Bruno Retailleau,google_trends,interest,20.58823529411765
+2026-11-22,Bruno Retailleau,google_trends,interest,23.529411764705884
 2026-11-22,Bruno Retailleau,wikipedia,views,16024.0
-2026-11-22,Christine Lagarde,google_trends,interest,6.349206349206349
+2026-11-22,Christine Lagarde,google_trends,interest,7.936507936507936
 2026-11-22,Christine Lagarde,wikipedia,views,2830.0
-2026-11-22,David Lisnard,google_trends,interest,73.52941176470588
+2026-11-22,David Lisnard,google_trends,interest,70.58823529411765
 2026-11-22,David Lisnard,wikipedia,views,43759.0
 2026-11-22,Dominique de Villepin,wikipedia,views,17002.0
 2026-11-22,Fabien Roussel,wikipedia,views,701.0
 2026-11-22,François Hollande,google_trends,interest,2.9411764705882355
 2026-11-22,François Hollande,wikipedia,views,1820.0
-2026-11-22,François Ruffin,google_trends,interest,10.0
+2026-11-22,François Ruffin,google_trends,interest,9.090909090909092
 2026-11-22,François Ruffin,wikipedia,views,8431.0
 2026-11-22,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-11-22,Gabriel Attal,wikipedia,views,2835.0
-2026-11-22,Jean-Luc Mélenchon,google_trends,interest,0.0
+2026-11-22,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-11-22,Jean-Luc Mélenchon,wikipedia,views,9740.0
 2026-11-22,Jordan Bardella,wikipedia,views,2264.0
 2026-11-22,Jérôme Guedj,google_trends,interest,0.0
 2026-11-22,Jérôme Guedj,wikipedia,views,612.0
 2026-11-22,Marine Le Pen,google_trends,interest,33.33333333333333
 2026-11-22,Marine Le Pen,wikipedia,views,5256.0
-2026-11-22,Marine Tondelier,google_trends,interest,10.0
+2026-11-22,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-22,Marine Tondelier,wikipedia,views,1967.0
 2026-11-22,Nicolas Dupont-Aignan,wikipedia,views,1987.0
 2026-11-22,Olivier Faure,google_trends,interest,0.0
@@ -8032,7 +8032,7 @@ date,candidate,source,metric,value
 2026-11-22,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-11-22,Raphaël Glucksmann,wikipedia,views,7908.0
 2026-11-22,Ségolène Royal,wikipedia,views,1983.0
-2026-11-22,Teddy Riner,google_trends,interest,20.0
+2026-11-22,Teddy Riner,google_trends,interest,27.272727272727273
 2026-11-22,Teddy Riner,wikipedia,views,4248.0
 2026-11-22,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-22,Édouard Philippe,wikipedia,views,1925.0
@@ -8057,19 +8057,19 @@ date,candidate,source,metric,value
 2026-11-23,Jordan Bardella,wikipedia,views,3294.0
 2026-11-23,Jérôme Guedj,google_trends,interest,0.0
 2026-11-23,Jérôme Guedj,wikipedia,views,224.0
-2026-11-23,Marine Le Pen,google_trends,interest,25.396825396825395
+2026-11-23,Marine Le Pen,google_trends,interest,26.984126984126984
 2026-11-23,Marine Le Pen,wikipedia,views,3526.0
-2026-11-23,Marine Tondelier,google_trends,interest,10.0
+2026-11-23,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-23,Marine Tondelier,wikipedia,views,2151.0
 2026-11-23,Nicolas Dupont-Aignan,wikipedia,views,801.0
 2026-11-23,Olivier Faure,google_trends,interest,0.0
 2026-11-23,Olivier Faure,wikipedia,views,304.0
 2026-11-23,Raphaël Glucksmann,gdelt,articles,2.0
 2026-11-23,Raphaël Glucksmann,gdelt,articles_share,2.498750624687656
-2026-11-23,Raphaël Glucksmann,google_trends,interest,6.349206349206349
+2026-11-23,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-23,Raphaël Glucksmann,wikipedia,views,6009.0
 2026-11-23,Ségolène Royal,wikipedia,views,5017.0
-2026-11-23,Teddy Riner,google_trends,interest,20.0
+2026-11-23,Teddy Riner,google_trends,interest,18.181818181818183
 2026-11-23,Teddy Riner,wikipedia,views,3311.0
 2026-11-23,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-11-23,Édouard Philippe,wikipedia,views,2061.0
@@ -8077,13 +8077,13 @@ date,candidate,source,metric,value
 2026-11-23,Éric Zemmour,wikipedia,views,5096.0
 2026-11-24,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-24,Bruno Retailleau,wikipedia,views,2241.0
-2026-11-24,Christine Lagarde,google_trends,interest,3.1746031746031744
+2026-11-24,Christine Lagarde,google_trends,interest,4.761904761904762
 2026-11-24,Christine Lagarde,wikipedia,views,1874.0
 2026-11-24,David Lisnard,google_trends,interest,67.64705882352942
 2026-11-24,David Lisnard,wikipedia,views,43423.0
 2026-11-24,Dominique de Villepin,wikipedia,views,12650.0
 2026-11-24,Fabien Roussel,wikipedia,views,2708.0
-2026-11-24,François Hollande,google_trends,interest,2.9411764705882355
+2026-11-24,François Hollande,google_trends,interest,5.882352941176471
 2026-11-24,François Hollande,wikipedia,views,1472.0
 2026-11-24,François Ruffin,google_trends,interest,0.0
 2026-11-24,François Ruffin,wikipedia,views,1325.0
@@ -8106,7 +8106,7 @@ date,candidate,source,metric,value
 2026-11-24,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-24,Raphaël Glucksmann,wikipedia,views,4436.0
 2026-11-24,Ségolène Royal,wikipedia,views,2416.0
-2026-11-24,Teddy Riner,google_trends,interest,40.0
+2026-11-24,Teddy Riner,google_trends,interest,36.36363636363637
 2026-11-24,Teddy Riner,wikipedia,views,4515.0
 2026-11-24,Édouard Philippe,google_trends,interest,3.1746031746031744
 2026-11-24,Édouard Philippe,wikipedia,views,3555.0
@@ -8114,9 +8114,9 @@ date,candidate,source,metric,value
 2026-11-24,Éric Zemmour,wikipedia,views,4359.0
 2026-11-25,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-25,Bruno Retailleau,wikipedia,views,1995.0
-2026-11-25,Christine Lagarde,google_trends,interest,3.1746031746031744
+2026-11-25,Christine Lagarde,google_trends,interest,4.761904761904762
 2026-11-25,Christine Lagarde,wikipedia,views,1789.0
-2026-11-25,David Lisnard,google_trends,interest,179.41176470588238
+2026-11-25,David Lisnard,google_trends,interest,182.3529411764706
 2026-11-25,David Lisnard,wikipedia,views,94204.0
 2026-11-25,Dominique de Villepin,wikipedia,views,10624.0
 2026-11-25,Fabien Roussel,wikipedia,views,968.0
@@ -8131,7 +8131,7 @@ date,candidate,source,metric,value
 2026-11-25,Jordan Bardella,wikipedia,views,1725.0
 2026-11-25,Jérôme Guedj,google_trends,interest,0.0
 2026-11-25,Jérôme Guedj,wikipedia,views,145.0
-2026-11-25,Marine Le Pen,google_trends,interest,30.158730158730158
+2026-11-25,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-11-25,Marine Le Pen,wikipedia,views,5615.0
 2026-11-25,Marine Tondelier,google_trends,interest,0.0
 2026-11-25,Marine Tondelier,wikipedia,views,1296.0
@@ -8143,7 +8143,7 @@ date,candidate,source,metric,value
 2026-11-25,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-11-25,Raphaël Glucksmann,wikipedia,views,4478.0
 2026-11-25,Ségolène Royal,wikipedia,views,1629.0
-2026-11-25,Teddy Riner,google_trends,interest,40.0
+2026-11-25,Teddy Riner,google_trends,interest,36.36363636363637
 2026-11-25,Teddy Riner,wikipedia,views,8521.0
 2026-11-25,Édouard Philippe,google_trends,interest,3.1746031746031744
 2026-11-25,Édouard Philippe,wikipedia,views,3847.0
@@ -8151,9 +8151,9 @@ date,candidate,source,metric,value
 2026-11-25,Éric Zemmour,wikipedia,views,4699.0
 2026-11-26,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-26,Bruno Retailleau,wikipedia,views,2062.0
-2026-11-26,Christine Lagarde,google_trends,interest,6.349206349206349
+2026-11-26,Christine Lagarde,google_trends,interest,4.761904761904762
 2026-11-26,Christine Lagarde,wikipedia,views,2692.0
-2026-11-26,David Lisnard,google_trends,interest,111.76470588235296
+2026-11-26,David Lisnard,google_trends,interest,114.70588235294119
 2026-11-26,David Lisnard,wikipedia,views,76004.0
 2026-11-26,Dominique de Villepin,wikipedia,views,6491.0
 2026-11-26,Fabien Roussel,wikipedia,views,660.0
@@ -8161,14 +8161,14 @@ date,candidate,source,metric,value
 2026-11-26,François Hollande,wikipedia,views,1681.0
 2026-11-26,François Ruffin,google_trends,interest,0.0
 2026-11-26,François Ruffin,wikipedia,views,776.0
-2026-11-26,Gabriel Attal,google_trends,interest,5.882352941176471
+2026-11-26,Gabriel Attal,google_trends,interest,2.9411764705882355
 2026-11-26,Gabriel Attal,wikipedia,views,1848.0
 2026-11-26,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-11-26,Jean-Luc Mélenchon,wikipedia,views,6511.0
 2026-11-26,Jordan Bardella,wikipedia,views,7543.0
 2026-11-26,Jérôme Guedj,google_trends,interest,0.0
 2026-11-26,Jérôme Guedj,wikipedia,views,185.0
-2026-11-26,Marine Le Pen,google_trends,interest,30.158730158730158
+2026-11-26,Marine Le Pen,google_trends,interest,28.57142857142857
 2026-11-26,Marine Le Pen,wikipedia,views,9035.0
 2026-11-26,Marine Tondelier,google_trends,interest,0.0
 2026-11-26,Marine Tondelier,wikipedia,views,1112.0
@@ -8180,7 +8180,7 @@ date,candidate,source,metric,value
 2026-11-26,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-26,Raphaël Glucksmann,wikipedia,views,4998.0
 2026-11-26,Ségolène Royal,wikipedia,views,1323.0
-2026-11-26,Teddy Riner,google_trends,interest,50.0
+2026-11-26,Teddy Riner,google_trends,interest,54.54545454545455
 2026-11-26,Teddy Riner,wikipedia,views,9093.0
 2026-11-26,Édouard Philippe,google_trends,interest,4.761904761904762
 2026-11-26,Édouard Philippe,wikipedia,views,2489.0
@@ -8196,7 +8196,7 @@ date,candidate,source,metric,value
 2026-11-27,Christine Lagarde,wikipedia,views,2110.0
 2026-11-27,David Lisnard,google_news,articles,100.0
 2026-11-27,David Lisnard,google_news,outlets,48.0
-2026-11-27,David Lisnard,google_trends,interest,88.23529411764707
+2026-11-27,David Lisnard,google_trends,interest,91.1764705882353
 2026-11-27,David Lisnard,wikipedia,views,58123.0
 2026-11-27,Dominique de Villepin,wikipedia,views,4049.0
 2026-11-27,Fabien Roussel,wikipedia,views,631.0
@@ -8210,11 +8210,11 @@ date,candidate,source,metric,value
 2026-11-27,François Ruffin,wikipedia,views,671.0
 2026-11-27,Gabriel Attal,google_news,articles,23.0
 2026-11-27,Gabriel Attal,google_news,outlets,19.0
-2026-11-27,Gabriel Attal,google_trends,interest,2.9411764705882355
+2026-11-27,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-11-27,Gabriel Attal,wikipedia,views,1956.0
 2026-11-27,Jean-Luc Mélenchon,google_news,articles,100.0
 2026-11-27,Jean-Luc Mélenchon,google_news,outlets,61.0
-2026-11-27,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
+2026-11-27,Jean-Luc Mélenchon,google_trends,interest,0.0
 2026-11-27,Jean-Luc Mélenchon,wikipedia,views,6380.0
 2026-11-27,Jordan Bardella,google_news,articles,100.0
 2026-11-27,Jordan Bardella,google_news,outlets,56.0
@@ -8240,14 +8240,14 @@ date,candidate,source,metric,value
 2026-11-27,Raphaël Glucksmann,gdelt,articles_share,1.0944112067707574
 2026-11-27,Raphaël Glucksmann,google_news,articles,42.0
 2026-11-27,Raphaël Glucksmann,google_news,outlets,29.0
-2026-11-27,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
+2026-11-27,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-11-27,Raphaël Glucksmann,wikipedia,views,4004.0
 2026-11-27,Ségolène Royal,google_news,articles,9.0
 2026-11-27,Ségolène Royal,google_news,outlets,8.0
 2026-11-27,Ségolène Royal,wikipedia,views,1876.0
 2026-11-27,Teddy Riner,google_news,articles,100.0
 2026-11-27,Teddy Riner,google_news,outlets,53.0
-2026-11-27,Teddy Riner,google_trends,interest,40.0
+2026-11-27,Teddy Riner,google_trends,interest,45.45454545454546
 2026-11-27,Teddy Riner,wikipedia,views,8569.0
 2026-11-27,Édouard Philippe,google_news,articles,71.0
 2026-11-27,Édouard Philippe,google_news,outlets,47.0
@@ -8267,13 +8267,13 @@ date,candidate,source,metric,value
 2026-11-28,Christine Lagarde,wikipedia,views,1873.0
 2026-11-28,David Lisnard,google_news,articles,100.0
 2026-11-28,David Lisnard,google_news,outlets,58.0
-2026-11-28,David Lisnard,google_trends,interest,141.1764705882353
+2026-11-28,David Lisnard,google_trends,interest,144.11764705882354
 2026-11-28,David Lisnard,wikipedia,views,41283.0
 2026-11-28,Dominique de Villepin,wikipedia,views,3839.0
 2026-11-28,Fabien Roussel,wikipedia,views,1341.0
 2026-11-28,François Hollande,google_news,articles,29.0
 2026-11-28,François Hollande,google_news,outlets,18.0
-2026-11-28,François Hollande,google_trends,interest,5.882352941176471
+2026-11-28,François Hollande,google_trends,interest,11.764705882352942
 2026-11-28,François Hollande,wikipedia,views,2379.0
 2026-11-28,François Ruffin,google_news,articles,5.0
 2026-11-28,François Ruffin,google_news,outlets,5.0
@@ -8296,7 +8296,7 @@ date,candidate,source,metric,value
 2026-11-28,Jérôme Guedj,wikipedia,views,1474.0
 2026-11-28,Marine Le Pen,google_news,articles,100.0
 2026-11-28,Marine Le Pen,google_news,outlets,54.0
-2026-11-28,Marine Le Pen,google_trends,interest,42.857142857142854
+2026-11-28,Marine Le Pen,google_trends,interest,41.269841269841265
 2026-11-28,Marine Le Pen,wikipedia,views,5737.0
 2026-11-28,Marine Tondelier,google_news,articles,14.0
 2026-11-28,Marine Tondelier,google_news,outlets,12.0
@@ -8318,7 +8318,7 @@ date,candidate,source,metric,value
 2026-11-28,Ségolène Royal,wikipedia,views,1951.0
 2026-11-28,Teddy Riner,google_news,articles,48.0
 2026-11-28,Teddy Riner,google_news,outlets,36.0
-2026-11-28,Teddy Riner,google_trends,interest,40.0
+2026-11-28,Teddy Riner,google_trends,interest,45.45454545454546
 2026-11-28,Teddy Riner,wikipedia,views,6647.0
 2026-11-28,Édouard Philippe,google_news,articles,41.0
 2026-11-28,Édouard Philippe,google_news,outlets,34.0
@@ -8352,7 +8352,7 @@ date,candidate,source,metric,value
 2026-11-29,François Ruffin,wikipedia,views,617.0
 2026-11-29,Gabriel Attal,google_news,articles,22.0
 2026-11-29,Gabriel Attal,google_news,outlets,20.0
-2026-11-29,Gabriel Attal,google_trends,interest,2.9411764705882355
+2026-11-29,Gabriel Attal,google_trends,interest,5.882352941176471
 2026-11-29,Gabriel Attal,wikipedia,views,2142.0
 2026-11-29,Jean-Luc Mélenchon,google_news,articles,67.0
 2026-11-29,Jean-Luc Mélenchon,google_news,outlets,35.0
@@ -8389,7 +8389,7 @@ date,candidate,source,metric,value
 2026-11-29,Ségolène Royal,wikipedia,views,1618.0
 2026-11-29,Teddy Riner,google_news,articles,48.0
 2026-11-29,Teddy Riner,google_news,outlets,32.0
-2026-11-29,Teddy Riner,google_trends,interest,90.0
+2026-11-29,Teddy Riner,google_trends,interest,81.81818181818183
 2026-11-29,Teddy Riner,wikipedia,views,39857.0
 2026-11-29,Édouard Philippe,google_news,articles,30.0
 2026-11-29,Édouard Philippe,google_news,outlets,23.0
@@ -8401,15 +8401,15 @@ date,candidate,source,metric,value
 2026-11-29,Éric Zemmour,wikipedia,views,3643.0
 2026-11-30,Bruno Retailleau,google_news,articles,25.0
 2026-11-30,Bruno Retailleau,google_news,outlets,21.0
-2026-11-30,Bruno Retailleau,google_trends,interest,5.882352941176471
+2026-11-30,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-11-30,Bruno Retailleau,wikipedia,views,1815.0
 2026-11-30,Christine Lagarde,google_news,articles,17.0
 2026-11-30,Christine Lagarde,google_news,outlets,11.0
-2026-11-30,Christine Lagarde,google_trends,interest,9.523809523809524
+2026-11-30,Christine Lagarde,google_trends,interest,11.11111111111111
 2026-11-30,Christine Lagarde,wikipedia,views,1611.0
 2026-11-30,David Lisnard,google_news,articles,71.0
 2026-11-30,David Lisnard,google_news,outlets,55.0
-2026-11-30,David Lisnard,google_trends,interest,61.76470588235294
+2026-11-30,David Lisnard,google_trends,interest,64.70588235294119
 2026-11-30,David Lisnard,wikipedia,views,24567.0
 2026-11-30,Dominique de Villepin,wikipedia,views,3757.0
 2026-11-30,Fabien Roussel,wikipedia,views,1451.0
@@ -8441,7 +8441,7 @@ date,candidate,source,metric,value
 2026-11-30,Marine Le Pen,wikipedia,views,6152.0
 2026-11-30,Marine Tondelier,google_news,articles,14.0
 2026-11-30,Marine Tondelier,google_news,outlets,13.0
-2026-11-30,Marine Tondelier,google_trends,interest,10.0
+2026-11-30,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-11-30,Marine Tondelier,wikipedia,views,4189.0
 2026-11-30,Nicolas Dupont-Aignan,wikipedia,views,704.0
 2026-11-30,Olivier Faure,google_news,articles,17.0
@@ -8451,13 +8451,13 @@ date,candidate,source,metric,value
 2026-11-30,Raphaël Glucksmann,gdelt,articles_share,0.6046863189720332
 2026-11-30,Raphaël Glucksmann,google_news,articles,48.0
 2026-11-30,Raphaël Glucksmann,google_news,outlets,35.0
-2026-11-30,Raphaël Glucksmann,google_trends,interest,11.11111111111111
+2026-11-30,Raphaël Glucksmann,google_trends,interest,9.523809523809524
 2026-11-30,Raphaël Glucksmann,wikipedia,views,14174.0
 2026-11-30,Ségolène Royal,google_news,articles,5.0
 2026-11-30,Ségolène Royal,google_news,outlets,5.0
 2026-11-30,Teddy Riner,google_news,articles,100.0
 2026-11-30,Teddy Riner,google_news,outlets,56.0
-2026-11-30,Teddy Riner,google_trends,interest,80.0
+2026-11-30,Teddy Riner,google_trends,interest,81.81818181818183
 2026-11-30,Teddy Riner,wikipedia,views,16469.0
 2026-11-30,Édouard Philippe,google_news,articles,33.0
 2026-11-30,Édouard Philippe,google_news,outlets,27.0
@@ -8477,7 +8477,7 @@ date,candidate,source,metric,value
 2026-12-01,Christine Lagarde,wikipedia,views,3091.0
 2026-12-01,David Lisnard,google_news,articles,100.0
 2026-12-01,David Lisnard,google_news,outlets,49.0
-2026-12-01,David Lisnard,google_trends,interest,64.70588235294119
+2026-12-01,David Lisnard,google_trends,interest,67.64705882352942
 2026-12-01,David Lisnard,wikipedia,views,35251.0
 2026-12-01,Dominique de Villepin,google_news,articles,9.0
 2026-12-01,Dominique de Villepin,google_news,outlets,8.0
@@ -8510,7 +8510,7 @@ date,candidate,source,metric,value
 2026-12-01,Marine Le Pen,wikipedia,views,3548.0
 2026-12-01,Marine Tondelier,google_news,articles,100.0
 2026-12-01,Marine Tondelier,google_news,outlets,63.0
-2026-12-01,Marine Tondelier,google_trends,interest,10.0
+2026-12-01,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-01,Marine Tondelier,wikipedia,views,6399.0
 2026-12-01,Nicolas Dupont-Aignan,google_news,articles,9.0
 2026-12-01,Nicolas Dupont-Aignan,google_news,outlets,8.0
@@ -8519,11 +8519,11 @@ date,candidate,source,metric,value
 2026-12-01,Raphaël Glucksmann,gdelt,articles_share,1.4844871097035974
 2026-12-01,Raphaël Glucksmann,google_news,articles,79.0
 2026-12-01,Raphaël Glucksmann,google_news,outlets,48.0
-2026-12-01,Raphaël Glucksmann,google_trends,interest,7.936507936507936
+2026-12-01,Raphaël Glucksmann,google_trends,interest,9.523809523809524
 2026-12-01,Raphaël Glucksmann,wikipedia,views,9216.0
 2026-12-01,Teddy Riner,google_news,articles,85.0
 2026-12-01,Teddy Riner,google_news,outlets,58.0
-2026-12-01,Teddy Riner,google_trends,interest,70.0
+2026-12-01,Teddy Riner,google_trends,interest,63.63636363636364
 2026-12-01,Teddy Riner,wikipedia,views,10597.0
 2026-12-01,Édouard Philippe,google_news,articles,59.0
 2026-12-01,Édouard Philippe,google_news,outlets,37.0
@@ -8537,7 +8537,7 @@ date,candidate,source,metric,value
 2026-12-02,Bruno Retailleau,wikipedia,views,2881.0
 2026-12-02,Christine Lagarde,google_trends,interest,4.761904761904762
 2026-12-02,Christine Lagarde,wikipedia,views,2681.0
-2026-12-02,David Lisnard,google_trends,interest,111.76470588235296
+2026-12-02,David Lisnard,google_trends,interest,114.70588235294119
 2026-12-02,David Lisnard,wikipedia,views,67693.0
 2026-12-02,Dominique de Villepin,wikipedia,views,3694.0
 2026-12-02,Fabien Roussel,wikipedia,views,920.0
@@ -8552,14 +8552,14 @@ date,candidate,source,metric,value
 2026-12-02,Jordan Bardella,wikipedia,views,2218.0
 2026-12-02,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-12-02,Marine Le Pen,wikipedia,views,3622.0
-2026-12-02,Marine Tondelier,google_trends,interest,10.0
+2026-12-02,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-02,Marine Tondelier,wikipedia,views,3995.0
 2026-12-02,Nicolas Dupont-Aignan,wikipedia,views,712.0
 2026-12-02,Raphaël Glucksmann,gdelt,articles,5.0
 2026-12-02,Raphaël Glucksmann,gdelt,articles_share,2.0582907953235634
 2026-12-02,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-12-02,Raphaël Glucksmann,wikipedia,views,5441.0
-2026-12-02,Teddy Riner,google_trends,interest,100.0
+2026-12-02,Teddy Riner,google_trends,interest,90.90909090909092
 2026-12-02,Teddy Riner,wikipedia,views,6548.0
 2026-12-02,Édouard Philippe,google_trends,interest,0.0
 2026-12-02,Édouard Philippe,wikipedia,views,2621.0
@@ -8571,11 +8571,11 @@ date,candidate,source,metric,value
 2026-12-03,Bruno Retailleau,wikipedia,views,1523.0
 2026-12-03,Christine Lagarde,google_news,articles,12.0
 2026-12-03,Christine Lagarde,google_news,outlets,11.0
-2026-12-03,Christine Lagarde,google_trends,interest,9.523809523809524
+2026-12-03,Christine Lagarde,google_trends,interest,7.936507936507936
 2026-12-03,Christine Lagarde,wikipedia,views,2179.0
 2026-12-03,David Lisnard,google_news,articles,100.0
 2026-12-03,David Lisnard,google_news,outlets,62.0
-2026-12-03,David Lisnard,google_trends,interest,88.23529411764707
+2026-12-03,David Lisnard,google_trends,interest,91.1764705882353
 2026-12-03,David Lisnard,wikipedia,views,46463.0
 2026-12-03,Dominique de Villepin,google_news,articles,9.0
 2026-12-03,Dominique de Villepin,google_news,outlets,7.0
@@ -8595,18 +8595,18 @@ date,candidate,source,metric,value
 2026-12-03,Gabriel Attal,wikipedia,views,1700.0
 2026-12-03,Jean-Luc Mélenchon,google_news,articles,100.0
 2026-12-03,Jean-Luc Mélenchon,google_news,outlets,58.0
-2026-12-03,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
+2026-12-03,Jean-Luc Mélenchon,google_trends,interest,0.0
 2026-12-03,Jean-Luc Mélenchon,wikipedia,views,7185.0
 2026-12-03,Jordan Bardella,google_news,articles,78.0
 2026-12-03,Jordan Bardella,google_news,outlets,58.0
 2026-12-03,Jordan Bardella,wikipedia,views,2408.0
 2026-12-03,Marine Le Pen,google_news,articles,100.0
 2026-12-03,Marine Le Pen,google_news,outlets,55.0
-2026-12-03,Marine Le Pen,google_trends,interest,25.396825396825395
+2026-12-03,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-12-03,Marine Le Pen,wikipedia,views,3166.0
 2026-12-03,Marine Tondelier,google_news,articles,50.0
 2026-12-03,Marine Tondelier,google_news,outlets,39.0
-2026-12-03,Marine Tondelier,google_trends,interest,10.0
+2026-12-03,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-03,Marine Tondelier,wikipedia,views,1887.0
 2026-12-03,Nicolas Dupont-Aignan,google_news,articles,9.0
 2026-12-03,Nicolas Dupont-Aignan,google_news,outlets,6.0
@@ -8619,7 +8619,7 @@ date,candidate,source,metric,value
 2026-12-03,Raphaël Glucksmann,wikipedia,views,5363.0
 2026-12-03,Teddy Riner,google_news,articles,61.0
 2026-12-03,Teddy Riner,google_news,outlets,48.0
-2026-12-03,Teddy Riner,google_trends,interest,50.0
+2026-12-03,Teddy Riner,google_trends,interest,45.45454545454546
 2026-12-03,Teddy Riner,wikipedia,views,4870.0
 2026-12-03,Édouard Philippe,google_news,articles,96.0
 2026-12-03,Édouard Philippe,google_news,outlets,49.0
@@ -8631,11 +8631,11 @@ date,candidate,source,metric,value
 2026-12-03,Éric Zemmour,wikipedia,views,5920.0
 2026-12-04,Bruno Retailleau,google_news,articles,31.0
 2026-12-04,Bruno Retailleau,google_news,outlets,25.0
-2026-12-04,Bruno Retailleau,google_trends,interest,5.882352941176471
+2026-12-04,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-12-04,Bruno Retailleau,wikipedia,views,2194.0
 2026-12-04,Christine Lagarde,google_news,articles,9.0
 2026-12-04,Christine Lagarde,google_news,outlets,9.0
-2026-12-04,Christine Lagarde,google_trends,interest,14.285714285714285
+2026-12-04,Christine Lagarde,google_trends,interest,15.873015873015872
 2026-12-04,Christine Lagarde,wikipedia,views,7691.0
 2026-12-04,David Lisnard,google_news,articles,100.0
 2026-12-04,David Lisnard,google_news,outlets,54.0
@@ -8662,7 +8662,7 @@ date,candidate,source,metric,value
 2026-12-04,Jordan Bardella,wikipedia,views,3745.0
 2026-12-04,Marine Le Pen,google_news,articles,100.0
 2026-12-04,Marine Le Pen,google_news,outlets,66.0
-2026-12-04,Marine Le Pen,google_trends,interest,31.746031746031743
+2026-12-04,Marine Le Pen,google_trends,interest,33.33333333333333
 2026-12-04,Marine Le Pen,wikipedia,views,4011.0
 2026-12-04,Marine Tondelier,google_news,articles,23.0
 2026-12-04,Marine Tondelier,google_news,outlets,22.0
@@ -8677,7 +8677,7 @@ date,candidate,source,metric,value
 2026-12-04,Raphaël Glucksmann,google_news,outlets,68.0
 2026-12-04,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-12-04,Raphaël Glucksmann,wikipedia,views,6557.0
-2026-12-04,Teddy Riner,google_trends,interest,30.0
+2026-12-04,Teddy Riner,google_trends,interest,27.272727272727273
 2026-12-04,Teddy Riner,wikipedia,views,3203.0
 2026-12-04,Édouard Philippe,google_news,articles,89.0
 2026-12-04,Édouard Philippe,google_news,outlets,47.0
@@ -8691,11 +8691,11 @@ date,candidate,source,metric,value
 2026-12-05,Bruno Retailleau,wikipedia,views,1899.0
 2026-12-05,Christine Lagarde,google_news,articles,92.0
 2026-12-05,Christine Lagarde,google_news,outlets,78.0
-2026-12-05,Christine Lagarde,google_trends,interest,22.22222222222222
+2026-12-05,Christine Lagarde,google_trends,interest,20.634920634920633
 2026-12-05,Christine Lagarde,wikipedia,views,8270.0
 2026-12-05,David Lisnard,google_news,articles,71.0
 2026-12-05,David Lisnard,google_news,outlets,48.0
-2026-12-05,David Lisnard,google_trends,interest,47.05882352941177
+2026-12-05,David Lisnard,google_trends,interest,50.0
 2026-12-05,David Lisnard,wikipedia,views,26989.0
 2026-12-05,Dominique de Villepin,google_news,articles,10.0
 2026-12-05,Dominique de Villepin,google_news,outlets,10.0
@@ -8705,7 +8705,7 @@ date,candidate,source,metric,value
 2026-12-05,Fabien Roussel,wikipedia,views,942.0
 2026-12-05,François Hollande,google_news,articles,32.0
 2026-12-05,François Hollande,google_news,outlets,18.0
-2026-12-05,François Hollande,google_trends,interest,2.9411764705882355
+2026-12-05,François Hollande,google_trends,interest,5.882352941176471
 2026-12-05,François Hollande,wikipedia,views,1711.0
 2026-12-05,François Ruffin,google_news,articles,10.0
 2026-12-05,François Ruffin,google_news,outlets,9.0
@@ -8717,7 +8717,7 @@ date,candidate,source,metric,value
 2026-12-05,Gabriel Attal,wikipedia,views,1757.0
 2026-12-05,Jean-Luc Mélenchon,google_news,articles,85.0
 2026-12-05,Jean-Luc Mélenchon,google_news,outlets,55.0
-2026-12-05,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
+2026-12-05,Jean-Luc Mélenchon,google_trends,interest,3.1746031746031744
 2026-12-05,Jean-Luc Mélenchon,wikipedia,views,12179.0
 2026-12-05,Jordan Bardella,google_news,articles,69.0
 2026-12-05,Jordan Bardella,google_news,outlets,47.0
@@ -8741,7 +8741,7 @@ date,candidate,source,metric,value
 2026-12-05,Raphaël Glucksmann,wikipedia,views,5008.0
 2026-12-05,Teddy Riner,google_news,articles,57.0
 2026-12-05,Teddy Riner,google_news,outlets,19.0
-2026-12-05,Teddy Riner,google_trends,interest,20.0
+2026-12-05,Teddy Riner,google_trends,interest,18.181818181818183
 2026-12-05,Teddy Riner,wikipedia,views,2888.0
 2026-12-05,Édouard Philippe,google_news,articles,65.0
 2026-12-05,Édouard Philippe,google_news,outlets,41.0
@@ -8761,7 +8761,7 @@ date,candidate,source,metric,value
 2026-12-06,Christine Lagarde,wikipedia,views,2918.0
 2026-12-06,David Lisnard,google_news,articles,100.0
 2026-12-06,David Lisnard,google_news,outlets,47.0
-2026-12-06,David Lisnard,google_trends,interest,82.3529411764706
+2026-12-06,David Lisnard,google_trends,interest,79.41176470588236
 2026-12-06,David Lisnard,wikipedia,views,49361.0
 2026-12-06,Dominique de Villepin,google_news,articles,8.0
 2026-12-06,Dominique de Villepin,google_news,outlets,8.0
@@ -8790,7 +8790,7 @@ date,candidate,source,metric,value
 2026-12-06,Jordan Bardella,wikipedia,views,2444.0
 2026-12-06,Marine Le Pen,google_news,articles,100.0
 2026-12-06,Marine Le Pen,google_news,outlets,50.0
-2026-12-06,Marine Le Pen,google_trends,interest,49.2063492063492
+2026-12-06,Marine Le Pen,google_trends,interest,46.03174603174603
 2026-12-06,Marine Le Pen,wikipedia,views,8269.0
 2026-12-06,Marine Tondelier,google_news,articles,15.0
 2026-12-06,Marine Tondelier,google_news,outlets,13.0
@@ -8803,15 +8803,15 @@ date,candidate,source,metric,value
 2026-12-06,Raphaël Glucksmann,gdelt,articles_share,3.031221582297666
 2026-12-06,Raphaël Glucksmann,google_news,articles,48.0
 2026-12-06,Raphaël Glucksmann,google_news,outlets,34.0
-2026-12-06,Raphaël Glucksmann,google_trends,interest,22.22222222222222
+2026-12-06,Raphaël Glucksmann,google_trends,interest,19.047619047619047
 2026-12-06,Raphaël Glucksmann,wikipedia,views,22097.0
 2026-12-06,Teddy Riner,google_news,articles,51.0
 2026-12-06,Teddy Riner,google_news,outlets,20.0
-2026-12-06,Teddy Riner,google_trends,interest,20.0
+2026-12-06,Teddy Riner,google_trends,interest,18.181818181818183
 2026-12-06,Teddy Riner,wikipedia,views,2576.0
 2026-12-06,Édouard Philippe,google_news,articles,72.0
 2026-12-06,Édouard Philippe,google_news,outlets,41.0
-2026-12-06,Édouard Philippe,google_trends,interest,1.5873015873015872
+2026-12-06,Édouard Philippe,google_trends,interest,0.0
 2026-12-06,Édouard Philippe,wikipedia,views,4332.0
 2026-12-06,Éric Zemmour,google_news,articles,57.0
 2026-12-06,Éric Zemmour,google_news,outlets,41.0
@@ -8827,7 +8827,7 @@ date,candidate,source,metric,value
 2026-12-07,Christine Lagarde,wikipedia,views,1747.0
 2026-12-07,David Lisnard,google_news,articles,100.0
 2026-12-07,David Lisnard,google_news,outlets,51.0
-2026-12-07,David Lisnard,google_trends,interest,161.76470588235296
+2026-12-07,David Lisnard,google_trends,interest,158.82352941176472
 2026-12-07,David Lisnard,wikipedia,views,57945.0
 2026-12-07,Dominique de Villepin,google_news,articles,12.0
 2026-12-07,Dominique de Villepin,google_news,outlets,11.0
@@ -8873,7 +8873,7 @@ date,candidate,source,metric,value
 2026-12-07,Raphaël Glucksmann,wikipedia,views,13536.0
 2026-12-07,Teddy Riner,google_news,articles,59.0
 2026-12-07,Teddy Riner,google_news,outlets,39.0
-2026-12-07,Teddy Riner,google_trends,interest,10.0
+2026-12-07,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-07,Teddy Riner,wikipedia,views,1867.0
 2026-12-07,Édouard Philippe,google_news,articles,39.0
 2026-12-07,Édouard Philippe,google_news,outlets,34.0
@@ -8922,7 +8922,7 @@ date,candidate,source,metric,value
 2026-12-08,Jordan Bardella,wikipedia,views,2059.0
 2026-12-08,Marine Le Pen,google_news,articles,100.0
 2026-12-08,Marine Le Pen,google_news,outlets,57.0
-2026-12-08,Marine Le Pen,google_trends,interest,22.22222222222222
+2026-12-08,Marine Le Pen,google_trends,interest,23.809523809523807
 2026-12-08,Marine Le Pen,wikipedia,views,3917.0
 2026-12-08,Marine Tondelier,google_news,articles,24.0
 2026-12-08,Marine Tondelier,google_news,outlets,20.0
@@ -8939,7 +8939,7 @@ date,candidate,source,metric,value
 2026-12-08,Raphaël Glucksmann,wikipedia,views,9634.0
 2026-12-08,Teddy Riner,google_news,articles,41.0
 2026-12-08,Teddy Riner,google_news,outlets,27.0
-2026-12-08,Teddy Riner,google_trends,interest,10.0
+2026-12-08,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-08,Teddy Riner,wikipedia,views,1848.0
 2026-12-08,Édouard Philippe,google_news,articles,51.0
 2026-12-08,Édouard Philippe,google_news,outlets,34.0
@@ -8959,7 +8959,7 @@ date,candidate,source,metric,value
 2026-12-09,Christine Lagarde,wikipedia,views,1113.0
 2026-12-09,David Lisnard,google_news,articles,100.0
 2026-12-09,David Lisnard,google_news,outlets,63.0
-2026-12-09,David Lisnard,google_trends,interest,102.94117647058825
+2026-12-09,David Lisnard,google_trends,interest,105.88235294117648
 2026-12-09,David Lisnard,wikipedia,views,58669.0
 2026-12-09,Dominique de Villepin,google_news,articles,9.0
 2026-12-09,Dominique de Villepin,google_news,outlets,9.0
@@ -8988,11 +8988,11 @@ date,candidate,source,metric,value
 2026-12-09,Jordan Bardella,wikipedia,views,1689.0
 2026-12-09,Marine Le Pen,google_news,articles,100.0
 2026-12-09,Marine Le Pen,google_news,outlets,49.0
-2026-12-09,Marine Le Pen,google_trends,interest,33.33333333333333
+2026-12-09,Marine Le Pen,google_trends,interest,34.92063492063492
 2026-12-09,Marine Le Pen,wikipedia,views,7020.0
 2026-12-09,Marine Tondelier,google_news,articles,27.0
 2026-12-09,Marine Tondelier,google_news,outlets,26.0
-2026-12-09,Marine Tondelier,google_trends,interest,10.0
+2026-12-09,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-09,Marine Tondelier,wikipedia,views,1909.0
 2026-12-09,Nicolas Dupont-Aignan,google_news,articles,21.0
 2026-12-09,Nicolas Dupont-Aignan,google_news,outlets,5.0
@@ -9005,7 +9005,7 @@ date,candidate,source,metric,value
 2026-12-09,Raphaël Glucksmann,wikipedia,views,6037.0
 2026-12-09,Teddy Riner,google_news,articles,26.0
 2026-12-09,Teddy Riner,google_news,outlets,23.0
-2026-12-09,Teddy Riner,google_trends,interest,10.0
+2026-12-09,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-09,Teddy Riner,wikipedia,views,1684.0
 2026-12-09,Édouard Philippe,google_news,articles,82.0
 2026-12-09,Édouard Philippe,google_news,outlets,37.0
@@ -9025,7 +9025,7 @@ date,candidate,source,metric,value
 2026-12-10,Christine Lagarde,wikipedia,views,1164.0
 2026-12-10,David Lisnard,google_news,articles,100.0
 2026-12-10,David Lisnard,google_news,outlets,62.0
-2026-12-10,David Lisnard,google_trends,interest,250.00000000000003
+2026-12-10,David Lisnard,google_trends,interest,244.11764705882354
 2026-12-10,David Lisnard,wikipedia,views,134927.0
 2026-12-10,Dominique de Villepin,wikipedia,views,9366.0
 2026-12-10,Fabien Roussel,wikipedia,views,545.0
@@ -9044,11 +9044,11 @@ date,candidate,source,metric,value
 2026-12-10,Jordan Bardella,wikipedia,views,1719.0
 2026-12-10,Marine Le Pen,google_news,articles,100.0
 2026-12-10,Marine Le Pen,google_news,outlets,52.0
-2026-12-10,Marine Le Pen,google_trends,interest,55.55555555555555
+2026-12-10,Marine Le Pen,google_trends,interest,53.96825396825397
 2026-12-10,Marine Le Pen,wikipedia,views,17229.0
 2026-12-10,Marine Tondelier,google_news,articles,30.0
 2026-12-10,Marine Tondelier,google_news,outlets,27.0
-2026-12-10,Marine Tondelier,google_trends,interest,10.0
+2026-12-10,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-10,Marine Tondelier,wikipedia,views,2110.0
 2026-12-10,Nicolas Dupont-Aignan,wikipedia,views,559.0
 2026-12-10,Raphaël Glucksmann,gdelt,articles,0.0
@@ -9059,7 +9059,7 @@ date,candidate,source,metric,value
 2026-12-10,Raphaël Glucksmann,wikipedia,views,6062.0
 2026-12-10,Teddy Riner,google_news,articles,26.0
 2026-12-10,Teddy Riner,google_news,outlets,18.0
-2026-12-10,Teddy Riner,google_trends,interest,20.0
+2026-12-10,Teddy Riner,google_trends,interest,18.181818181818183
 2026-12-10,Teddy Riner,wikipedia,views,1700.0
 2026-12-10,Édouard Philippe,google_news,articles,70.0
 2026-12-10,Édouard Philippe,google_news,outlets,44.0
@@ -9079,7 +9079,7 @@ date,candidate,source,metric,value
 2026-12-11,Christine Lagarde,wikipedia,views,1187.0
 2026-12-11,David Lisnard,google_news,articles,100.0
 2026-12-11,David Lisnard,google_news,outlets,57.0
-2026-12-11,David Lisnard,google_trends,interest,279.4117647058824
+2026-12-11,David Lisnard,google_trends,interest,291.1764705882353
 2026-12-11,David Lisnard,wikipedia,views,87691.0
 2026-12-11,Dominique de Villepin,google_news,articles,14.0
 2026-12-11,Dominique de Villepin,google_news,outlets,14.0
@@ -9108,7 +9108,7 @@ date,candidate,source,metric,value
 2026-12-11,Jordan Bardella,wikipedia,views,1510.0
 2026-12-11,Marine Le Pen,google_news,articles,100.0
 2026-12-11,Marine Le Pen,google_news,outlets,62.0
-2026-12-11,Marine Le Pen,google_trends,interest,34.92063492063492
+2026-12-11,Marine Le Pen,google_trends,interest,36.507936507936506
 2026-12-11,Marine Le Pen,wikipedia,views,7098.0
 2026-12-11,Marine Tondelier,google_news,articles,35.0
 2026-12-11,Marine Tondelier,google_news,outlets,29.0
@@ -9123,7 +9123,7 @@ date,candidate,source,metric,value
 2026-12-11,Raphaël Glucksmann,wikipedia,views,4454.0
 2026-12-11,Teddy Riner,google_news,articles,41.0
 2026-12-11,Teddy Riner,google_news,outlets,32.0
-2026-12-11,Teddy Riner,google_trends,interest,20.0
+2026-12-11,Teddy Riner,google_trends,interest,18.181818181818183
 2026-12-11,Teddy Riner,wikipedia,views,1637.0
 2026-12-11,Édouard Philippe,google_news,articles,55.0
 2026-12-11,Édouard Philippe,google_news,outlets,41.0
@@ -9143,7 +9143,7 @@ date,candidate,source,metric,value
 2026-12-12,Christine Lagarde,wikipedia,views,1075.0
 2026-12-12,David Lisnard,google_news,articles,100.0
 2026-12-12,David Lisnard,google_news,outlets,45.0
-2026-12-12,David Lisnard,google_trends,interest,129.41176470588238
+2026-12-12,David Lisnard,google_trends,interest,135.29411764705884
 2026-12-12,David Lisnard,wikipedia,views,56194.0
 2026-12-12,Dominique de Villepin,google_news,articles,23.0
 2026-12-12,Dominique de Villepin,google_news,outlets,10.0
@@ -9187,7 +9187,7 @@ date,candidate,source,metric,value
 2026-12-12,Raphaël Glucksmann,wikipedia,views,4201.0
 2026-12-12,Teddy Riner,google_news,articles,32.0
 2026-12-12,Teddy Riner,google_news,outlets,27.0
-2026-12-12,Teddy Riner,google_trends,interest,20.0
+2026-12-12,Teddy Riner,google_trends,interest,18.181818181818183
 2026-12-12,Teddy Riner,wikipedia,views,2028.0
 2026-12-12,Édouard Philippe,google_news,articles,56.0
 2026-12-12,Édouard Philippe,google_news,outlets,33.0
@@ -9207,7 +9207,7 @@ date,candidate,source,metric,value
 2026-12-13,Christine Lagarde,wikipedia,views,1079.0
 2026-12-13,David Lisnard,google_news,articles,100.0
 2026-12-13,David Lisnard,google_news,outlets,53.0
-2026-12-13,David Lisnard,google_trends,interest,270.5882352941177
+2026-12-13,David Lisnard,google_trends,interest,264.7058823529412
 2026-12-13,David Lisnard,wikipedia,views,124998.0
 2026-12-13,Dominique de Villepin,google_news,articles,8.0
 2026-12-13,Dominique de Villepin,google_news,outlets,6.0
@@ -9236,11 +9236,11 @@ date,candidate,source,metric,value
 2026-12-13,Jordan Bardella,wikipedia,views,1896.0
 2026-12-13,Marine Le Pen,google_news,articles,100.0
 2026-12-13,Marine Le Pen,google_news,outlets,45.0
-2026-12-13,Marine Le Pen,google_trends,interest,33.33333333333333
+2026-12-13,Marine Le Pen,google_trends,interest,34.92063492063492
 2026-12-13,Marine Le Pen,wikipedia,views,6829.0
 2026-12-13,Marine Tondelier,google_news,articles,20.0
 2026-12-13,Marine Tondelier,google_news,outlets,17.0
-2026-12-13,Marine Tondelier,google_trends,interest,20.0
+2026-12-13,Marine Tondelier,google_trends,interest,18.181818181818183
 2026-12-13,Marine Tondelier,wikipedia,views,8563.0
 2026-12-13,Nicolas Dupont-Aignan,google_news,articles,7.0
 2026-12-13,Nicolas Dupont-Aignan,google_news,outlets,1.0
@@ -9253,7 +9253,7 @@ date,candidate,source,metric,value
 2026-12-13,Raphaël Glucksmann,wikipedia,views,6216.0
 2026-12-13,Teddy Riner,google_news,articles,12.0
 2026-12-13,Teddy Riner,google_news,outlets,5.0
-2026-12-13,Teddy Riner,google_trends,interest,10.0
+2026-12-13,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-13,Teddy Riner,wikipedia,views,1726.0
 2026-12-13,Édouard Philippe,google_news,articles,38.0
 2026-12-13,Édouard Philippe,google_news,outlets,27.0
@@ -9273,7 +9273,7 @@ date,candidate,source,metric,value
 2026-12-14,Christine Lagarde,wikipedia,views,1298.0
 2026-12-14,David Lisnard,google_news,articles,100.0
 2026-12-14,David Lisnard,google_news,outlets,42.0
-2026-12-14,David Lisnard,google_trends,interest,176.47058823529414
+2026-12-14,David Lisnard,google_trends,interest,179.41176470588238
 2026-12-14,David Lisnard,wikipedia,views,83444.0
 2026-12-14,Dominique de Villepin,google_news,articles,18.0
 2026-12-14,Dominique de Villepin,google_news,outlets,17.0
@@ -9306,7 +9306,7 @@ date,candidate,source,metric,value
 2026-12-14,Marine Le Pen,wikipedia,views,4398.0
 2026-12-14,Marine Tondelier,google_news,articles,100.0
 2026-12-14,Marine Tondelier,google_news,outlets,71.0
-2026-12-14,Marine Tondelier,google_trends,interest,10.0
+2026-12-14,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-14,Marine Tondelier,wikipedia,views,4249.0
 2026-12-14,Nicolas Dupont-Aignan,google_news,articles,5.0
 2026-12-14,Nicolas Dupont-Aignan,google_news,outlets,4.0
@@ -9319,7 +9319,7 @@ date,candidate,source,metric,value
 2026-12-14,Raphaël Glucksmann,wikipedia,views,4257.0
 2026-12-14,Teddy Riner,google_news,articles,15.0
 2026-12-14,Teddy Riner,google_news,outlets,13.0
-2026-12-14,Teddy Riner,google_trends,interest,10.0
+2026-12-14,Teddy Riner,google_trends,interest,18.181818181818183
 2026-12-14,Teddy Riner,wikipedia,views,1511.0
 2026-12-14,Édouard Philippe,google_news,articles,34.0
 2026-12-14,Édouard Philippe,google_news,outlets,31.0
@@ -9339,7 +9339,7 @@ date,candidate,source,metric,value
 2026-12-15,Christine Lagarde,wikipedia,views,1684.0
 2026-12-15,David Lisnard,google_news,articles,100.0
 2026-12-15,David Lisnard,google_news,outlets,53.0
-2026-12-15,David Lisnard,google_trends,interest,94.11764705882354
+2026-12-15,David Lisnard,google_trends,interest,97.05882352941177
 2026-12-15,David Lisnard,wikipedia,views,42947.0
 2026-12-15,Dominique de Villepin,google_news,articles,15.0
 2026-12-15,Dominique de Villepin,google_news,outlets,10.0
@@ -9372,7 +9372,7 @@ date,candidate,source,metric,value
 2026-12-15,Marine Le Pen,wikipedia,views,4312.0
 2026-12-15,Marine Tondelier,google_news,articles,84.0
 2026-12-15,Marine Tondelier,google_news,outlets,56.0
-2026-12-15,Marine Tondelier,google_trends,interest,10.0
+2026-12-15,Marine Tondelier,google_trends,interest,9.090909090909092
 2026-12-15,Marine Tondelier,wikipedia,views,3669.0
 2026-12-15,Nicolas Dupont-Aignan,google_news,articles,8.0
 2026-12-15,Nicolas Dupont-Aignan,google_news,outlets,5.0
@@ -9385,7 +9385,7 @@ date,candidate,source,metric,value
 2026-12-15,Raphaël Glucksmann,wikipedia,views,3996.0
 2026-12-15,Teddy Riner,google_news,articles,39.0
 2026-12-15,Teddy Riner,google_news,outlets,25.0
-2026-12-15,Teddy Riner,google_trends,interest,10.0
+2026-12-15,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-15,Teddy Riner,wikipedia,views,1341.0
 2026-12-15,Édouard Philippe,google_news,articles,45.0
 2026-12-15,Édouard Philippe,google_news,outlets,35.0
@@ -9434,7 +9434,7 @@ date,candidate,source,metric,value
 2026-12-16,Jordan Bardella,wikipedia,views,1599.0
 2026-12-16,Marine Le Pen,google_news,articles,100.0
 2026-12-16,Marine Le Pen,google_news,outlets,53.0
-2026-12-16,Marine Le Pen,google_trends,interest,85.71428571428571
+2026-12-16,Marine Le Pen,google_trends,interest,82.53968253968253
 2026-12-16,Marine Le Pen,wikipedia,views,7513.0
 2026-12-16,Marine Tondelier,google_news,articles,60.0
 2026-12-16,Marine Tondelier,google_news,outlets,41.0
@@ -9451,7 +9451,7 @@ date,candidate,source,metric,value
 2026-12-16,Raphaël Glucksmann,wikipedia,views,3565.0
 2026-12-16,Teddy Riner,google_news,articles,23.0
 2026-12-16,Teddy Riner,google_news,outlets,20.0
-2026-12-16,Teddy Riner,google_trends,interest,10.0
+2026-12-16,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-16,Teddy Riner,wikipedia,views,1682.0
 2026-12-16,Édouard Philippe,google_news,articles,58.0
 2026-12-16,Édouard Philippe,google_news,outlets,38.0
@@ -9471,7 +9471,7 @@ date,candidate,source,metric,value
 2026-12-17,Christine Lagarde,wikipedia,views,1363.0
 2026-12-17,David Lisnard,google_news,articles,100.0
 2026-12-17,David Lisnard,google_news,outlets,52.0
-2026-12-17,David Lisnard,google_trends,interest,55.88235294117648
+2026-12-17,David Lisnard,google_trends,interest,64.70588235294119
 2026-12-17,David Lisnard,wikipedia,views,22744.0
 2026-12-17,Dominique de Villepin,google_news,articles,10.0
 2026-12-17,Dominique de Villepin,google_news,outlets,10.0
@@ -9500,7 +9500,7 @@ date,candidate,source,metric,value
 2026-12-17,Jordan Bardella,wikipedia,views,1748.0
 2026-12-17,Marine Le Pen,google_news,articles,100.0
 2026-12-17,Marine Le Pen,google_news,outlets,44.0
-2026-12-17,Marine Le Pen,google_trends,interest,60.317460317460316
+2026-12-17,Marine Le Pen,google_trends,interest,61.9047619047619
 2026-12-17,Marine Le Pen,wikipedia,views,5244.0
 2026-12-17,Marine Tondelier,google_news,articles,42.0
 2026-12-17,Marine Tondelier,google_news,outlets,33.0
@@ -9509,13 +9509,15 @@ date,candidate,source,metric,value
 2026-12-17,Nicolas Dupont-Aignan,google_news,articles,8.0
 2026-12-17,Nicolas Dupont-Aignan,google_news,outlets,5.0
 2026-12-17,Nicolas Dupont-Aignan,wikipedia,views,671.0
+2026-12-17,Raphaël Glucksmann,gdelt,articles,1.0
+2026-12-17,Raphaël Glucksmann,gdelt,articles_share,2.458210422812193
 2026-12-17,Raphaël Glucksmann,google_news,articles,40.0
 2026-12-17,Raphaël Glucksmann,google_news,outlets,28.0
 2026-12-17,Raphaël Glucksmann,google_trends,interest,3.1746031746031744
 2026-12-17,Raphaël Glucksmann,wikipedia,views,3462.0
 2026-12-17,Teddy Riner,google_news,articles,32.0
 2026-12-17,Teddy Riner,google_news,outlets,26.0
-2026-12-17,Teddy Riner,google_trends,interest,10.0
+2026-12-17,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-17,Teddy Riner,wikipedia,views,1377.0
 2026-12-17,Édouard Philippe,google_news,articles,46.0
 2026-12-17,Édouard Philippe,google_news,outlets,35.0
@@ -9535,7 +9537,7 @@ date,candidate,source,metric,value
 2026-12-18,Christine Lagarde,wikipedia,views,1255.0
 2026-12-18,David Lisnard,google_news,articles,100.0
 2026-12-18,David Lisnard,google_news,outlets,59.0
-2026-12-18,David Lisnard,google_trends,interest,47.05882352941177
+2026-12-18,David Lisnard,google_trends,interest,50.0
 2026-12-18,David Lisnard,wikipedia,views,17276.0
 2026-12-18,Dominique de Villepin,google_news,articles,18.0
 2026-12-18,Dominique de Villepin,google_news,outlets,16.0
@@ -9577,7 +9579,7 @@ date,candidate,source,metric,value
 2026-12-18,Raphaël Glucksmann,google_news,outlets,36.0
 2026-12-18,Raphaël Glucksmann,google_trends,interest,4.761904761904762
 2026-12-18,Raphaël Glucksmann,wikipedia,views,4421.0
-2026-12-18,Teddy Riner,google_trends,interest,10.0
+2026-12-18,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-18,Teddy Riner,wikipedia,views,1335.0
 2026-12-18,Édouard Philippe,google_news,articles,46.0
 2026-12-18,Édouard Philippe,google_news,outlets,28.0
@@ -9589,13 +9591,13 @@ date,candidate,source,metric,value
 2026-12-18,Éric Zemmour,wikipedia,views,5907.0
 2026-12-19,Bruno Retailleau,google_news,articles,51.0
 2026-12-19,Bruno Retailleau,google_news,outlets,40.0
-2026-12-19,Bruno Retailleau,google_trends,interest,5.882352941176471
+2026-12-19,Bruno Retailleau,google_trends,interest,8.823529411764707
 2026-12-19,Bruno Retailleau,wikipedia,views,3065.0
 2026-12-19,Christine Lagarde,google_trends,interest,1.5873015873015872
 2026-12-19,Christine Lagarde,wikipedia,views,926.0
 2026-12-19,David Lisnard,google_news,articles,100.0
 2026-12-19,David Lisnard,google_news,outlets,61.0
-2026-12-19,David Lisnard,google_trends,interest,44.117647058823536
+2026-12-19,David Lisnard,google_trends,interest,47.05882352941177
 2026-12-19,David Lisnard,wikipedia,views,17298.0
 2026-12-19,Dominique de Villepin,google_news,articles,12.0
 2026-12-19,Dominique de Villepin,google_news,outlets,11.0
@@ -9631,13 +9633,15 @@ date,candidate,source,metric,value
 2026-12-19,Nicolas Dupont-Aignan,google_news,articles,13.0
 2026-12-19,Nicolas Dupont-Aignan,google_news,outlets,4.0
 2026-12-19,Nicolas Dupont-Aignan,wikipedia,views,545.0
+2026-12-19,Raphaël Glucksmann,gdelt,articles,1.0
+2026-12-19,Raphaël Glucksmann,gdelt,articles_share,3.50385423966363
 2026-12-19,Raphaël Glucksmann,google_news,articles,73.0
 2026-12-19,Raphaël Glucksmann,google_news,outlets,58.0
-2026-12-19,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-12-19,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-12-19,Raphaël Glucksmann,wikipedia,views,7860.0
 2026-12-19,Teddy Riner,google_news,articles,50.0
 2026-12-19,Teddy Riner,google_news,outlets,8.0
-2026-12-19,Teddy Riner,google_trends,interest,10.0
+2026-12-19,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-19,Teddy Riner,wikipedia,views,1235.0
 2026-12-19,Édouard Philippe,google_news,articles,27.0
 2026-12-19,Édouard Philippe,google_news,outlets,20.0
@@ -9649,13 +9653,13 @@ date,candidate,source,metric,value
 2026-12-19,Éric Zemmour,wikipedia,views,4824.0
 2026-12-20,Bruno Retailleau,google_news,articles,44.0
 2026-12-20,Bruno Retailleau,google_news,outlets,25.0
-2026-12-20,Bruno Retailleau,google_trends,interest,5.882352941176471
+2026-12-20,Bruno Retailleau,google_trends,interest,2.9411764705882355
 2026-12-20,Christine Lagarde,google_news,articles,10.0
 2026-12-20,Christine Lagarde,google_news,outlets,9.0
-2026-12-20,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-12-20,Christine Lagarde,google_trends,interest,3.1746031746031744
 2026-12-20,David Lisnard,google_news,articles,100.0
 2026-12-20,David Lisnard,google_news,outlets,55.0
-2026-12-20,David Lisnard,google_trends,interest,52.94117647058824
+2026-12-20,David Lisnard,google_trends,interest,58.82352941176471
 2026-12-20,Dominique de Villepin,google_news,articles,11.0
 2026-12-20,Dominique de Villepin,google_news,outlets,9.0
 2026-12-20,Fabien Roussel,google_news,articles,46.0
@@ -9671,26 +9675,75 @@ date,candidate,source,metric,value
 2026-12-20,Gabriel Attal,google_trends,interest,2.9411764705882355
 2026-12-20,Jean-Luc Mélenchon,google_news,articles,63.0
 2026-12-20,Jean-Luc Mélenchon,google_news,outlets,45.0
-2026-12-20,Jean-Luc Mélenchon,google_trends,interest,0.0
+2026-12-20,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
 2026-12-20,Jordan Bardella,google_news,articles,60.0
 2026-12-20,Jordan Bardella,google_news,outlets,11.0
 2026-12-20,Marine Le Pen,google_news,articles,71.0
 2026-12-20,Marine Le Pen,google_news,outlets,33.0
-2026-12-20,Marine Le Pen,google_trends,interest,20.634920634920633
+2026-12-20,Marine Le Pen,google_trends,interest,22.22222222222222
 2026-12-20,Marine Tondelier,google_news,articles,11.0
 2026-12-20,Marine Tondelier,google_news,outlets,10.0
 2026-12-20,Marine Tondelier,google_trends,interest,0.0
 2026-12-20,Nicolas Dupont-Aignan,google_news,articles,43.0
 2026-12-20,Nicolas Dupont-Aignan,google_news,outlets,4.0
+2026-12-20,Raphaël Glucksmann,gdelt,articles,2.0
+2026-12-20,Raphaël Glucksmann,gdelt,articles_share,5.6850483229107445
 2026-12-20,Raphaël Glucksmann,google_news,articles,44.0
 2026-12-20,Raphaël Glucksmann,google_news,outlets,32.0
 2026-12-20,Raphaël Glucksmann,google_trends,interest,6.349206349206349
 2026-12-20,Teddy Riner,google_news,articles,37.0
 2026-12-20,Teddy Riner,google_news,outlets,12.0
-2026-12-20,Teddy Riner,google_trends,interest,10.0
+2026-12-20,Teddy Riner,google_trends,interest,9.090909090909092
 2026-12-20,Édouard Philippe,google_news,articles,31.0
 2026-12-20,Édouard Philippe,google_news,outlets,25.0
 2026-12-20,Édouard Philippe,google_trends,interest,1.5873015873015872
 2026-12-20,Éric Zemmour,google_news,articles,38.0
 2026-12-20,Éric Zemmour,google_news,outlets,15.0
 2026-12-20,Éric Zemmour,google_trends,interest,0.0
+2026-12-21,Bruno Retailleau,google_news,articles,50.0
+2026-12-21,Bruno Retailleau,google_news,outlets,24.0
+2026-12-21,Bruno Retailleau,google_trends,interest,2.9411764705882355
+2026-12-21,Christine Lagarde,google_news,articles,8.0
+2026-12-21,Christine Lagarde,google_news,outlets,7.0
+2026-12-21,Christine Lagarde,google_trends,interest,1.5873015873015872
+2026-12-21,David Lisnard,google_news,articles,100.0
+2026-12-21,David Lisnard,google_news,outlets,59.0
+2026-12-21,David Lisnard,google_trends,interest,55.88235294117648
+2026-12-21,Dominique de Villepin,google_news,articles,14.0
+2026-12-21,Dominique de Villepin,google_news,outlets,10.0
+2026-12-21,Fabien Roussel,google_news,articles,34.0
+2026-12-21,Fabien Roussel,google_news,outlets,8.0
+2026-12-21,François Hollande,google_news,articles,16.0
+2026-12-21,François Hollande,google_news,outlets,9.0
+2026-12-21,François Hollande,google_trends,interest,2.9411764705882355
+2026-12-21,François Ruffin,google_news,articles,9.0
+2026-12-21,François Ruffin,google_news,outlets,6.0
+2026-12-21,François Ruffin,google_trends,interest,0.0
+2026-12-21,Gabriel Attal,google_news,articles,17.0
+2026-12-21,Gabriel Attal,google_news,outlets,12.0
+2026-12-21,Gabriel Attal,google_trends,interest,2.9411764705882355
+2026-12-21,Jean-Luc Mélenchon,google_news,articles,100.0
+2026-12-21,Jean-Luc Mélenchon,google_news,outlets,63.0
+2026-12-21,Jean-Luc Mélenchon,google_trends,interest,1.5873015873015872
+2026-12-21,Jordan Bardella,google_news,articles,56.0
+2026-12-21,Jordan Bardella,google_news,outlets,22.0
+2026-12-21,Marine Le Pen,google_news,articles,90.0
+2026-12-21,Marine Le Pen,google_news,outlets,58.0
+2026-12-21,Marine Le Pen,google_trends,interest,19.047619047619047
+2026-12-21,Marine Tondelier,google_news,articles,9.0
+2026-12-21,Marine Tondelier,google_news,outlets,8.0
+2026-12-21,Marine Tondelier,google_trends,interest,0.0
+2026-12-21,Nicolas Dupont-Aignan,google_news,articles,46.0
+2026-12-21,Nicolas Dupont-Aignan,google_news,outlets,14.0
+2026-12-21,Raphaël Glucksmann,google_news,articles,52.0
+2026-12-21,Raphaël Glucksmann,google_news,outlets,40.0
+2026-12-21,Raphaël Glucksmann,google_trends,interest,4.761904761904762
+2026-12-21,Teddy Riner,google_news,articles,32.0
+2026-12-21,Teddy Riner,google_news,outlets,13.0
+2026-12-21,Teddy Riner,google_trends,interest,9.090909090909092
+2026-12-21,Édouard Philippe,google_news,articles,32.0
+2026-12-21,Édouard Philippe,google_news,outlets,24.0
+2026-12-21,Édouard Philippe,google_trends,interest,0.0
+2026-12-21,Éric Zemmour,google_news,articles,41.0
+2026-12-21,Éric Zemmour,google_news,outlets,24.0
+2026-12-21,Éric Zemmour,google_trends,interest,0.0
