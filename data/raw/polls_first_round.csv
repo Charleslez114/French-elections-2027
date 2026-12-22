@@ -256,6 +256,19 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 0669df042e,Ifop,2026-02-26,2026-02-27,1393,January – June 2026,9,Nicolas Dupont-Aignan,3.0,0669df042e-9
 0669df042e,Ifop,2026-02-26,2026-02-27,1393,January – June 2026,9,Raphaël Glucksmann,16.0,0669df042e-9
 0669df042e,Ifop,2026-02-26,2026-02-27,1393,January – June 2026,9,Éric Zemmour,4.0,0669df042e-9
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Bruno Retailleau,3.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,David Lisnard,18.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Dominique de Villepin,2.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Fabien Roussel,1.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Gabriel Attal,2.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Jean-Luc Mélenchon,19.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Marine Le Pen,32.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Nathalie Arthaud,0.5,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Nicolas Dupont-Aignan,1.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Raphaël Glucksmann,12.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Teddy Riner,1.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Édouard Philippe,7.0,07fdb5b7cd-0
+07fdb5b7cd,OpinionWay,2026-12-14,2026-12-15,1032,December 2026,0,Éric Zemmour,2.0,07fdb5b7cd-0
 0a6099d547,Cluster17,2026-11-09,2026-11-10,1242,November 2026,0,Bruno Retailleau,5.0,0a6099d547-0
 0a6099d547,Cluster17,2026-11-09,2026-11-10,1242,November 2026,0,Christine Lagarde,8.0,0a6099d547-0
 0a6099d547,Cluster17,2026-11-09,2026-11-10,1242,November 2026,0,David Lisnard,8.0,0a6099d547-0
@@ -362,6 +375,74 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 0c9e078258,Elabe,2026-10-14,2026-10-16,1701,October 2026,5,Raphaël Glucksmann,16.0,0c9e078258-5
 0c9e078258,Elabe,2026-10-14,2026-10-16,1701,October 2026,5,Édouard Philippe,16.5,0c9e078258-5
 0c9e078258,Elabe,2026-10-14,2026-10-16,1701,October 2026,5,Éric Zemmour,3.0,0c9e078258-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Bruno Retailleau,4.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,David Lisnard,14.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Dominique de Villepin,2.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Fabien Roussel,2.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Gabriel Attal,3.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Jean-Luc Mélenchon,13.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Marine Le Pen,32.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Marine Tondelier,2.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Natacha Polony,1.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Nathalie Arthaud,1.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Nicolas Dupont-Aignan,2.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Raphaël Glucksmann,12.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Teddy Riner,1.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Édouard Philippe,6.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,0,Éric Zemmour,4.0,15520d6087-0
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,David Lisnard,17.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Dominique de Villepin,4.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Fabien Roussel,3.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Jean-Luc Mélenchon,14.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Marine Le Pen,33.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Marine Tondelier,2.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Nathalie Arthaud,2.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Nicolas Dupont-Aignan,2.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Raphaël Glucksmann,12.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Édouard Philippe,7.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,1,Éric Zemmour,4.0,15520d6087-1
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,David Lisnard,20.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Dominique de Villepin,5.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Fabien Roussel,3.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Jean-Luc Mélenchon,16.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Marine Le Pen,35.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Nathalie Arthaud,1.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Nicolas Dupont-Aignan,3.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Raphaël Glucksmann,14.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,2,Éric Zemmour,4.0,15520d6087-2
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Dominique de Villepin,5.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Fabien Roussel,3.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Jean-Luc Mélenchon,16.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Marine Le Pen,39.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Nathalie Arthaud,2.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Nicolas Dupont-Aignan,4.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Raphaël Glucksmann,15.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Édouard Philippe,12.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,3,Éric Zemmour,5.0,15520d6087-3
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,David Lisnard,18.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Dominique de Villepin,3.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Fabien Roussel,3.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Gabriel Attal,5.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Jean-Luc Mélenchon,15.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Marine Le Pen,34.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Marine Tondelier,3.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Nathalie Arthaud,1.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Nicolas Dupont-Aignan,2.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Raphaël Glucksmann,12.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,4,Éric Zemmour,4.0,15520d6087-4
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Bruno Retailleau,4.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,David Lisnard,15.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Dominique de Villepin,2.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Fabien Roussel,3.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Gabriel Attal,4.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Jean-Luc Mélenchon,15.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Marine Le Pen,31.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Marine Tondelier,2.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Nathalie Arthaud,2.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Nicolas Dupont-Aignan,3.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Raphaël Glucksmann,12.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Édouard Philippe,5.0,15520d6087-5
+15520d6087,YouGov,2026-12-09,2026-12-15,1045,December 2026,5,Éric Zemmour,3.0,15520d6087-5
 195ff0d272,Ifop,2026-11-02,2026-11-04,1834,November 2026,0,Fabien Roussel,3.0,195ff0d272-0
 195ff0d272,Ifop,2026-11-02,2026-11-04,1834,November 2026,0,Jean-Luc Mélenchon,18.0,195ff0d272-0
 195ff0d272,Ifop,2026-11-02,2026-11-04,1834,November 2026,0,Marine Le Pen,37.0,195ff0d272-0
@@ -579,6 +660,43 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 2c60274946,OpinionWay,2026-11-25,2026-11-26,912,November 2026,1,Teddy Riner,2.0,2c60274946-1
 2c60274946,OpinionWay,2026-11-25,2026-11-26,912,November 2026,1,Édouard Philippe,8.0,2c60274946-1
 2c60274946,OpinionWay,2026-11-25,2026-11-26,912,November 2026,1,Éric Zemmour,3.0,2c60274946-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Bruno Retailleau,3.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,David Lisnard,17.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Dominique de Villepin,2.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Fabien Roussel,1.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Gabriel Attal,5.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Jean-Luc Mélenchon,19.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Marine Le Pen,31.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Nathalie Arthaud,1.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Nicolas Dupont-Aignan,1.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Raphaël Glucksmann,10.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Teddy Riner,1.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Édouard Philippe,6.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,0,Éric Zemmour,3.0,2d56663191-0
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Bruno Retailleau,3.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,David Lisnard,18.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Dominique de Villepin,2.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Fabien Roussel,2.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Jean-Luc Mélenchon,19.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Marine Le Pen,31.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Nathalie Arthaud,1.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Nicolas Dupont-Aignan,1.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Raphaël Glucksmann,10.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Teddy Riner,1.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Édouard Philippe,8.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,1,Éric Zemmour,4.0,2d56663191-1
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Bruno Retailleau,4.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,David Lisnard,18.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Dominique de Villepin,2.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Fabien Roussel,2.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Gabriel Attal,6.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Jean-Luc Mélenchon,18.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Marine Le Pen,32.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Nathalie Arthaud,1.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Nicolas Dupont-Aignan,1.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Raphaël Glucksmann,11.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Teddy Riner,1.0,2d56663191-2
+2d56663191,Harris Interactive,2026-12-15,2026-12-17,2059,December 2026,2,Éric Zemmour,4.0,2d56663191-2
 3059362a7d,Cluster17,2025-09-30,2025-10-01,1534,March – December 2025,0,Bruno Retailleau,14.0,3059362a7d-0
 3059362a7d,Cluster17,2025-09-30,2025-10-01,1534,March – December 2025,0,Fabien Roussel,3.0,3059362a7d-0
 3059362a7d,Cluster17,2025-09-30,2025-10-01,1534,March – December 2025,0,Gabriel Attal,12.0,3059362a7d-0
@@ -615,6 +733,46 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 3059362a7d,Cluster17,2025-09-30,2025-10-01,1534,March – December 2025,3,Nicolas Dupont-Aignan,4.0,3059362a7d-3
 3059362a7d,Cluster17,2025-09-30,2025-10-01,1534,March – December 2025,3,Édouard Philippe,19.5,3059362a7d-3
 3059362a7d,Cluster17,2025-09-30,2025-10-01,1534,March – December 2025,3,Éric Zemmour,5.5,3059362a7d-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Bruno Retailleau,2.5,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,David Lisnard,17.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Dominique de Villepin,1.5,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Fabien Roussel,2.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Gabriel Attal,3.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Jean-Luc Mélenchon,19.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Marine Le Pen,31.5,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Natacha Polony,1.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Nathalie Arthaud,0.5,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Nicolas Dupont-Aignan,1.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Raphaël Glucksmann,11.5,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Teddy Riner,1.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Édouard Philippe,6.0,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,0,Éric Zemmour,2.5,3095a77456-0
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,David Lisnard,18.5,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Dominique de Villepin,2.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Fabien Roussel,2.5,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Jean-Luc Mélenchon,20.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Marine Le Pen,33.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Nathalie Arthaud,0.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Nicolas Dupont-Aignan,1.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Raphaël Glucksmann,12.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Édouard Philippe,8.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,1,Éric Zemmour,3.0,3095a77456-1
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Fabien Roussel,3.0,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Jean-Luc Mélenchon,21.5,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Marine Le Pen,35.5,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Nathalie Arthaud,0.5,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Nicolas Dupont-Aignan,2.5,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Raphaël Glucksmann,15.5,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Édouard Philippe,16.5,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,2,Éric Zemmour,5.0,3095a77456-2
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,David Lisnard,23.0,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Fabien Roussel,3.0,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Jean-Luc Mélenchon,21.5,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Marine Le Pen,33.0,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Nathalie Arthaud,0.0,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Nicolas Dupont-Aignan,2.0,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Raphaël Glucksmann,15.0,3095a77456-3
+3095a77456,Ifop,2026-12-14,2026-12-16,1605,December 2026,3,Éric Zemmour,2.5,3095a77456-3
 321dbf439d,Ifop,2024-04-16,2024-04-18,1090,March 2023 – March 2025,0,Fabien Roussel,5.0,321dbf439d-0
 321dbf439d,Ifop,2024-04-16,2024-04-18,1090,March 2023 – March 2025,0,Gabriel Attal,22.0,321dbf439d-0
 321dbf439d,Ifop,2024-04-16,2024-04-18,1090,March 2023 – March 2025,0,Jean Lassalle,2.5,321dbf439d-0
@@ -921,6 +1079,55 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 46b2636145,Ifop,2023-10-24,2023-10-25,1179,March 2023 – March 2025,4,Philippe Poutou,2.0,46b2636145-4
 46b2636145,Ifop,2023-10-24,2023-10-25,1179,March 2023 – March 2025,4,Édouard Philippe,25.0,46b2636145-4
 46b2636145,Ifop,2023-10-24,2023-10-25,1179,March 2023 – March 2025,4,Éric Zemmour,6.5,46b2636145-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Bruno Retailleau,2.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,David Lisnard,14.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Dominique de Villepin,2.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Fabien Roussel,1.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Gabriel Attal,3.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Jean-Luc Mélenchon,17.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Marine Le Pen,30.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Marine Tondelier,1.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Natacha Polony,1.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Nathalie Arthaud,1.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Nicolas Dupont-Aignan,3.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Raphaël Glucksmann,11.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Teddy Riner,1.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Édouard Philippe,6.5,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,0,Éric Zemmour,3.0,4a4acbaef8-0
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,David Lisnard,18.0,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Fabien Roussel,2.0,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Jean-Luc Mélenchon,18.5,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Marine Le Pen,31.0,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Nathalie Arthaud,1.5,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Nicolas Dupont-Aignan,3.0,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Raphaël Glucksmann,13.0,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Édouard Philippe,9.5,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,1,Éric Zemmour,3.5,4a4acbaef8-1
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,David Lisnard,19.5,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Fabien Roussel,3.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,François Hollande,8.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Jean-Luc Mélenchon,20.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Marine Le Pen,32.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Nathalie Arthaud,1.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Nicolas Dupont-Aignan,3.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Édouard Philippe,10.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,2,Éric Zemmour,3.0,4a4acbaef8-2
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,David Lisnard,21.0,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Fabien Roussel,2.5,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Jean-Luc Mélenchon,19.0,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Marine Le Pen,33.0,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Nathalie Arthaud,0.5,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Nicolas Dupont-Aignan,3.5,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Raphaël Glucksmann,17.0,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,3,Éric Zemmour,3.0,4a4acbaef8-3
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Fabien Roussel,3.0,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Jean-Luc Mélenchon,19.0,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Marine Le Pen,38.5,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Nathalie Arthaud,1.0,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Nicolas Dupont-Aignan,3.5,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Raphaël Glucksmann,15.5,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Édouard Philippe,15.5,4a4acbaef8-4
+4a4acbaef8,Elabe,2026-12-10,2026-12-11,1420,December 2026,4,Éric Zemmour,4.0,4a4acbaef8-4
 4b20756ddb,Elabe,2025-04-02,2025-04-04,1413,March – December 2025,0,Bruno Retailleau,8.0,4b20756ddb-0
 4b20756ddb,Elabe,2025-04-02,2025-04-04,1413,March – December 2025,0,Fabien Roussel,6.0,4b20756ddb-0
 4b20756ddb,Elabe,2025-04-02,2025-04-04,1413,March – December 2025,0,Jean-Luc Mélenchon,10.0,4b20756ddb-0
@@ -1891,6 +2098,83 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 748c3e0aee,Harris Interactive,2024-07-07,2024-07-08,2496,March 2023 – March 2025,3,Philippe Poutou,2.0,748c3e0aee-3
 748c3e0aee,Harris Interactive,2024-07-07,2024-07-08,2496,March 2023 – March 2025,3,Édouard Philippe,24.0,748c3e0aee-3
 748c3e0aee,Harris Interactive,2024-07-07,2024-07-08,2496,March 2023 – March 2025,3,Éric Zemmour,4.0,748c3e0aee-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Bruno Retailleau,4.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,David Lisnard,16.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Dominique de Villepin,2.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Fabien Roussel,1.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Gabriel Attal,5.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Jean-Luc Mélenchon,17.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Marine Le Pen,31.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Marine Tondelier,1.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Nathalie Arthaud,1.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Nicolas Dupont-Aignan,1.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Raphaël Glucksmann,9.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Teddy Riner,1.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Édouard Philippe,6.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,0,Éric Zemmour,5.0,754fbe2b0e-0
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Bruno Retailleau,4.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,David Lisnard,16.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Dominique de Villepin,2.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Fabien Roussel,1.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Gabriel Attal,5.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Jean-Luc Mélenchon,17.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Marine Le Pen,31.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Nathalie Arthaud,1.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Nicolas Dupont-Aignan,1.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Raphaël Glucksmann,10.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Teddy Riner,1.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Édouard Philippe,6.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,1,Éric Zemmour,5.0,754fbe2b0e-1
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Bruno Retailleau,3.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,David Lisnard,18.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Dominique de Villepin,2.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Fabien Roussel,1.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Jean-Luc Mélenchon,18.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Marine Le Pen,32.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Marine Tondelier,1.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Nathalie Arthaud,1.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Nicolas Dupont-Aignan,1.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Raphaël Glucksmann,10.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Teddy Riner,1.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Édouard Philippe,8.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,2,Éric Zemmour,4.0,754fbe2b0e-2
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Bruno Retailleau,4.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,David Lisnard,16.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Dominique de Villepin,2.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Fabien Roussel,2.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Jean-Luc Mélenchon,18.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Marine Le Pen,32.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Nathalie Arthaud,1.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Nicolas Dupont-Aignan,1.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Raphaël Glucksmann,10.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Teddy Riner,1.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Édouard Philippe,8.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,3,Éric Zemmour,4.0,754fbe2b0e-3
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Bruno Retailleau,5.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,David Lisnard,16.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Dominique de Villepin,2.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Fabien Roussel,2.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Gabriel Attal,6.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Jean-Luc Mélenchon,17.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Marine Le Pen,33.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Marine Tondelier,1.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Nathalie Arthaud,1.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Nicolas Dupont-Aignan,1.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Raphaël Glucksmann,11.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Teddy Riner,1.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,4,Éric Zemmour,4.0,754fbe2b0e-4
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Bruno Retailleau,4.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,David Lisnard,17.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Dominique de Villepin,2.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Fabien Roussel,2.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Gabriel Attal,6.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Jean-Luc Mélenchon,18.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Marine Le Pen,33.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Nathalie Arthaud,1.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Nicolas Dupont-Aignan,1.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Raphaël Glucksmann,11.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Teddy Riner,1.0,754fbe2b0e-5
+754fbe2b0e,Harris Interactive,2026-12-02,2026-12-03,2103,December 2026,5,Éric Zemmour,4.0,754fbe2b0e-5
 810fcd8d26,Ifop,2025-09-24,2025-09-25,1210,March – December 2025,0,Bruno Retailleau,9.0,810fcd8d26-0
 810fcd8d26,Ifop,2025-09-24,2025-09-25,1210,March – December 2025,0,Dominique de Villepin,5.0,810fcd8d26-0
 810fcd8d26,Ifop,2025-09-24,2025-09-25,1210,March – December 2025,0,Fabien Roussel,3.0,810fcd8d26-0
@@ -2072,6 +2356,37 @@ poll_id,pollster,start_date,end_date,sample_size,section,scenario,candidate,shar
 8f4ac1da83,OpinionWay,2026-06-10,2026-06-11,1001,January – June 2026,2,Nicolas Dupont-Aignan,2.0,8f4ac1da83-2
 8f4ac1da83,OpinionWay,2026-06-10,2026-06-11,1001,January – June 2026,2,Raphaël Glucksmann,14.0,8f4ac1da83-2
 8f4ac1da83,OpinionWay,2026-06-10,2026-06-11,1001,January – June 2026,2,Éric Zemmour,4.0,8f4ac1da83-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,David Lisnard,17.5,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Fabien Roussel,1.0,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Jean-Luc Mélenchon,19.5,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Marine Le Pen,30.5,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Marine Tondelier,2.0,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Nathalie Arthaud,0.5,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Nicolas Dupont-Aignan,2.0,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Raphaël Glucksmann,11.5,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Teddy Riner,3.0,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Édouard Philippe,9.0,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,0,Éric Zemmour,3.5,8f6cee8ce0-0
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Fabien Roussel,1.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Jean-Luc Mélenchon,21.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Marine Le Pen,37.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Marine Tondelier,1.5,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Nathalie Arthaud,1.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Nicolas Dupont-Aignan,2.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Raphaël Glucksmann,13.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Teddy Riner,3.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Édouard Philippe,15.5,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,1,Éric Zemmour,5.0,8f6cee8ce0-1
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,David Lisnard,20.0,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Fabien Roussel,1.0,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Jean-Luc Mélenchon,21.0,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Marine Le Pen,31.5,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Marine Tondelier,1.5,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Nathalie Arthaud,1.0,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Nicolas Dupont-Aignan,2.0,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Raphaël Glucksmann,14.0,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Teddy Riner,3.5,8f6cee8ce0-2
+8f6cee8ce0,Odoxa,2026-12-02,2026-12-03,1302,December 2026,2,Éric Zemmour,4.5,8f6cee8ce0-2
 9108c996ee,Elabe,2026-07-09,2026-07-10,1503,July 2026 – August 2026,0,Bruno Retailleau,8.0,9108c996ee-0
 9108c996ee,Elabe,2026-07-09,2026-07-10,1503,July 2026 – August 2026,0,Dominique de Villepin,2.5,9108c996ee-0
 9108c996ee,Elabe,2026-07-09,2026-07-10,1503,July 2026 – August 2026,0,Fabien Roussel,2.5,9108c996ee-0
@@ -2670,6 +2985,59 @@ c39bb4f080,Ifop,2026-05-26,2026-05-28,1368,January – June 2026,10,Nicolas Dupo
 c39bb4f080,Ifop,2026-05-26,2026-05-28,1368,January – June 2026,10,Raphaël Glucksmann,10.0,c39bb4f080-10
 c39bb4f080,Ifop,2026-05-26,2026-05-28,1368,January – June 2026,10,Édouard Philippe,18.0,c39bb4f080-10
 c39bb4f080,Ifop,2026-05-26,2026-05-28,1368,January – June 2026,10,Éric Zemmour,3.5,c39bb4f080-10
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Bruno Retailleau,2.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,David Lisnard,17.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Dominique de Villepin,1.5,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Fabien Roussel,2.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Gabriel Attal,3.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Jean-Luc Mélenchon,18.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Marine Le Pen,31.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Marine Tondelier,1.5,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Natacha Polony,1.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Nathalie Arthaud,0.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Nicolas Dupont-Aignan,2.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Raphaël Glucksmann,10.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Teddy Riner,1.5,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Édouard Philippe,7.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,0,Éric Zemmour,3.0,c4efaec0af-0
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Bruno Retailleau,2.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,David Lisnard,18.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Dominique de Villepin,2.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Fabien Roussel,2.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Gabriel Attal,3.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Jean-Luc Mélenchon,18.5,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Marine Le Pen,32.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Nathalie Arthaud,0.5,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Nicolas Dupont-Aignan,1.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Raphaël Glucksmann,11.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Édouard Philippe,7.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,1,Éric Zemmour,3.0,c4efaec0af-1
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,David Lisnard,19.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Dominique de Villepin,3.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Fabien Roussel,2.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Jean-Luc Mélenchon,18.5,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Marine Le Pen,32.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Nathalie Arthaud,0.5,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Nicolas Dupont-Aignan,1.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Raphaël Glucksmann,12.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Édouard Philippe,9.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,2,Éric Zemmour,3.0,c4efaec0af-2
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Fabien Roussel,3.5,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Jean-Luc Mélenchon,20.0,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Marine Le Pen,35.0,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Nathalie Arthaud,0.5,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Nicolas Dupont-Aignan,3.0,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Raphaël Glucksmann,15.5,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Édouard Philippe,17.0,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,3,Éric Zemmour,5.0,c4efaec0af-3
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,David Lisnard,23.0,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Fabien Roussel,3.0,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Jean-Luc Mélenchon,21.0,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Marine Le Pen,32.0,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Nathalie Arthaud,0.5,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Nicolas Dupont-Aignan,2.0,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Raphaël Glucksmann,15.0,c4efaec0af-4
+c4efaec0af,Ifop,2026-12-07,2026-12-09,1884,December 2026,4,Éric Zemmour,3.5,c4efaec0af-4
 cf9c79a4dc,Ipsos BVA,2026-10-21,2026-10-22,1500,October 2026,0,Bruno Retailleau,7.5,cf9c79a4dc-0
 cf9c79a4dc,Ipsos BVA,2026-10-21,2026-10-22,1500,October 2026,0,Fabien Roussel,2.0,cf9c79a4dc-0
 cf9c79a4dc,Ipsos BVA,2026-10-21,2026-10-22,1500,October 2026,0,Gabriel Attal,4.0,cf9c79a4dc-0
@@ -2966,6 +3334,69 @@ e2586c8410,Odoxa,2025-04-23,2025-04-24,1005,March – December 2025,1,Philippe P
 e2586c8410,Odoxa,2025-04-23,2025-04-24,1005,March – December 2025,1,Raphaël Glucksmann,12.0,e2586c8410-1
 e2586c8410,Odoxa,2025-04-23,2025-04-24,1005,March – December 2025,1,Édouard Philippe,20.0,e2586c8410-1
 e2586c8410,Odoxa,2025-04-23,2025-04-24,1005,March – December 2025,1,Éric Zemmour,3.0,e2586c8410-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Bruno Retailleau,3.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,David Lisnard,13.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Dominique de Villepin,2.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Fabien Roussel,2.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Gabriel Attal,3.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Jean-Luc Mélenchon,17.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Marine Le Pen,29.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Marine Tondelier,2.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Natacha Polony,1.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Nathalie Arthaud,0.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Nicolas Dupont-Aignan,2.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Raphaël Glucksmann,11.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Teddy Riner,1.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Édouard Philippe,7.5,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,0,Éric Zemmour,3.0,e6a85caa4d-0
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,David Lisnard,15.5,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Dominique de Villepin,3.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Fabien Roussel,2.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Jean-Luc Mélenchon,17.5,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Marine Le Pen,30.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Marine Tondelier,3.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Nathalie Arthaud,0.5,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Nicolas Dupont-Aignan,2.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Raphaël Glucksmann,12.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Teddy Riner,2.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Édouard Philippe,9.5,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,1,Éric Zemmour,3.0,e6a85caa4d-1
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,David Lisnard,17.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Dominique de Villepin,3.5,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Fabien Roussel,2.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Gabriel Attal,6.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Jean-Luc Mélenchon,17.5,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Marine Le Pen,30.5,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Marine Tondelier,3.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Nathalie Arthaud,0.5,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Nicolas Dupont-Aignan,2.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Raphaël Glucksmann,13.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Teddy Riner,2.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,2,Éric Zemmour,3.0,e6a85caa4d-2
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Bruno Retailleau,7.0,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Dominique de Villepin,3.5,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Fabien Roussel,2.0,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Jean-Luc Mélenchon,17.5,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Marine Le Pen,33.5,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Marine Tondelier,3.0,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Nathalie Arthaud,0.5,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Nicolas Dupont-Aignan,2.0,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Raphaël Glucksmann,13.0,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Teddy Riner,2.5,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Édouard Philippe,12.0,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,3,Éric Zemmour,3.5,e6a85caa4d-3
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Bruno Retailleau,9.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Dominique de Villepin,4.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Fabien Roussel,2.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Gabriel Attal,7.5,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Jean-Luc Mélenchon,17.5,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Marine Le Pen,34.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Marine Tondelier,3.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Nathalie Arthaud,0.5,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Nicolas Dupont-Aignan,2.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Raphaël Glucksmann,14.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Teddy Riner,3.0,e6a85caa4d-4
+e6a85caa4d,Ipsos BVA,2026-11-26,2026-12-03,12490,December 2026,4,Éric Zemmour,3.5,e6a85caa4d-4
 e8d9170638,Cluster17,2026-10-14,2026-10-15,1263,October 2026,0,Bruno Retailleau,7.0,e8d9170638-0
 e8d9170638,Cluster17,2026-10-14,2026-10-15,1263,October 2026,0,David Lisnard,7.0,e8d9170638-0
 e8d9170638,Cluster17,2026-10-14,2026-10-15,1263,October 2026,0,Fabien Roussel,1.5,e8d9170638-0
@@ -3344,3 +3775,41 @@ fcef1a3a32,Odoxa,2026-09-24,2026-10-07,12005,October 2026,1,Nathalie Arthaud,1.0
 fcef1a3a32,Odoxa,2026-09-24,2026-10-07,12005,October 2026,1,Nicolas Dupont-Aignan,2.0,fcef1a3a32-1
 fcef1a3a32,Odoxa,2026-09-24,2026-10-07,12005,October 2026,1,Raphaël Glucksmann,10.5,fcef1a3a32-1
 fcef1a3a32,Odoxa,2026-09-24,2026-10-07,12005,October 2026,1,Éric Zemmour,4.5,fcef1a3a32-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Bruno Retailleau,3.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,David Lisnard,16.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Dominique de Villepin,1.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Fabien Roussel,1.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Gabriel Attal,2.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Jean-Luc Mélenchon,18.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Marine Le Pen,34.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Marine Tondelier,1.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Nathalie Arthaud,1.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Nicolas Dupont-Aignan,1.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Raphaël Glucksmann,12.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Teddy Riner,1.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Édouard Philippe,7.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,0,Éric Zemmour,3.0,fd7483f6e8-0
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Bruno Retailleau,3.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,David Lisnard,16.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Dominique de Villepin,2.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Fabien Roussel,1.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Jean-Luc Mélenchon,17.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Marine Le Pen,34.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Marine Tondelier,1.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Nathalie Arthaud,1.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Nicolas Dupont-Aignan,1.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Raphaël Glucksmann,12.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Teddy Riner,1.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Édouard Philippe,9.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,1,Éric Zemmour,3.0,fd7483f6e8-1
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,David Lisnard,18.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Dominique de Villepin,2.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Fabien Roussel,2.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Jean-Luc Mélenchon,18.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Marine Le Pen,35.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Nathalie Arthaud,1.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Nicolas Dupont-Aignan,1.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Raphaël Glucksmann,12.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Teddy Riner,1.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Édouard Philippe,8.0,fd7483f6e8-2
+fd7483f6e8,OpinionWay,2026-12-08,2026-12-09,945,December 2026,2,Éric Zemmour,3.0,fd7483f6e8-2
