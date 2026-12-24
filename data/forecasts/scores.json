@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23 00:42 UTC",
- "n_days": 26,
+ "generated": "2026-12-24 00:43 UTC",
+ "n_days": 27,
  "first_date": "2026-11-27",
- "last_date": "2026-12-23",
+ "last_date": "2026-12-24",
  "model_versions": [
   "1607e78",
   "2b6e7f8",
@@ -26,6 +26,7 @@
   "c16dbb1",
   "c23a1c1",
   "ca9de75",
+  "d0b1d9e",
   "d3236f9",
   "da734c3",
   "e2823e1",
