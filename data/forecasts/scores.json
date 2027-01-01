@@ -1,13 +1,14 @@
 {
- "generated": "2026-12-31 01:17 UTC",
- "n_days": 34,
+ "generated": "2027-01-01 01:38 UTC",
+ "n_days": 35,
  "first_date": "2026-11-27",
- "last_date": "2026-12-31",
+ "last_date": "2027-01-01",
  "model_versions": [
   "1607e78",
   "2b6e7f8",
   "327c522",
   "3d584a5",
+  "40be8d0",
   "45ca483",
   "46bad81",
   "4ed6f1c",
